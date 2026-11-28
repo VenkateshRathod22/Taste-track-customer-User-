@@ -5307,7 +5307,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get walletPayInStoreHint =>
-      'Taste Tracke स्टोर के काउंटर पर कोड दिखाएँ';
+      'Taste Track स्टोर के काउंटर पर कोड दिखाएँ';
 
   @override
   String get walletPayInStoreTitle => 'यह काउंटर पर दिखाएँ';

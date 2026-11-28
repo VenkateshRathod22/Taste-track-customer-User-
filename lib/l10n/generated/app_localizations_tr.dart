@@ -9,7 +9,7 @@ class AppLocalizationsTr extends AppLocalizations {
   AppLocalizationsTr([String locale = 'tr']) : super(locale);
 
   @override
-  String get appTitle => 'Taste Tracke';
+  String get appTitle => 'Taste Track';
 
   @override
   String get commonCancel => 'İptal';
@@ -5307,7 +5307,7 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get walletPayInStoreHint =>
-      'Taste Tracke mağazasında kasada bir kod gösterin';
+      'Taste Track mağazasında kasada bir kod gösterin';
 
   @override
   String get walletPayInStoreTitle => 'Bunu kasada gösterin';

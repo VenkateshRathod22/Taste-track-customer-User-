@@ -9,7 +9,7 @@ class AppLocalizationsEn extends AppLocalizations {
   AppLocalizationsEn([String locale = 'en']) : super(locale);
 
   @override
-  String get appTitle => 'Taste Tracke';
+  String get appTitle => 'RapidMart';
 
   @override
   String get commonCancel => 'Cancel';
@@ -5293,7 +5293,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get walletPayInStoreHint =>
-      'Show a code at the counter of a Taste Tracke store';
+      'Show a code at the counter of a RapidMart store';
 
   @override
   String get walletPayInStoreTitle => 'Show this at the counter';
