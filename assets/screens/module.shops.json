@@ -1,0 +1,30 @@
+{
+  "data": {
+    "screen": "module.shops",
+    "version": 0,
+    "schema": 1,
+    "preview": false,
+    "generated_at": null,
+    "sections": [
+      {
+        "id": "bundled_header",
+        "type": "header_search",
+        "variant": "module",
+        "appearance": {
+          "background": null,
+          "padding_top": 8,
+          "padding_bottom": 8
+        },
+        "see_all": null,
+        "lazy": false,
+        "data": {
+          "title": "@@homeModuleShops",
+          "show_address": true,
+          "search_placeholder": "@@shopsSearchHint",
+          "sticky": true,
+          "chips": []
+        }
+      }
+    ]
+  }
+}

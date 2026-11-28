@@ -1,0 +1,4 @@
+// The notification service extension shares only the app's version numbers
+// (FLUTTER_BUILD_NAME / FLUTTER_BUILD_NUMBER) — never the Pods settings, so
+// no plugin frameworks are linked into it.
+#include "../Flutter/Generated.xcconfig"

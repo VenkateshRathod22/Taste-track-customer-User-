@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Push (FCM via APNs). "development" here; Xcode / the App Store
+	     provisioning profile switches it to "production" for release and
+	     TestFlight builds when the app is signed for distribution. -->
+	<key>aps-environment</key>
+	<string>development</string>
+	<!-- Sign in with Apple (required because Google sign-in is offered,
+	     App Store guideline 4.8). Enable the capability on the App ID too. -->
+	<key>com.apple.developer.applesignin</key>
+	<array>
+		<string>Default</string>
+	</array>
+	<!-- Universal links. The domain comes from APP_LINKS_DOMAIN in
+	     ios/Flutter/AppLinks.xcconfig, so a rebrand changes one line; the
+	     site must serve /.well-known/apple-app-site-association. -->
+	<key>com.apple.developer.associated-domains</key>
+	<array>
+		<string>applinks:$(APP_LINKS_DOMAIN)</string>
+	</array>
+</dict>
+</plist>

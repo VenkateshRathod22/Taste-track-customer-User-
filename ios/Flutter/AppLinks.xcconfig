@@ -1,0 +1,5 @@
+// Brand domain for universal links (Runner.entitlements →
+// applinks:$(APP_LINKS_DOMAIN)). Change it when the app ships under another
+// domain; the site at that domain must serve the apple-app-site-association
+// file for this app's bundle id.
+APP_LINKS_DOMAIN = rapidmart.app

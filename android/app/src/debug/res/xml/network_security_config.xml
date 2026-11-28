@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Debug builds only: the local backend is plain http (10.0.2.2 from the
+     emulator, 127.0.0.1 / localhost, or a LAN address from a device). Release
+     builds use the platform default, which refuses cleartext traffic. -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>

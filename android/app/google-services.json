@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "600232219403",
+    "project_id": "rapidmart-78374",
+    "storage_bucket": "rapidmart-78374.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:600232219403:android:dd6a0237d8d04f08b9c80e",
+        "android_client_info": {
+          "package_name": "com.app.marts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDJ01o7w6zLGg2YsL2Fvp9CB7VSDz5LGiY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

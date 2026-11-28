@@ -1,0 +1,112 @@
+{
+  "data": {
+    "screen": "home",
+    "version": 0,
+    "schema": 1,
+    "preview": false,
+    "generated_at": null,
+    "sections": [
+      {
+        "id": "bundled_header",
+        "type": "header_search",
+        "variant": "greeting",
+        "appearance": {
+          "background": null,
+          "padding_top": 8,
+          "padding_bottom": 8
+        },
+        "see_all": null,
+        "lazy": false,
+        "data": {
+          "title": null,
+          "show_address": true,
+          "search_placeholder": "@@homeSearchEverything",
+          "sticky": false,
+          "chips": []
+        }
+      },
+      {
+        "id": "bundled_modules",
+        "type": "module_tiles",
+        "variant": "grid_wide",
+        "appearance": {
+          "background": null,
+          "padding_top": 8,
+          "padding_bottom": 8
+        },
+        "see_all": null,
+        "lazy": false,
+        "data": {
+          "title": "@@homeWhatDoYouNeed",
+          "items": [
+            {
+              "module": "food",
+              "label": "@@homeModuleFood",
+              "subtitle": "@@homeModuleFoodSubtitle",
+              "image_url": null,
+              "badge": null,
+              "available": true,
+              "action": {
+                "type": "module",
+                "ref": "food",
+                "params": {}
+              }
+            },
+            {
+              "module": "grocery",
+              "label": "@@homeModuleGrocery",
+              "subtitle": "@@homeModuleGrocerySubtitle",
+              "image_url": null,
+              "badge": null,
+              "available": true,
+              "action": {
+                "type": "module",
+                "ref": "grocery",
+                "params": {}
+              }
+            },
+            {
+              "module": "pharmacy",
+              "label": "@@homeModulePharmacy",
+              "subtitle": "@@homeModulePharmacySubtitle",
+              "image_url": null,
+              "badge": null,
+              "available": true,
+              "action": {
+                "type": "module",
+                "ref": "pharmacy",
+                "params": {}
+              }
+            },
+            {
+              "module": "shops",
+              "label": "@@homeModuleShops",
+              "subtitle": "@@homeModuleShopsSubtitle",
+              "image_url": null,
+              "badge": null,
+              "available": true,
+              "action": {
+                "type": "module",
+                "ref": "shops",
+                "params": {}
+              }
+            },
+            {
+              "module": "parcel",
+              "label": "@@homeModuleParcel",
+              "subtitle": "@@homeModuleParcelSubtitle",
+              "image_url": null,
+              "badge": null,
+              "available": true,
+              "action": {
+                "type": "module",
+                "ref": "parcel",
+                "params": {}
+              }
+            }
+          ]
+        }
+      }
+    ]
+  }
+}
