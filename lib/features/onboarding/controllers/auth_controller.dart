@@ -55,7 +55,8 @@ class AuthController extends GetxController {
   final infoMessage = ''.obs;
 
   /// Starts on the market's country rather than a hard-coded one.
-  final selectedCountry = _marketCountry().obs;
+  // final selectedCountry = _marketCountry().obs;
+  final selectedCountry = Country.parse('IN').obs;
 
   /// Seconds until "Resend code" unlocks; 0 means it can be tapped.
   final resendSeconds = 0.obs;
@@ -64,9 +65,9 @@ class AuthController extends GetxController {
 
   PhoneVerificationSession? _session;
 
-  static Country _marketCountry() =>
-      Country.tryParse(AppConfigController.currentCountryCode) ??
-      Country.parse('US');
+  // static Country _marketCountry() =>
+  //     Country.tryParse(AppConfigController.currentCountryCode) ??
+  //     Country.parse('US');
 
   /// "0:24" — the countdown shown next to the resend link.
   String get resendCountdownLabel {
@@ -115,6 +116,7 @@ class AuthController extends GetxController {
       context: context,
       showPhoneCode: true,
       favorite: {
+        'IN',
         AppConfigController.currentCountryCode,
         'US',
         'CA',

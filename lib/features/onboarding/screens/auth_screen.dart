@@ -164,7 +164,7 @@ class AuthScreen extends GetView<AuthController> {
               () {
                 final country = controller.selectedCountry.value;
                 return Material(
-                  color: Colors.transparent,
+                  color: const Color.fromRGBO(6, 4, 4, 0),
                   child: InkWell(
                     onTap: () => controller.pickCountry(context),
                     borderRadius: RapidRadius.brSm,
