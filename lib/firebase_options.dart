@@ -26,10 +26,7 @@ class DefaultFirebaseOptions {
       case TargetPlatform.android:
         return android;
       case TargetPlatform.iOS:
-        throw UnsupportedError(
-          'DefaultFirebaseOptions have not been configured for ios - '
-          'you can reconfigure this by running the FlutterFire CLI again.',
-        );
+        return ios;
       case TargetPlatform.macOS:
         throw UnsupportedError(
           'DefaultFirebaseOptions have not been configured for macos - '
@@ -53,10 +50,19 @@ class DefaultFirebaseOptions {
   }
 
   static const FirebaseOptions android = FirebaseOptions(
-    apiKey: 'AIzaSyDJ01o7w6zLGg2YsL2Fvp9CB7VSDz5LGiY',
-    appId: '1:600232219403:android:dd6a0237d8d04f08b9c80e',
-    messagingSenderId: '600232219403',
-    projectId: 'rapidmart-78374',
-    storageBucket: 'rapidmart-78374.firebasestorage.app',
+    apiKey: 'AIzaSyAW7zKMzjHRkCM808sabdniSVfQcEPIfrc',
+    appId: '1:414180735356:android:8db112ec4bce9c34080cf9',
+    messagingSenderId: '414180735356',
+    projectId: 'exb5c53',
+    storageBucket: 'exb5c53.firebasestorage.app',
+  );
+
+  static const FirebaseOptions ios = FirebaseOptions(
+    apiKey: 'AIzaSyDi36kIW9h_dETlz9lUFFg-0B6fGMg5eIw',
+    appId: '1:414180735356:ios:a9fbb7002f6d3cc6080cf9',
+    messagingSenderId: '414180735356',
+    projectId: 'exb5c53',
+    storageBucket: 'exb5c53.firebasestorage.app',
+    iosBundleId: 'com.app.marts',
   );
 }

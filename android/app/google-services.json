@@ -1,20 +1,20 @@
 {
   "project_info": {
-    "project_number": "600232219403",
-    "project_id": "rapidmart-78374",
-    "storage_bucket": "rapidmart-78374.firebasestorage.app"
+    "project_number": "414180735356",
+    "project_id": "exb5c53",
+    "storage_bucket": "exb5c53.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:600232219403:android:dd6a0237d8d04f08b9c80e",
+        "mobilesdk_app_id": "1:414180735356:android:8db112ec4bce9c34080cf9",
         "android_client_info": {
           "package_name": "com.app.marts"
         }
       },
       "oauth_client": [
         {
-          "client_id": "600232219403-2ui1993sdlbri7jt3k37ehe6p1dihfai.apps.googleusercontent.com",
+          "client_id": "414180735356-qj322pba4c1tokg1ujfvcai7417ad5lj.apps.googleusercontent.com",
           "client_type": 1,
           "android_info": {
             "package_name": "com.app.marts",
@@ -22,50 +22,28 @@
           }
         },
         {
-          "client_id": "600232219403-o2fu7jb1u0mascutrufj86cdcvvfpkd3.apps.googleusercontent.com",
+          "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
           "client_type": 3
         }
       ],
       "api_key": [
         {
-          "current_key": "AIzaSyDJ01o7w6zLGg2YsL2Fvp9CB7VSDz5LGiY"
+          "current_key": "AIzaSyAW7zKMzjHRkCM808sabdniSVfQcEPIfrc"
         }
       ],
       "services": {
         "appinvite_service": {
           "other_platform_oauth_client": [
             {
-              "client_id": "600232219403-o2fu7jb1u0mascutrufj86cdcvvfpkd3.apps.googleusercontent.com",
+              "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
               "client_type": 3
-            }
-          ]
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:600232219403:android:15fbcb3616e03662b9c80e",
-        "android_client_info": {
-          "package_name": "com.app.marts.seller"
-        }
-      },
-      "oauth_client": [
-        {
-          "client_id": "600232219403-o2fu7jb1u0mascutrufj86cdcvvfpkd3.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
-      "api_key": [
-        {
-          "current_key": "AIzaSyDJ01o7w6zLGg2YsL2Fvp9CB7VSDz5LGiY"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": [
+            },
             {
-              "client_id": "600232219403-o2fu7jb1u0mascutrufj86cdcvvfpkd3.apps.googleusercontent.com",
-              "client_type": 3
+              "client_id": "414180735356-1d7eect2vq0h0gqgdhjhunohbmakq0gp.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.app.marts"
+              }
             }
           ]
         }

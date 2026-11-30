@@ -3,32 +3,28 @@
 <plist version="1.0">
 <dict>
 	<key>API_KEY</key>
-	<string>YOUR_IOS_API_KEY</string>
-	<key>BUNDLE_ID</key>
-	<string>com.rapidmart.rapidmartCustomer</string>
-	<key>CLIENT_ID</key>
-	<string>YOUR_IOS_CLIENT_ID.apps.googleusercontent.com</string>
+	<string>AIzaSyDi36kIW9h_dETlz9lUFFg-0B6fGMg5eIw</string>
 	<key>GCM_SENDER_ID</key>
-	<string>000000000000</string>
-	<key>GOOGLE_APP_ID</key>
-	<string>1:000000000000:ios:0000000000000000000000</string>
-	<key>IS_ADS_ENABLED</key>
-	<false/>
-	<key>IS_ANALYTICS_ENABLED</key>
-	<false/>
-	<key>IS_APPINVITE_ENABLED</key>
-	<true/>
-	<key>IS_GCM_ENABLED</key>
-	<true/>
-	<key>IS_SIGNIN_ENABLED</key>
-	<true/>
+	<string>414180735356</string>
 	<key>PLIST_VERSION</key>
 	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.app.marts</string>
 	<key>PROJECT_ID</key>
-	<string>your-firebase-project</string>
-	<key>REVERSED_CLIENT_ID</key>
-	<string>com.googleusercontent.apps.YOUR_IOS_CLIENT_ID</string>
+	<string>exb5c53</string>
 	<key>STORAGE_BUCKET</key>
-	<string>your-firebase-project.appspot.com</string>
+	<string>exb5c53.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:414180735356:ios:a9fbb7002f6d3cc6080cf9</string>
 </dict>
 </plist>
