@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:developer';
 
 import 'package:circle_flags/circle_flags.dart';
 import 'package:country_picker/country_picker.dart';
@@ -175,6 +176,8 @@ class AuthController extends GetxController {
           l10n.authErrorInvalidPhone(selectedCountry.value.name);
       return;
     }
+
+    log("Call -- continueToOtp -- ");
 
     isLoading.value = true;
     errorMessage.value = '';
