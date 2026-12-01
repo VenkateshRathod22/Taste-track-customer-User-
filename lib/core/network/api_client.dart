@@ -1,6 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:get/get.dart';
@@ -9,11 +10,17 @@ import 'package:http/http.dart' as http;
 import '../config/api_config.dart';
 import '../i18n/l10n.dart';
 import 'api_exception.dart';
+import 'api_logger.dart';
 import 'connection_status.dart';
 import 'http_client.dart';
 import 'rate_limit_gate.dart';
 import 'token_renewal.dart';
 
+/// Shared JSON/text/multipart client.
+///
+/// Every outgoing request is logged centrally in debug mode. To include the
+/// originating controller and method, wrap the controller action with
+/// [ApiLogContext.run].
 class ApiClient {
   ApiClient({http.Client? client, String? token})
       : _client = client ?? newHttpClient() {
@@ -134,15 +141,20 @@ class ApiClient {
     Map<String, dynamic>? body,
     bool auth = false,
   }) {
+    final uri = _uri(path);
+    final payload = body ?? <String, dynamic>{};
     return _send(
       'POST',
       path,
       auth,
       () => _client.post(
-        _uri(path),
+        uri,
         headers: _headers(auth: auth),
-        body: jsonEncode(body ?? {}),
+        body: jsonEncode(payload),
       ),
+      uri: uri,
+      headers: () => _headers(auth: auth),
+      requestBody: payload,
     );
   }
 
@@ -151,15 +163,20 @@ class ApiClient {
     Map<String, dynamic>? body,
     bool auth = false,
   }) {
+    final uri = _uri(path);
+    final payload = body ?? <String, dynamic>{};
     return _send(
       'PUT',
       path,
       auth,
       () => _client.put(
-        _uri(path),
+        uri,
         headers: _headers(auth: auth),
-        body: jsonEncode(body ?? {}),
+        body: jsonEncode(payload),
       ),
+      uri: uri,
+      headers: () => _headers(auth: auth),
+      requestBody: payload,
     );
   }
 
@@ -168,15 +185,20 @@ class ApiClient {
     Map<String, dynamic>? body,
     bool auth = false,
   }) {
+    final uri = _uri(path);
+    final payload = body ?? <String, dynamic>{};
     return _send(
       'PATCH',
       path,
       auth,
       () => _client.patch(
-        _uri(path),
+        uri,
         headers: _headers(auth: auth),
-        body: jsonEncode(body ?? {}),
+        body: jsonEncode(payload),
       ),
+      uri: uri,
+      headers: () => _headers(auth: auth),
+      requestBody: payload,
     );
   }
 
@@ -185,11 +207,14 @@ class ApiClient {
     Map<String, String>? query,
     bool auth = false,
   }) {
+    final uri = _uri(path, query);
     return _send(
       'GET',
       path,
       auth,
-      () => _client.get(_uri(path, query), headers: _headers(auth: auth)),
+      () => _client.get(uri, headers: _headers(auth: auth)),
+      uri: uri,
+      headers: () => _headers(auth: auth),
     );
   }
 
@@ -199,15 +224,19 @@ class ApiClient {
     Map<String, dynamic>? body,
     bool auth = false,
   }) {
+    final uri = _uri(path, query);
     return _send(
       'DELETE',
       path,
       auth,
       () => _client.delete(
-        _uri(path, query),
+        uri,
         headers: _headers(auth: auth),
         body: body == null || body.isEmpty ? null : jsonEncode(body),
       ),
+      uri: uri,
+      headers: () => _headers(auth: auth),
+      requestBody: body,
     );
   }
 
@@ -220,18 +249,38 @@ class ApiClient {
     String filename,
     String folder,
   ) async {
+    final uri = _uri('/api/uploads');
+    Map<String, String> uploadHeaders() =>
+        _headers(auth: true)..remove('Content-Type');
+
     // Built per attempt: a multipart request can only be sent once, and a
     // retry after token renewal needs the new Authorization header.
-    final decoded = await _send('POST', '/api/uploads', true, () async {
-      final request = http.MultipartRequest('POST', _uri('/api/uploads'))
-        ..headers.addAll(_headers(auth: true)..remove('Content-Type'))
-        ..fields['folder'] = folder
-        ..files.add(
-            http.MultipartFile.fromBytes('file', bytes, filename: filename));
-      final streamed = await _client.send(request);
-      return http.Response.fromStream(streamed);
-    });
-    final data = Map<String, dynamic>.from(decoded['data'] as Map);
+    final decoded = await _send(
+      'POST',
+      '/api/uploads',
+      true,
+      () async {
+        final request = http.MultipartRequest('POST', uri)
+          ..headers.addAll(uploadHeaders())
+          ..fields['folder'] = folder
+          ..files.add(http.MultipartFile.fromBytes(
+            'file',
+            bytes,
+            filename: filename,
+          ));
+        final streamed = await _client.send(request);
+        return http.Response.fromStream(streamed);
+      },
+      uri: uri,
+      headers: uploadHeaders,
+      requestBody: {
+        'folder': folder,
+        'filename': filename,
+        'file_size_bytes': bytes.length,
+        'content_type': 'multipart/form-data',
+      },
+    );
+    final data = decoded['data'] as Map<String, dynamic>;
     return data['url'] as String;
   }
 
@@ -243,31 +292,63 @@ class ApiClient {
     String filename,
     String folder,
   ) async {
-    final decoded = await _send('POST', '/api/uploads', true, () async {
-      final request = http.MultipartRequest('POST', _uri('/api/uploads'))
-        ..headers.addAll(_headers(auth: true)..remove('Content-Type'))
-        ..fields['folder'] = folder
-        ..files.add(
-            http.MultipartFile.fromBytes('file', bytes, filename: filename));
-      final streamed = await _client.send(request);
-      return http.Response.fromStream(streamed);
-    });
+    final uri = _uri('/api/uploads');
+    Map<String, String> uploadHeaders() =>
+        _headers(auth: true)..remove('Content-Type');
+
+    final decoded = await _send(
+      'POST',
+      '/api/uploads',
+      true,
+      () async {
+        final request = http.MultipartRequest('POST', uri)
+          ..headers.addAll(uploadHeaders())
+          ..fields['folder'] = folder
+          ..files.add(http.MultipartFile.fromBytes(
+            'file',
+            bytes,
+            filename: filename,
+          ));
+        final streamed = await _client.send(request);
+        return http.Response.fromStream(streamed);
+      },
+      uri: uri,
+      headers: uploadHeaders,
+      requestBody: {
+        'folder': folder,
+        'filename': filename,
+        'file_size_bytes': bytes.length,
+        'content_type': 'multipart/form-data',
+      },
+    );
     final data = Map<String, dynamic>.from(decoded['data'] as Map);
     final url = data['url'] as String? ?? '';
     return (path: data['path'] as String? ?? url, url: url);
   }
 
-  /// One request through the shared pipeline: the local rate-limit gate,
-  /// silent token renewal + a single retry on 401, 429 bookkeeping, decode.
-  /// [send] must build a fresh request each call (headers read [_token]).
+  /// One request through the shared pipeline: local rate-limit gate,
+  /// token renewal + one retry on 401, 429 bookkeeping, then decode.
+  /// [send] must build a fresh request each call (headers read the current
+  /// token). Request metadata is passed separately for safe logging.
   Future<Map<String, dynamic>> _send(
     String method,
     String path,
     bool auth,
-    Future<http.Response> Function() send,
-  ) {
+    Future<http.Response> Function() send, {
+    required Uri uri,
+    required Map<String, String> Function() headers,
+    Object? requestBody,
+  }) {
     return _withLocalLatency(() async {
-      final response = await _exchange(method, path, auth, send);
+      final response = await _exchange(
+        method,
+        path,
+        auth,
+        send,
+        uri: uri,
+        headers: headers,
+        requestBody: requestBody,
+      );
       return _decode(response, path, auth);
     }());
   }
@@ -275,15 +356,18 @@ class ApiClient {
   /// A non-JSON GET (a printable receipt page) through the same pipeline;
   /// returns the body. Failures throw [ApiException] like every other call.
   Future<String> getText(String path, {bool auth = false}) {
+    final uri = _uri(path);
+    Map<String, String> textHeaders() =>
+        _headers(auth: auth)..['Accept'] = 'text/html';
+
     return _withLocalLatency(() async {
       final response = await _exchange(
         'GET',
         path,
         auth,
-        () => _client.get(
-          _uri(path),
-          headers: _headers(auth: auth)..['Accept'] = 'text/html',
-        ),
+        () => _client.get(uri, headers: textHeaders()),
+        uri: uri,
+        headers: textHeaders,
       );
       if (response.statusCode >= 200 && response.statusCode < 300) {
         return response.body;
@@ -293,30 +377,58 @@ class ApiClient {
     }());
   }
 
-  /// Gate, send, renew-and-retry once on 401, record a 429 — the raw
-  /// response, before decoding.
+  /// Gate, send, renew-and-retry once on 401, record a 429 — the raw response
+  /// is logged before decoding so both successful and failed HTTP responses
+  /// are visible in the Debug Console / Logcat.
   Future<http.Response> _exchange(
     String method,
     String path,
     bool auth,
-    Future<http.Response> Function() send,
-  ) async {
+    Future<http.Response> Function() send, {
+    required Uri uri,
+    required Map<String, String> Function() headers,
+    Object? requestBody,
+  }) async {
     final gateKey = RateLimitGate.keyFor(method, path);
     final blocked = rateLimits.blocked(gateKey);
     if (blocked != null) {
-      throw ApiException.fromResponse(429, blocked.body,
-          retryAfter: blocked.wait);
+      ApiLogger.locallyRateLimited(
+        method: method,
+        uri: uri,
+        wait: blocked.wait,
+      );
+      throw ApiException.fromResponse(
+        429,
+        blocked.body,
+        retryAfter: blocked.wait,
+      );
     }
 
     final sentToken = auth ? _token : null;
-    var response = await _timed(method, path, send);
+    var response = await _timed(
+      method,
+      path,
+      uri: uri,
+      headers: headers,
+      requestBody: requestBody,
+      send: send,
+      attempt: 1,
+    );
 
     if (response.statusCode == 401 && sentToken != null) {
       final fresh = await _renewAfterUnauthorized(path, sentToken, response);
       if (fresh != null) {
         setToken(fresh);
         // Exactly one retry. If it 401s again, _decode signs out.
-        response = await _timed(method, path, send);
+        response = await _timed(
+          method,
+          path,
+          uri: uri,
+          headers: headers,
+          requestBody: requestBody,
+          send: send,
+          attempt: 2,
+        );
       }
     }
 
@@ -331,40 +443,84 @@ class ApiClient {
     return response;
   }
 
-  /// [send] under [requestTimeout] (or [uploadTimeout]). A timeout becomes
-  /// an [ApiException] with code `timeout`. A write that timed out may still
-  /// have reached the server, so its message says to check before retrying.
+  /// [send] under [requestTimeout] (or [uploadTimeout]). Logs the outgoing
+  /// request immediately before it is sent, and logs the response or network
+  /// failure with its duration. No request/response logging is done in release.
   Future<http.Response> _timed(
     String method,
-    String path,
-    Future<http.Response> Function() send,
-  ) async {
+    String path, {
+    required Uri uri,
+    required Map<String, String> Function() headers,
+    Object? requestBody,
+    required Future<http.Response> Function() send,
+    int attempt = 1,
+  }) async {
     final limit = path == '/api/uploads' ? uploadTimeout : requestTimeout;
+    final stopwatch = Stopwatch()..start();
+    final requestHeaders = headers();
+
+    ApiLogger.request(
+      method: method,
+      uri: uri,
+      headers: requestHeaders,
+      body: requestBody,
+      attempt: attempt,
+    );
+
     try {
       final response = await send().timeout(limit);
+      stopwatch.stop();
       ConnectionStatus.offline.value = false;
-      return response;
-    } on SocketException {
-      ConnectionStatus.offline.value = true;
-      rethrow;
-    } on HandshakeException {
-      ConnectionStatus.offline.value = true;
-      rethrow;
-    } on http.ClientException {
-      ConnectionStatus.offline.value = true;
-      rethrow;
-    } on TimeoutException {
-      ConnectionStatus.offline.value = true;
-      throw ApiException(
-        method == 'GET' ? l10n.errorRequestTimeout : l10n.errorWriteTimeout,
-        code: 'timeout',
+      ApiLogger.response(
+        method: method,
+        uri: uri,
+        response: response,
+        duration: stopwatch.elapsed,
+        attempt: attempt,
       );
+      return response;
+    } on Object catch (error, stackTrace) {
+      stopwatch.stop();
+
+      if (error is SocketException ||
+          error is HandshakeException ||
+          error is http.ClientException ||
+          error is TimeoutException) {
+        ConnectionStatus.offline.value = true;
+      }
+
+      if (error is TimeoutException) {
+        final timeoutError = ApiException(
+          method == 'GET' ? l10n.errorRequestTimeout : l10n.errorWriteTimeout,
+          code: 'timeout',
+        );
+        ApiLogger.failure(
+          method: method,
+          uri: uri,
+          error: timeoutError,
+          stackTrace: stackTrace,
+          duration: stopwatch.elapsed,
+          attempt: attempt,
+        );
+        throw timeoutError;
+      }
+
+      ApiLogger.failure(
+        method: method,
+        uri: uri,
+        error: error,
+        stackTrace: stackTrace,
+        duration: stopwatch.elapsed,
+        attempt: attempt,
+      );
+      rethrow;
     }
   }
 
   /// A token to retry with, or null to fall through to the usual 401
   /// handling (sign-out). When renewal is deferred (offline, throttled,
-  /// server error) the session is kept and the reason is thrown instead.
+  /// server error, or the 401 belongs to a session that has since been
+  /// replaced) the session is kept and the reason is thrown instead.
   Future<String?> _renewAfterUnauthorized(
     String path,
     String sentToken,
@@ -380,7 +536,7 @@ class ApiClient {
           cause is SocketException ||
           cause is TimeoutException ||
           cause is http.ClientException) {
-        throw cause;
+        rethrow;
       }
       throw ApiException.fromResponse(response.statusCode, response.body);
     }

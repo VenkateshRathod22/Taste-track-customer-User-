@@ -111,7 +111,7 @@ abstract class AppLocalizations {
   /// Application name shown in the OS task switcher
   ///
   /// In en, this message translates to:
-  /// **'RapidMart'**
+  /// **'Taste Track'**
   String get appTitle;
 
   /// No description provided for @commonCancel.
@@ -9012,7 +9012,7 @@ abstract class AppLocalizations {
   /// No description provided for @walletPayInStoreHint.
   ///
   /// In en, this message translates to:
-  /// **'Show a code at the counter of a RapidMart store'**
+  /// **'Show a code at the counter of a Taste Track store'**
   String get walletPayInStoreHint;
 
   /// No description provided for @walletPayInStoreTitle.

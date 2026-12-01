@@ -1,4 +1,4 @@
-package com.app.marts
+package com.app.tracks
 
 import io.flutter.embedding.android.FlutterFragmentActivity
 

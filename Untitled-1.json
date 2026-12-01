@@ -1,0 +1,3606 @@
+{
+  "@@locale": "en",
+  "appTitle": "Taste Track",
+  "@appTitle": {
+    "description": "Application name shown in the OS task switcher"
+  },
+  "commonCancel": "Cancel",
+  "commonConfirm": "Confirm",
+  "commonContinue": "Continue",
+  "commonSave": "Save",
+  "commonDone": "Done",
+  "commonClose": "Close",
+  "commonRetry": "Retry",
+  "commonNext": "Next",
+  "commonBack": "Back",
+  "commonSkip": "Skip",
+  "commonSearch": "Search",
+  "commonApply": "Apply",
+  "commonClear": "Clear",
+  "commonClearAll": "Clear all",
+  "commonSeeAll": "See all",
+  "commonViewAll": "View all",
+  "commonEdit": "Edit",
+  "commonDelete": "Delete",
+  "commonRemove": "Remove",
+  "commonAdd": "Add",
+  "commonShare": "Share",
+  "commonCopy": "Copy",
+  "commonCopied": "Copied",
+  "commonYes": "Yes",
+  "commonNo": "No",
+  "commonOk": "OK",
+  "commonLoading": "Loading…",
+  "commonSomethingWentWrong": "Something went wrong",
+  "commonNoResults": "No results",
+  "commonOptional": "Optional",
+  "commonRequired": "Required",
+  "commonFree": "Free",
+  "commonTotal": "Total",
+  "commonSubtotal": "Subtotal",
+  "commonToday": "Today",
+  "commonYesterday": "Yesterday",
+  "commonTomorrow": "Tomorrow",
+  "settingsTitle": "Settings",
+  "settingsSectionNotifications": "Notifications",
+  "settingsSectionPreferences": "Preferences",
+  "settingsSectionSupport": "Support",
+  "settingsPushNotifications": "Push notifications",
+  "settingsPushNotificationsSubtitle": "Order updates & delivery",
+  "settingsPromotions": "Promotions & deals",
+  "settingsLanguage": "Language",
+  "settingsRtlLayout": "Right-to-left layout",
+  "settingsRtlAuto": "Auto",
+  "settingsRtlOn": "On",
+  "settingsRtlOff": "Off",
+  "settingsDarkMode": "Dark mode",
+  "settingsHelpCenter": "Help center",
+  "settingsTermsPrivacy": "Terms & privacy",
+  "settingsLogOut": "Log out",
+  "languageTitle": "Language",
+  "languageSubtitle": "Choose the language you want to use across the app.",
+  "@languageSubtitle": {
+    "description": "Explanatory line under the language picker header"
+  },
+  "languageApplied": "Language updated",
+  "@languageApplied": {
+    "description": "Snackbar confirmation after switching language"
+  },
+  "splashTagline": "Snap it. Sell it. Ship it.",
+  "welcomeSlide1Chip": "SNAP TO SHOP",
+  "welcomeSlide1Title": "Point. Snap.\nIt's yours.",
+  "welcomeSlide2Chip": "FAST DELIVERY",
+  "welcomeSlide2Title": "At your door\nin minutes.",
+  "welcomeSlide2Body": "One cart across many stores — nearby sellers pack it, riders bring it fast.",
+  "welcomeSlide3Chip": "PICKED FOR YOU",
+  "welcomeSlide3Title": "Made for\nyour taste.",
+  "welcomeSlide3Body": "Trending finds, flash deals and new arrivals — matched to what you love.",
+  "welcomeGetStarted": "Get started",
+  "authWelcome": "Welcome",
+  "authVerifyNumber": "Verify your number",
+  "authPhonePrompt": "Enter your phone number to continue. We'll text you a code.",
+  "authOtpPrompt": "Enter the 6-digit code sent to {target}.",
+  "@authOtpPrompt": {
+    "placeholders": {
+      "target": {
+        "type": "String",
+        "example": "+1 ••• ••• 4821"
+      }
+    }
+  },
+  "authOtpPromptFallbackTarget": "your phone",
+  "@authOtpPromptFallbackTarget": {
+    "description": "Substituted into authOtpPrompt when the masked number is unavailable"
+  },
+  "authPleaseWait": "Please wait…",
+  "authOrContinueWith": "or continue with",
+  "authContinueWithGoogle": "Continue with Google",
+  "authContinueWithApple": "Continue with Apple",
+  "authResendIn": "Didn't get it? Resend in {countdown}",
+  "@authResendIn": {
+    "placeholders": {
+      "countdown": {
+        "type": "String",
+        "example": "0:24"
+      }
+    }
+  },
+  "authVerifying": "Verifying…",
+  "authVerifyAndContinue": "Verify & continue",
+  "authSearchCountry": "Search country",
+  "authErrorInvalidPhone": "Enter a valid phone number for {country}.",
+  "@authErrorInvalidPhone": {
+    "placeholders": {
+      "country": {
+        "type": "String",
+        "example": "United States"
+      }
+    }
+  },
+  "authErrorEnterOtp": "Enter the 6-digit code.",
+  "logoutConfirmTitle": "Log out?",
+  "logoutConfirmBody": "You'll need to sign in again to place orders.",
+  "authErrorInvalidPhoneGeneric": "Enter a valid phone number.",
+  "authErrorIncorrectCode": "That code is incorrect. Try again.",
+  "authErrorCodeExpired": "This code expired. Request a new one.",
+  "authErrorTooManyAttempts": "Too many attempts. Try again later.",
+  "authErrorSignInCancelled": "Sign-in was cancelled.",
+  "authErrorAccountExists": "This account already exists with a different sign-in method.",
+  "authErrorGeneric": "Authentication failed.",
+  "paymentWallet": "Wallet",
+  "paymentWalletBalance": "Balance {amount}",
+  "@paymentWalletBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "$24.50"
+      }
+    }
+  },
+  "paymentWalletBalanceShort": "Balance {amount} — not enough",
+  "@paymentWalletBalanceShort": {
+    "description": "Wallet subtitle when the balance cannot cover the order total",
+    "placeholders": {
+      "amount": {
+        "type": "String",
+        "example": "$4.50"
+      }
+    }
+  },
+  "paymentCashOnDelivery": "Cash on delivery",
+  "paymentCashOnDeliverySubtitle": "Pay the rider when it arrives",
+  "paymentTestMode": "Test mode",
+  "paymentNoMethods": "No payment methods are available right now.",
+  "paymentNotCompleted": "Payment was not completed.",
+  "paymentCancelled": "Payment cancelled.",
+  "paymentFailed": "Payment failed.",
+  "paymentOrderDescription": "Order payment",
+  "checkoutErrorSessionExpired": "Your session has expired. Please sign in again.",
+  "checkoutErrorLoadMethods": "Could not load payment methods. {reason}",
+  "@checkoutErrorLoadMethods": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutErrorLoadMethodsNetwork": "Could not reach the server to load payment methods. {reason}",
+  "@checkoutErrorLoadMethodsNetwork": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutErrorEmptyCart": "Your cart is empty.",
+  "checkoutErrorNoAddress": "Add a delivery address before placing your order.",
+  "checkoutPaymentCancelledUnpaid": "Payment cancelled. Your order {orderNumber} is saved and unpaid.",
+  "@checkoutPaymentCancelledUnpaid": {
+    "placeholders": {
+      "orderNumber": {
+        "type": "String",
+        "example": "RM-10482"
+      }
+    }
+  },
+  "checkoutPaymentFailedUnpaid": "{reason} Order {orderNumber} is saved and unpaid.",
+  "@checkoutPaymentFailedUnpaid": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      },
+      "orderNumber": {
+        "type": "String",
+        "example": "RM-10482"
+      }
+    }
+  },
+  "errorRequestFailed": "Request failed",
+  "errorRequestFailedWithCode": "Request failed ({statusCode})",
+  "@errorRequestFailedWithCode": {
+    "placeholders": {
+      "statusCode": {
+        "type": "int"
+      }
+    }
+  },
+  "accountSetupTitle": "Set up your account",
+  "accountSetupSubtitle": "Just a few details so sellers and riders know who to deliver to.",
+  "accountSetupFullName": "Full name",
+  "accountSetupEmail": "Email",
+  "accountSetupErrorName": "Enter your name.",
+  "commonSaving": "Saving…",
+  "locationSetupTitle": "Where should we deliver?",
+  "locationSetupSubtitle": "Set your location to see nearby sellers and delivery times.",
+  "locationSetupUseCurrent": "Use my current location",
+  "locationSetupSearchHint": "Search for an address",
+  "locationSetupSavedAddresses": "Saved addresses",
+  "locationSetupConfirm": "Confirm location",
+  "locationSetupFindingAddress": "Finding address…",
+  "locationSetupMovePin": "Move the map to set your pin",
+  "locationSetupErrorNoAddress": "Search for an address or move the map pin.",
+  "locationSetupErrorPickOnMap": "Pick an address on the map so we can check delivery.",
+  "locationSetupErrorOutOfZone": "Sorry, we do not deliver to this area yet.",
+  "locationSetupErrorServicesOff": "Turn on location services to continue.",
+  "locationSetupErrorPermission": "Location permission is required to find your delivery zone.",
+  "addressLabelHome": "Home",
+  "@addressLabelHome": {
+    "description": "Display name for the canonical 'Home' address label. The stored value stays English so it round-trips with the API."
+  },
+  "addressLabelWork": "Work",
+  "addressLabelOther": "Other",
+  "rateTitle": "Rate your order",
+  "rateStore": "Rate the store",
+  "rateStoreSubtitle": "Product quality & accuracy",
+  "rateDelivery": "Rate the delivery",
+  "rateDeliverySubtitle": "Speed & rider experience",
+  "rateCommentHint": "Add a comment (optional)…",
+  "rateSubmit": "Submit rating",
+  "ratePickStars": "Tap the stars to rate the store first.",
+  "rateThanks": "Thanks — your rating helps other shoppers.",
+  "rateFailed": "We couldn't save your rating. Try again.",
+  "rateStoreFallback": "The store",
+  "rateRiderFallback": "Your rider",
+  "notificationsTitle": "Notifications",
+  "notificationsEmptyTitle": "No notifications yet",
+  "notificationsEmptyBody": "Updates about your orders will show up here.",
+  "notificationsMarkAllRead": "Mark all read",
+  "notificationsLoadFailed": "We couldn't load your notifications.",
+  "profileEditTitle": "Edit profile",
+  "profileEditSubtitle": "Keep your name, email and photo up to date.",
+  "profileSaved": "Profile updated",
+  "profilePhotoFailed": "We couldn't upload that photo. Try another one.",
+  "profileMessagesNew": "{count} new",
+  "@profileMessagesNew": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "profileStores": "Stores",
+  "profileInviteFriends": "Invite friends",
+  "referralTitle": "Invite friends",
+  "referralBody": "Share your personal code with friends who are new to {app}.",
+  "@referralBody": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "referralYourCode": "Your code",
+  "referralNoCode": "Your invite code appears here once your account is ready.",
+  "referralCopied": "Code copied",
+  "referralShareButton": "Share invite",
+  "referralShareMessage": "Join me on {app}! Use my code {code} when you sign up.",
+  "@referralShareMessage": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "referralHowTitle": "How it works",
+  "referralStep1": "Share your code with a friend.",
+  "referralStep2": "They enter it when they create their account.",
+  "referralStep3": "Any invite rewards running in your area are added to your wallet.",
+  "helpTitle": "Help & support",
+  "helpCallUs": "Call us",
+  "helpEmailUs": "Email us",
+  "helpTopicsTitle": "Common questions",
+  "helpOrderTitle": "Need help with an order?",
+  "helpOrderBody": "Open the order to chat with your rider or see its latest status.",
+  "helpOrderButton": "View my orders",
+  "helpNoContacts": "Support contacts haven't been set up yet.",
+  "helpCannotOpen": "Couldn't open {target}.",
+  "@helpCannotOpen": {
+    "placeholders": {
+      "target": {
+        "type": "String"
+      }
+    }
+  },
+  "helpQWhere": "Where is my order?",
+  "helpAWhere": "Go to Profile, then My orders, and tap the order. Live status, the rider's location and a chat with your rider are all on that screen.",
+  "helpQCancel": "Can I cancel an order?",
+  "helpACancel": "Yes, until the store accepts it. Open the order and tap Cancel. After that, contact support.",
+  "helpQRefund": "How do refunds work?",
+  "helpARefund": "If a store rejects or cancels a paid order, the amount is returned to your original payment method or wallet. For anything else, contact support with your order number.",
+  "helpQSnap": "How does Snap to Shop work?",
+  "helpASnap": "Take or pick a photo of a product and we'll find matching items from stores that deliver to you.",
+  "helpQWallet": "How does the wallet work?",
+  "helpAWallet": "Top up from the Wallet screen and pay for orders with your balance at checkout. Your balance is in your market's currency.",
+  "trackingHelp": "Help",
+  "trackingCallFailed": "Couldn't start a call to your rider.",
+  "orderPlacedTitle": "Order placed",
+  "orderPlacedBody": "We've sent your order to {store}. We'll notify you as soon as they accept it.",
+  "@orderPlacedBody": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "orderPlacedNumber": "Order {number}",
+  "@orderPlacedNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "orderPlacedTrack": "Track order",
+  "orderPlacedContinue": "Continue shopping",
+  "cartAddedTitle": "Added to cart",
+  "cartViewCart": "View cart",
+  "snapTitle": "Snap to Shop",
+  "snapCaptureHeadline": "Find it from a photo",
+  "snapCaptureBody": "Take a photo of a product or choose one from your gallery, and we'll find matching items near you.",
+  "snapTipCenter": "Center the item in good light",
+  "snapTipOneItem": "One product per photo works best",
+  "snapTipBackground": "Plain backgrounds give sharper matches",
+  "snapTakePhoto": "Take a photo",
+  "snapChooseFromGallery": "Choose from gallery",
+  "snapCameraDenied": "Camera access is turned off. Allow it in Settings, or choose a photo from your gallery.",
+  "snapGalleryDenied": "Photo access is turned off. Allow it in Settings to choose a photo.",
+  "snapCameraUnavailable": "Camera unavailable. Try choosing a photo from your gallery.",
+  "snapReadFailed": "Couldn't read that image. Try another photo.",
+  "snapAnalyzing": "Analyzing your photo…",
+  "snapStepDetect": "Detecting the product",
+  "snapStepAttributes": "Reading the brand, size and color",
+  "snapStepMatches": "Finding matches near you",
+  "snapAnalyzeFailedTitle": "We couldn't analyze that photo",
+  "snapAnalyzeFailedBody": "Check your connection and try again, or retake the photo.",
+  "snapNoPhotoTitle": "No photo captured",
+  "snapNoPhotoBody": "Take a photo or choose one from your gallery to search.",
+  "snapRetake": "Retake",
+  "snapLowConfidence": "Low visual confidence — showing closest category matches",
+  "snapDetected": "Detected",
+  "snapRefine": "Refine",
+  "snapNoDetails": "No details detected",
+  "snapYourPhoto": "Your photo",
+  "snapRefineTitle": "Refine your search",
+  "snapRefineSubtitle": "Narrow the matches by price.",
+  "snapWhatWeSaw": "WHAT WE SAW",
+  "snapMaxPrice": "MAX PRICE",
+  "snapAttributeLine": "{label}: {value}",
+  "@snapAttributeLine": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "value": {
+        "type": "String"
+      }
+    }
+  },
+  "snapShowMatches": "Show matches ({count})",
+  "@snapShowMatches": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "storeNotFoundTitle": "Store not found",
+  "storeNotFoundBody": "This store may have closed or is no longer available.",
+  "storeLoadFailedBody": "We couldn't load this store. Check your connection and try again.",
+  "storeTabAll": "All",
+  "storeTabTopRated": "Top rated",
+  "storeTabNewest": "New",
+  "storeTabLowestPrice": "Lowest price",
+  "storeNoProducts": "No products yet",
+  "storeProductsLoadFailed": "Couldn't load products",
+  "storeLoadMoreFailed": "Couldn't load more products",
+  "storeReviewCount": "{count, plural, =1{1 review} other{{count} reviews}}",
+  "@storeReviewCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "storeOrdersCount": "{orders} orders",
+  "@storeOrdersCount": {
+    "placeholders": {
+      "orders": {
+        "type": "String"
+      }
+    }
+  },
+  "storeFreeDelivery": "Free delivery",
+  "storeDeliveryFee": "{fee} delivery",
+  "@storeDeliveryFee": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "storeFreeDeliveryOver": "free over {amount}",
+  "@storeFreeDeliveryOver": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "storeShareText": "Check out {store} on {app}",
+  "@storeShareText": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      },
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "storeVerified": "Verified store",
+  "storeFeaturedTitle": "Featured stores",
+  "storeNoShops": "No shops found",
+  "productCouldNotAddTitle": "Could not add",
+  "productCouldNotAddBody": "This item could not be added to your cart.",
+  "productAiListing": "AI listing",
+  "productInStock": "In stock",
+  "productOutOfStock": "Out of stock",
+  "productRequiresPrescription": "Prescription required",
+  "productDescription": "Description",
+  "productSimilarItems": "Similar items",
+  "productFrequentlyBought": "Frequently bought together",
+  "productAddToCart": "Add to cart",
+  "productVerified": "Verified",
+  "productVisitStore": "Visit store",
+  "productOptions": "Options",
+  "productNotFound": "This product isn't available anymore.",
+  "productLoadFailed": "Could not load this product. Check your connection and try again.",
+  "productVariantPriceDelta": "{label} · +{price}",
+  "@productVariantPriceDelta": {
+    "placeholders": {
+      "label": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "productSaveDiscount": "Save {amount}",
+  "@productSaveDiscount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "productReviewCount": "{count, plural, =1{1 review} other{{count} reviews}}",
+  "@productReviewCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productShareText": "Check out {title} ({price}) on {app}",
+  "@productShareText": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      },
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "productShareTextFromStore": "Check out {title} ({price}) from {store} on {app}",
+  "@productShareTextFromStore": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      },
+      "price": {
+        "type": "String"
+      },
+      "store": {
+        "type": "String"
+      },
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "dishInvalid": "Invalid dish",
+  "dishNotFound": "Dish not found",
+  "dishLoadFailed": "We couldn't load this dish.",
+  "dishNoteHint": "Add a note for the kitchen…",
+  "dishUnavailableNow": "This dish can't be ordered right now.",
+  "dishAddItem": "Add item",
+  "dishRuleChooseOne": "Choose 1",
+  "dishRuleUpToOne": "Choose up to 1",
+  "dishRuleChooseN": "Choose {count}",
+  "@dishRuleChooseN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dishRuleChooseRange": "Choose {min} to {max}",
+  "@dishRuleChooseRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "dishRuleUpToN": "Choose up to {count}",
+  "@dishRuleUpToN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dishRuleAtLeastN": "Choose at least {count}",
+  "@dishRuleAtLeastN": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "dishPickRequired": "Please choose a {group}.",
+  "@dishPickRequired": {
+    "placeholders": {
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "dishPickAtLeast": "Pick at least {count} from {group}.",
+  "@dishPickAtLeast": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "group": {
+        "type": "String"
+      }
+    }
+  },
+  "dishOptionUnavailable": "Unavailable",
+  "common2TryAgain": "Try again",
+  "common2GoBack": "Go back",
+  "common2NetworkError": "Could not reach the server. Check your connection and try again.",
+  "common2SessionExpired": "Your session has expired. Please sign in again.",
+  "authResendCode": "Resend code",
+  "authCodeResent": "We sent you a new code.",
+  "authTermsApp": "By continuing you agree to {app}'s Terms & Privacy Policy.",
+  "@authTermsApp": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbWelcomeSlide1BodyApp": "Aim your camera at anything you like — {app} finds it from sellers near you.",
+  "@onbWelcomeSlide1BodyApp": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "onbSplashTagline": "Everything you need, delivered fast.",
+  "onbEmailHint": "name@example.com",
+  "profileShopping": "Shopping",
+  "profileAccount": "Account",
+  "profileMyOrders": "My orders",
+  "profileMessages": "Messages",
+  "profileAddresses": "Addresses",
+  "profileAddContact": "Add your contact details",
+  "profileYourAccount": "Your account",
+  "profileWalletBalance": "Wallet balance",
+  "settingsTerms": "Terms of service",
+  "settingsPrivacy": "Privacy policy",
+  "addressAddNew": "Add new address",
+  "addressDefaultHint": "Tap an address to make it your default — new orders are delivered there.",
+  "addressEmptyTitle": "No saved addresses yet",
+  "addressEmptyBody": "Add one so checkout knows where to send your orders.",
+  "addressDefaultBadge": "Default",
+  "addressEditTitle": "Edit address",
+  "addressAddTitle": "Add address",
+  "addressSearchLabel": "Search address",
+  "addressSearchHint": "Street, area or landmark",
+  "addressLine2Label": "Apartment, floor, building (optional)",
+  "addressLine2Hint": "Apt 4B",
+  "addressNoteLabel": "Delivery note (optional)",
+  "addressNoteHint": "Leave at door",
+  "addressSaveAs": "Save as",
+  "addressCustomLabelHint": "Mom's place",
+  "addressSaveChanges": "Save changes",
+  "addressSave": "Save address",
+  "addressDeleteTitle": "Delete this address?",
+  "addressDeleteBody": "It will be removed from your account.",
+  "addressSetDefault": "Set as default",
+  "addressSetDefaultBody": "Orders are delivered here unless you change it.",
+  "addressErrorPickStreet": "Search for your address and pick it from the list.",
+  "addressErrorPickFromSearch": "Pick the address from search so we can check delivery.",
+  "addressErrorName": "Give this address a name.",
+  "walletAvailableBalance": "Available balance",
+  "walletTopUp": "Top up",
+  "walletTransactions": "Transactions",
+  "walletNoActivity": "No wallet activity yet.",
+  "walletLoadFailed": "We couldn't load your wallet.",
+  "walletTopUpTitle": "Top up wallet",
+  "walletTopUpAdded": "Added {amount} to your wallet.",
+  "@walletTopUpAdded": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletOtherAmount": "Enter another amount",
+  "walletPayWith": "Pay with",
+  "walletAddFunds": "Add funds",
+  "walletAddAmount": "Add {amount}",
+  "@walletAddAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletInvalidAmount": "Enter a valid amount.",
+  "walletMinTopUp": "Minimum top-up is {amount}.",
+  "@walletMinTopUp": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletMaxTopUp": "Maximum top-up is {amount}.",
+  "@walletMaxTopUp": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletChooseMethod": "Choose a payment method first.",
+  "ordersTabActive": "Active",
+  "ordersTabPast": "Past",
+  "ordersCannotReorder": "Cannot reorder",
+  "ordersItemsUnavailable": "These items are no longer available.",
+  "ordersLoadFailed": "We couldn't load your orders.",
+  "ordersEmptyActiveTitle": "No orders in progress",
+  "ordersEmptyActiveBody": "Your live orders and their progress will show up here.",
+  "ordersEmptyPastTitle": "No past orders yet",
+  "ordersEmptyPastBody": "Delivered and cancelled orders are kept here.",
+  "ordersThisWeek": "This week",
+  "ordersEarlier": "Earlier",
+  "ordersItemCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@ordersItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersStatusPreparing": "{status} · preparing",
+  "@ordersStatusPreparing": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersArrivingSoon": "Arriving soon",
+  "ordersArrivingIn": "Arriving in ~{minutes} min",
+  "@ordersArrivingIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "ordersRiderNearby": "{eta} · {rider} is nearby",
+  "@ordersRiderNearby": {
+    "placeholders": {
+      "eta": {
+        "type": "String"
+      },
+      "rider": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersWaitingStore": "Waiting for the store to confirm",
+  "ordersWaitingRestaurant": "Waiting for the restaurant to confirm",
+  "ordersWaitingPharmacist": "Waiting for the pharmacist to confirm",
+  "ordersWaitingCourier": "Waiting for the courier to confirm",
+  "ordersPreparing": "Preparing your order",
+  "ordersEstimatedDelivery": "Estimated delivery {time}",
+  "@ordersEstimatedDelivery": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersTrack": "Track",
+  "ordersDelivered": "Delivered",
+  "ordersReorder": "Reorder",
+  "ordersRate": "Rate order",
+  "ordersReceipt": "Receipt",
+  "ordersPlacedOn": "Placed {date}",
+  "@ordersPlacedOn": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersPaid": "Paid",
+  "ordersUnpaid": "Not paid",
+  "trackingCancelTitle": "Cancel order?",
+  "trackingCancelOrder": "Cancel order",
+  "trackingKeepIt": "Keep it",
+  "trackingCancelBody": "The store will be notified and any payment will be refunded.",
+  "trackingCancelled": "Your order has been cancelled.",
+  "trackingCancelFailed": "This order could no longer be cancelled.",
+  "trackingOrderFallback": "Order",
+  "trackingNotFound": "This order could not be found.",
+  "trackingLoadFailed": "We couldn't load this order.",
+  "trackingStore": "Store",
+  "trackingDeliveryAddress": "Delivery address",
+  "trackingRider": "Rider",
+  "trackingAboutMin": "About {minutes} min",
+  "@trackingAboutMin": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "trackingArrivingIn": "Arriving in about {minutes} min",
+  "@trackingArrivingIn": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "trackingLive": "Live",
+  "trackingMinAway": "{minutes} min away",
+  "@trackingMinAway": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "trackingOrderStatus": "Order status",
+  "trackingConfirmedBy": "Confirmed by {store}",
+  "@trackingConfirmedBy": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingItems": "Items ({count})",
+  "@trackingItems": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trackingDiscount": "Discount",
+  "trackingDelivery": "Delivery",
+  "trackingServiceFee": "Service fee",
+  "trackingTip": "Tip",
+  "chatSayHelloRider": "Say hello to your rider",
+  "chatSayHelloDoctor": "Say hello to your doctor",
+  "chatSayHelloStore": "Say hello to the store",
+  "chatHintRider": "Message your rider…",
+  "chatHintDoctor": "Message your doctor…",
+  "chatHintStore": "Message the store…",
+  "chatTypeRider": "Rider",
+  "chatTypeDoctor": "Doctor",
+  "chatTypeStore": "Store",
+  "chatQrWhereAreYou": "Where are you?",
+  "chatQrAtGate": "I'm at the gate",
+  "chatQrCallMe": "Please call me",
+  "chatQrThanks": "Thanks!",
+  "chatQrDoctorHello": "Hello, doctor",
+  "chatQrDoctorMedication": "I have a question about my medication",
+  "chatQrDoctorSymptoms": "I'd like to describe my symptoms",
+  "chatQrStoreReady": "Is my order ready?",
+  "chatQrStoreChange": "Can I change my order?",
+  "chatSendFailed": "Couldn't send",
+  "chatSendFailedBody": "Please try again.",
+  "chatNotFound": "Conversation not found.",
+  "chatOrderTagId": "Order #{id}",
+  "@chatOrderTagId": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "chatNow": "Now",
+  "chatMinutesShort": "{count}m",
+  "@chatMinutesShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatDaysShort": "{count}d",
+  "@chatDaysShort": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "chatSearchHint": "Search messages",
+  "chatEmpty": "No chats yet.\nOpen an active delivery to message your rider.",
+  "chatYouPrefix": "You: {text}",
+  "@chatYouPrefix": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "chatNoMessages": "No messages yet",
+  "navHome": "Home",
+  "navCart": "Cart",
+  "navProfile": "Profile",
+  "homeModuleFood": "Food",
+  "foodCravingTitle": "What are you craving?",
+  "foodRestaurants": "Restaurants",
+  "foodLoadFailed": "We couldn't load restaurants. Check your connection and try again.",
+  "foodFilterAll": "All",
+  "foodFilterNearby": "Nearby",
+  "foodFilterTopRated": "Top rated",
+  "foodFilterOffers": "Offers",
+  "foodFilterFreeDelivery": "Free delivery",
+  "foodFilterUnder30": "Under 30 min",
+  "foodTopRatedNearYou": "Top rated near you",
+  "foodTrendingNow": "Trending now",
+  "foodOffersForYou": "Offers for you",
+  "foodFastestNearYou": "Fastest near you",
+  "foodSearchHint": "Search dishes & restaurants",
+  "foodNoRestaurantsMatch": "No restaurants match this filter yet",
+  "foodFreeDelivery": "Free delivery",
+  "foodVerifiedStore": "Verified store",
+  "foodRestaurantLoadFailed": "We couldn't load this restaurant.",
+  "foodRatingsCount": "{count} ratings",
+  "@foodRatingsCount": {
+    "placeholders": {
+      "count": {
+        "type": "String"
+      }
+    }
+  },
+  "foodDeliveryTime": "Delivery time",
+  "foodDeliveryFee": "Delivery fee",
+  "foodMenuPopular": "Popular",
+  "foodNoItemsInCategory": "No items in this category",
+  "foodSearchIdleTitle": "Find restaurants",
+  "foodSearchIdleBody": "Search by restaurant name or a dish on the menu",
+  "foodSearchFailed": "Search failed. Check your connection and try again.",
+  "foodSearchNoResults": "No restaurants for “{query}”",
+  "@foodSearchNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "foodSearchFieldHint": "Search restaurants & dishes",
+  "promoKicker": "PROMO",
+  "categoryLoadFailed": "Could not load this category. Check your connection and try again.",
+  "categoryNotFound": "This category isn't available.",
+  "categoryStoresNearYou": "Stores near you",
+  "categoryPopularNow": "Popular right now",
+  "categorySeeAllCount": "See all {count}",
+  "@categorySeeAllCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryEmpty": "Nothing in this category in your area yet.",
+  "categoryStoreCount": "{count, plural, =1{1 store} other{{count} stores}}",
+  "@categoryStoreCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "categorySearchIn": "Search in {category}",
+  "@categorySearchIn": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "categoryAllTitle": "All categories",
+  "categoryBrowseCount": "{count, plural, =1{Browse 1 department} other{Browse {count} departments}}",
+  "@categoryBrowseCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "categoryListLoadFailed": "Could not load categories. Check your connection and try again.",
+  "categoryListEmpty": "No categories yet.",
+  "promoFromPrice": "From {price}",
+  "@promoFromPrice": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "promoPercentOff": "{percent}% off",
+  "@promoPercentOff": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "promoAmountOff": "{amount} off",
+  "@promoAmountOff": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "promoSpecialPrice": "Special price",
+  "promoSpecialOffer": "Special offer",
+  "promoLoadFailed": "Could not load this promotion. Check your connection and try again.",
+  "promoNotFound": "This promotion has ended or isn't available.",
+  "promoProductCount": "{count, plural, =0{No products} =1{1 product} other{{count} products}}",
+  "@promoProductCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "promoNoProducts": "No products in this promotion in your area yet.",
+  "promoUseCode": "Use code {code}",
+  "@promoUseCode": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "searchMatchCount": "{count, plural, =0{No matches} =1{1 match} other{{count} matches}}",
+  "@searchMatchCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchRankedBySimilarity": "Ranked by similarity",
+  "searchRecent": "Recent",
+  "searchNoRecent": "No recent searches",
+  "searchTrending": "Trending near you",
+  "searchNoTrending": "No trending searches yet",
+  "searchSnapCardBody": "Can't describe it? Point your camera at it.",
+  "searchPharmacyAll": "All",
+  "searchPharmacyPrescription": "Prescription",
+  "searchPharmacyOtc": "Over-the-counter",
+  "searchPharmacyBrand": "Brand",
+  "searchFilters": "Filters",
+  "searchFiltersCount": "Filters ({count})",
+  "@searchFiltersCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchSortBy": "Sort by",
+  "searchSortRelevance": "Best match",
+  "searchSortPrice": "Lowest price",
+  "searchSortRating": "Top rated",
+  "searchSortNewest": "Newest",
+  "searchItemCount": "{count, plural, =0{No items} =1{1 item} other{{count} items}}",
+  "@searchItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchResultCount": "{count, plural, =0{No results} =1{1 result} other{{count} results}}",
+  "@searchResultCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchShowResults": "{count, plural, =0{No results} =1{Show 1 result} other{Show {count} results}}",
+  "@searchShowResults": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchLoadFailed": "Could not load results. Check your connection and try again.",
+  "searchNoProducts": "No products found",
+  "searchNoResultsFor": "No results for “{term}”",
+  "@searchNoResultsFor": {
+    "placeholders": {
+      "term": {
+        "type": "String"
+      }
+    }
+  },
+  "searchVisualMatches": "Visual matches",
+  "searchHintGrocery": "Search grocery",
+  "searchHintProducts": "Search products",
+  "searchRxBadge": "Rx",
+  "searchOtcBadge": "OTC",
+  "searchPrice": "Price",
+  "searchPriceMin": "Min",
+  "searchPriceMax": "Max",
+  "searchInStockOnly": "In stock only",
+  "searchReset": "Reset",
+  "cartAddMoreItems": "Add more items",
+  "cartBackToCarts": "Back to your carts",
+  "cartCheckout": "Checkout",
+  "cartDeliveryIn": "Delivery in {eta}",
+  "@cartDeliveryIn": {
+    "placeholders": {
+      "eta": {
+        "type": "String"
+      }
+    }
+  },
+  "cartEmptyBody": "Add items from grocery, a restaurant, or a shop to get started.",
+  "cartEmptyTitle": "Your carts are empty",
+  "cartFeesAtCheckout": "Delivery, service fee, tip and promo codes are calculated at checkout.",
+  "cartGoToCheckout": "{count, plural, =1{1 item} other{{count} items}} · Checkout · {subtotal}",
+  "@cartGoToCheckout": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "subtotal": {
+        "type": "String"
+      }
+    }
+  },
+  "cartItemsSubtotal": "{count, plural, =1{1 item} other{{count} items}} · {subtotal}",
+  "@cartItemsSubtotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "subtotal": {
+        "type": "String"
+      }
+    }
+  },
+  "cartKindGrocery": "Grocery",
+  "cartKindRestaurant": "Restaurant",
+  "cartKindShop": "Shop",
+  "cartQtyTimes": "{qty}×",
+  "@cartQtyTimes": {
+    "placeholders": {
+      "qty": {
+        "type": "int"
+      }
+    }
+  },
+  "cartStartShopping": "Start shopping",
+  "cartThisCartEmpty": "This cart is empty",
+  "cartYourCarts": "Your carts",
+  "checkoutAddMore": "Add more",
+  "checkoutAddressLoadError": "Could not load your saved addresses.",
+  "checkoutBasketEmpty": "This basket is empty.",
+  "checkoutCalculating": "Calculating your total…",
+  "checkoutChange": "Change",
+  "checkoutCustomTipInvalid": "Enter a valid amount.",
+  "checkoutCustomTipMax": "Tips can be at most {amount}.",
+  "@checkoutCustomTipMax": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutCustomTipSet": "Set tip",
+  "checkoutCustomTipTitle": "Custom tip",
+  "checkoutDeliverTo": "Deliver to",
+  "checkoutDeliveryFee": "Delivery fee",
+  "checkoutDiscount": "Discount",
+  "checkoutErrorLoadMethodsOffline": "Could not load payment methods. Check your connection.",
+  "checkoutEta": "Estimated delivery in about {minutes} min",
+  "@checkoutEta": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "checkoutNoAddress": "No delivery address yet. Tap Change to add one.",
+  "checkoutOrderUnpaidTitle": "Order saved — not paid",
+  "checkoutPayment": "Payment",
+  "checkoutPaymentProcessing": "Your payment for order {orderNumber} is still processing. We will update the order once it clears.",
+  "@checkoutPaymentProcessing": {
+    "placeholders": {
+      "orderNumber": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutPlaceFailed": "Could not place your order.",
+  "checkoutPlaceOrder": "Place order",
+  "checkoutPlaceOrderTotal": "Place order · {total}",
+  "@checkoutPlaceOrderTotal": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutPromoApplied": "{code} applied",
+  "@checkoutPromoApplied": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutPromoDiscount": "Promo ({code})",
+  "@checkoutPromoDiscount": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutPromoHint": "Enter promo code",
+  "checkoutPromoInvalid": "This promo code is not valid for this order.",
+  "checkoutPromoTitle": "Promo code",
+  "checkoutQuoteNetworkError": "Could not calculate your total. Check your connection and try again.",
+  "checkoutRiderTip": "Rider tip",
+  "checkoutRxRequired": "One or more items need an approved prescription. Tap to upload one.",
+  "checkoutServiceFee": "Service fee",
+  "checkoutSetDeliveryLocation": "Set delivery location",
+  "checkoutSingleStoreNote": "Single-store checkout — one delivery from your cart.",
+  "checkoutTipOther": "Other",
+  "checkoutTipYourRider": "Tip your rider",
+  "checkoutTitle": "Checkout",
+  "checkoutYourOrder": "Your order",
+  "consultBookTitle": "Book consultation",
+  "consultBookingFailed": "Could not book the consultation. Please try again.",
+  "consultButton": "Consult · {fee}",
+  "@consultButton": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "consultChatOnlyNote": "Video calling is coming soon — this consultation takes place over chat.",
+  "consultMethodsError": "Could not load payment methods.",
+  "consultRetryPayment": "Retry payment · {fee}",
+  "@consultRetryPayment": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "consultUnpaidSaved": "Your consultation is booked but not paid yet — tap Retry payment to pay for it.",
+  "doctorAvailableNow": "Available now",
+  "doctorBook": "Book",
+  "doctorConsult": "Consult",
+  "doctorEmpty": "No doctors available for this specialty right now.",
+  "doctorEmptyOnline": "No doctors are online for this specialty right now.",
+  "doctorFeePrefix": "Fee",
+  "doctorHeroFrom": "from {fee} per consultation",
+  "@doctorHeroFrom": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorHeroOnline": "{count} online now",
+  "@doctorHeroOnline": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "doctorHeroTitle": "Talk to a doctor",
+  "doctorHeroVerified": "Verified doctors",
+  "doctorListSubtitle": "Chat consultations with verified doctors",
+  "doctorListTitle": "Consult a doctor",
+  "doctorLoadError": "Could not load doctors. Check your connection and try again.",
+  "doctorNextPrefix": "Next:",
+  "doctorOnlineNow": "Online now",
+  "doctorSpecialtyChild": "Child",
+  "doctorSpecialtyDental": "Dental",
+  "doctorSpecialtyGeneral": "General",
+  "doctorSpecialtyMental": "Mental health",
+  "doctorSpecialtySkinHair": "Skin & hair",
+  "doctorSpecialtyWomens": "Women's health",
+  "doctorUnavailable": "Unavailable",
+  "doctorVerifiedNote": "All doctors are verified. Get a digital prescription you can fill in the app.",
+  "doctorYearsExp": "{years, plural, =1{1 yr exp} other{{years} yrs exp}}",
+  "@doctorYearsExp": {
+    "placeholders": {
+      "years": {
+        "type": "int"
+      }
+    }
+  },
+  "labAddAddress": "Add address",
+  "labAdded": "Added",
+  "labAvailableSlots": "Available slots",
+  "labBookFailed": "Could not book your slot. Please try again.",
+  "labBooked": "Lab test booked. A phlebotomist will visit at your chosen slot.",
+  "labCatalogSubtitle": "Home sample collection",
+  "labCatalogTitle": "Book a lab test",
+  "labChooseSlotCount": "{count, plural, =1{Choose a slot · 1 test} other{Choose a slot · {count} tests}}",
+  "@labChooseSlotCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "labCollectionAddress": "Collection address",
+  "labEmptyCatalog": "No lab tests are available right now.",
+  "labHomeCollectionBody": "A phlebotomist visits you at the slot you choose.",
+  "labHomeCollectionTitle": "Free home sample collection",
+  "labIndividualTests": "Individual tests",
+  "labLoadError": "Could not load lab tests. Check your connection and try again.",
+  "labNoAddresses": "No saved addresses yet.",
+  "labNoFasting": "No fasting",
+  "labNoResults": "No tests match \"{query}\".",
+  "@labNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "labParameters": "{count, plural, =1{1 parameter} other{{count} parameters}}",
+  "@labParameters": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "labPopularPackages": "Popular packages",
+  "labReportIn": "Report {time}",
+  "@labReportIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "labSearchHint": "Search tests, e.g. CBC, thyroid…",
+  "labSlotLabel": "{day} · {time}",
+  "@labSlotLabel": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "labSlotPassed": "That slot has passed. Please pick another one.",
+  "labSlotTitle": "Choose a slot",
+  "labStepLoadError": "Could not load your addresses and payment methods.",
+  "patientAddFailed": "Could not add this person. Please try again.",
+  "patientAddMember": "Add member",
+  "patientAddTitle": "Add family member",
+  "patientMyself": "Myself",
+  "patientName": "Name",
+  "patientNameHint": "Full name",
+  "patientRelation": "Relation",
+  "patientRelationChild": "Child",
+  "patientRelationOther": "Other",
+  "patientRelationParent": "Parent",
+  "patientRelationSpouse": "Spouse",
+  "patientWhoFor": "Who is this for?",
+  "payRefunded": "This payment was refunded.",
+  "payStillProcessing": "Your payment is still processing.",
+  "payWith": "Pay with",
+  "rxApproveAndPay": "Approve & pay",
+  "rxDropzoneBody": "Clear photo or PDF · JPG, PNG · up to 10 MB",
+  "rxExpiredBody": "Upload a new prescription to order again.",
+  "rxExpiredTitle": "This prescription has expired",
+  "rxFiles": "Files",
+  "rxFilesAdded": "{count, plural, =1{1 file added} other{{count} files added}}",
+  "@rxFilesAdded": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rxFilesCount": "{count, plural, =1{1 file} other{{count} files}}",
+  "@rxFilesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rxForPatient": "For {name}",
+  "@rxForPatient": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rxGallery": "Gallery",
+  "rxHow1Body": "Snap a photo or attach a file from your doctor.",
+  "rxHow2Body": "A licensed pharmacist checks the dosage and confirms the price.",
+  "rxHow2Title": "Pharmacist reviews it",
+  "rxHow3Body": "We send you the quote — you approve it before we prepare your order.",
+  "rxHow4Body": "Discreet delivery to your address.",
+  "rxHow4Title": "Delivered to your door",
+  "rxHowItWorks": "How it works",
+  "rxListEmptyBody": "Upload a prescription and a pharmacist will review it and send you a quote.",
+  "rxListEmptyTitle": "No prescriptions yet",
+  "rxListItemTitle": "Prescription #{id}",
+  "@rxListItemTitle": {
+    "placeholders": {
+      "id": {
+        "type": "String"
+      }
+    }
+  },
+  "rxListTitle": "My prescriptions",
+  "rxLoadError": "Could not load your prescriptions. Check your connection and try again.",
+  "rxPayStartFailed": "Could not start payment. Please try again.",
+  "rxPaymentConfirmed": "Payment confirmed. Your pharmacy order is on its way.",
+  "rxPharmacistQuote": "Pharmacist quote",
+  "rxPrivacyNote": "Your prescription is private. Only the assigned pharmacist can view it.",
+  "rxQuoteAmount": "Quote: {amount}",
+  "@rxQuoteAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "rxRejectedTitle": "Could not be fulfilled",
+  "rxSendToPharmacist": "Send to pharmacist",
+  "rxStatusApproved": "Confirmed",
+  "rxStatusExpired": "Expired",
+  "rxStatusLoadError": "Could not load this prescription.",
+  "rxStatusQuoted": "Quote ready",
+  "rxStatusRejected": "Rejected",
+  "rxStatusSubmitted": "Submitted",
+  "rxStatusTitle": "Prescription status",
+  "rxStatusUnderReview": "Pharmacist reviewing",
+  "rxStepApprovedBody": "Preparing your order for delivery.",
+  "rxStepQuotedBody": "Approve and pay to confirm your order.",
+  "rxStepReviewBody": "Checking the dosage and availability.",
+  "rxStepSubmittedBody": "A pharmacist will review it shortly.",
+  "rxSubmitFailed": "Could not send your prescription. Please try again.",
+  "rxTakePhoto": "Take photo",
+  "rxUploadCta": "Upload a prescription",
+  "rxUploadSubtitle": "Reviewed by a licensed pharmacist",
+  "rxUploadTitle": "Order with prescription",
+  "rxUploadYourRx": "Upload your prescription",
+  "rxViewMyOrders": "View my orders",
+  "rxViewOrder": "View order",
+  "labConfirmBooking": "Confirm booking · {total}",
+  "@labConfirmBooking": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingUnpaidTitle": "Payment not completed",
+  "trackingUnpaidBody": "Your order is saved but hasn't been paid yet.",
+  "trackingPayNow": "Pay now",
+  "trackingPaymentReceived": "Payment received.",
+  "trackingChooseMethod": "Choose a payment method",
+  "homeSetDeliveryLocation": "Set delivery location",
+  "homeDeliverTo": "Deliver to",
+  "homeNotifications": "Notifications",
+  "homeSearchEverything": "Search everything",
+  "homeSnapToShop": "Snap to shop",
+  "homeWhatDoYouNeed": "What do you need?",
+  "homePopularNearYou": "Popular near you",
+  "homeOrderAgain": "Order again",
+  "homeMyOrders": "My orders",
+  "homeDeliveryFeeAmount": "{amount} delivery",
+  "@homeDeliveryFeeAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "homeLoadFailedTitle": "We couldn't load your feed",
+  "homeLoadFailedBody": "Check your internet connection and try again.",
+  "homeEmptyNoLocationTitle": "Set your delivery location",
+  "homeEmptyNoLocationBody": "Tell us where you are and we'll show stores and products that can reach you.",
+  "homeEmptyNoStoresTitle": "No stores nearby",
+  "homeEmptyNoStoresBody": "Nothing is delivering to this area right now. Check back soon or try another address.",
+  "homeEmptyChooseLocation": "Choose location",
+  "homeChangeLocation": "Change delivery location",
+  "homeThisAddress": "this address",
+  "homeNoCoverageTitle": "We don't deliver here yet",
+  "homeNoCoverageBody": "We don't deliver to {location} yet. Choose an address in an area we serve.",
+  "@homeNoCoverageBody": {
+    "placeholders": {
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "homeNoCoverageBodyBrand": "{app} doesn't deliver to {location} yet. Choose an address in an area we serve.",
+  "@homeNoCoverageBodyBrand": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "location": {
+        "type": "String"
+      }
+    }
+  },
+  "homeModuleGrocery": "Grocery",
+  "homeModulePharmacy": "Pharmacy",
+  "homeModuleShops": "Shops",
+  "homeModuleParcel": "Send a parcel",
+  "homeModuleFoodSubtitle": "Restaurants near you",
+  "homeModuleGrocerySubtitle": "Fresh & daily needs",
+  "homeModulePharmacySubtitle": "Meds & wellness",
+  "homeModuleShopsSubtitle": "Everything else",
+  "homeModuleParcelSubtitle": "Courier a package across town",
+  "homeComingSoon": "Coming soon",
+  "homeModuleComingSoonBody": "This service isn't available in your area yet.",
+  "homeModuleOnTheWay": "{module} is on the way",
+  "@homeModuleOnTheWay": {
+    "placeholders": {
+      "module": {
+        "type": "String"
+      }
+    }
+  },
+  "homeAddressNeedsPin": "This address needs a map location. Please add it again.",
+  "homeNoSavedAddresses": "No saved addresses yet. Add one to get started.",
+  "homeAddNewAddress": "Add new address",
+  "homeAddressDefault": "Default",
+  "homeAddressActive": "Active",
+  "homeCartOutOfZoneTitle": "Some baskets can't be delivered here",
+  "homeCartOutOfZoneBody": "{stores} doesn't deliver to your new address. Remove these items from your cart?",
+  "@homeCartOutOfZoneBody": {
+    "placeholders": {
+      "stores": {
+        "type": "String"
+      }
+    }
+  },
+  "homeCartOutOfZoneKeep": "Keep for now",
+  "homeCartOutOfZoneRemove": "Remove",
+  "grocerySearchHint": "Search groceries",
+  "grocerySearchProducts": "Search products",
+  "groceryStoreName": "{app} Grocery",
+  "@groceryStoreName": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      }
+    }
+  },
+  "groceryDeliveryIn": "Delivery in {eta}",
+  "@groceryDeliveryIn": {
+    "placeholders": {
+      "eta": {
+        "type": "String"
+      }
+    }
+  },
+  "groceryChange": "Change",
+  "groceryShopByCategory": "Shop by category",
+  "groceryHighlightsTitle": "Highlights of the week",
+  "groceryBrandAisleTitle": "Fresh picks",
+  "groceryBestSellers": "Best sellers near you",
+  "groceryFreeDeliveryUnlocked": "You've got free delivery",
+  "groceryAddForFreeDelivery": "Add {amount} for free delivery",
+  "@groceryAddForFreeDelivery": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "groceryItemCount": "{count, plural, =1{1 item} other{{count} items}}",
+  "@groceryItemCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "groceryAisleEmpty": "No products in this aisle yet.",
+  "groceryAisleLoadFailed": "We couldn't load this aisle. Check your connection and try again.",
+  "grocerySearchIn": "Search in {category}",
+  "@grocerySearchIn": {
+    "placeholders": {
+      "category": {
+        "type": "String"
+      }
+    }
+  },
+  "pharmacySearchHint": "Search medicines & health products",
+  "pharmacyRxTitle": "Order with prescription",
+  "pharmacyRxBody": "Upload your Rx — a licensed pharmacist fills & delivers it.",
+  "pharmacyMyPrescriptions": "My prescriptions",
+  "pharmacyFindMedicine": "Find a medicine",
+  "pharmacyConsultDoctor": "Consult a doctor",
+  "pharmacyBookLabTest": "Book a lab test",
+  "pharmacyShopByNeed": "Shop by health need",
+  "pharmacyWellness": "Wellness essentials",
+  "pharmacyVitamins": "Vitamins & supplements",
+  "pharmacyColdFlu": "Cold & flu care",
+  "pharmacyPainRelief": "Pain relief",
+  "pharmacyAssuranceTitle": "Genuine medicines.",
+  "pharmacyAssuranceBody": "Every order is checked by a licensed pharmacist.",
+  "shopsSearchHint": "Search products & brands",
+  "shopsCategories": "Categories",
+  "shopsTopStores": "Top stores",
+  "shopsAllShops": "All shops",
+  "shopsNoneNearby": "No shops nearby yet",
+  "shopsLoadFailed": "We couldn't load shops. Check your connection and try again.",
+  "parcelSubtitle": "Door-to-door courier",
+  "parcelTrackLast": "Check your last parcel",
+  "parcelChooseVehicle": "Choose a vehicle",
+  "parcelPackageDetails": "Package details",
+  "parcelPickupFrom": "Pick up from",
+  "parcelPickupFromTitle": "Pick up from",
+  "parcelLocatingPickup": "Finding your location…",
+  "parcelAddPickup": "Add a pickup address",
+  "parcelDropOffAt": "Drop off at",
+  "parcelDropOffTitle": "Drop off at",
+  "parcelAddDestination": "Add a destination address",
+  "parcelContents": "Contents",
+  "parcelContentsHint": "Documents, food, electronics…",
+  "parcelEstFare": "Est. fare",
+  "parcelDistanceKm": "{distance} km",
+  "@parcelDistanceKm": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "parcelDistanceMi": "{distance} mi",
+  "@parcelDistanceMi": {
+    "placeholders": {
+      "distance": {
+        "type": "String"
+      }
+    }
+  },
+  "parcelFindCourier": "Find a courier",
+  "parcelPhotoUploadFailed": "We couldn't upload the photo. Remove it or try again.",
+  "parcelRequestFailed": "Could not request a courier. Please try again.",
+  "parcelAddressSearchFailed": "Address search failed. Check your connection and try again.",
+  "parcelVehicleBike": "Bike",
+  "parcelVehicleCar": "Car",
+  "parcelVehicleVan": "Van",
+  "parcelUpToKg": "≤ {kg} kg",
+  "@parcelUpToKg": {
+    "placeholders": {
+      "kg": {
+        "type": "int"
+      }
+    }
+  },
+  "parcelWeightUpTo1": "≤ 1 kg",
+  "parcelWeight1To5": "1–5 kg",
+  "parcelWeight5To20": "5–20 kg",
+  "parcelWeightOver20": "20+ kg",
+  "parcelCategoryDocuments": "Documents",
+  "parcelCategoryFood": "Food",
+  "parcelCategoryElectronics": "Electronics",
+  "parcelCategoryClothing": "Clothing",
+  "parcelCategoryGifts": "Gifts",
+  "parcelCategoryOther": "Other",
+  "parcelWhatSending": "What are you sending?",
+  "parcelDescribeContents": "Describe the contents",
+  "parcelDescribeHint": "e.g. 2 sealed envelopes with legal papers, handle upright.",
+  "parcelApproxWeight": "Approx. weight",
+  "parcelDeclaredValue": "Declared value",
+  "parcelHandling": "Handling",
+  "parcelFragileTitle": "Fragile — handle with care",
+  "parcelFragileBody": "The courier is told to keep it upright and secure.",
+  "parcelAddPhoto": "Add a photo",
+  "parcelSaveDetails": "Save details",
+  "parcelStatusSearching": "We're finding you a courier",
+  "parcelStatusAssigned": "A courier is on the way",
+  "parcelStatusPickedUp": "Your parcel has been picked up",
+  "parcelStatusDelivered": "Your parcel was delivered",
+  "parcelStatusCancelled": "This request was cancelled",
+  "parcelStatusLoadFailed": "We couldn't load this request",
+  "parcelSearchingBody": "You'll get a notification once a courier accepts your parcel.",
+  "parcelStatusPullToRefresh": "Pull down to refresh the status.",
+  "parcelStatusStale": "Couldn't refresh — showing the last known status.",
+  "parcelDropOff": "Drop off",
+  "parcelVehicle": "Vehicle",
+  "parcelCourier": "Courier",
+  "parcelFare": "Fare",
+  "foodRestaurantNotFound": "This restaurant isn't available any more.",
+  "storePausedTitle": "Not taking orders right now",
+  "storePausedBody": "{store} has paused new orders. You can browse, and order once they're back.",
+  "@storePausedBody": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "optStockOutOfStock": "Out of stock",
+  "optStockLeft": "{count} left",
+  "@optStockLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "optStockOnlyLeft": "Only {count} left of {name}",
+  "@optStockOnlyLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      },
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "optStockLimitTitle": "Quantity limited",
+  "optStockChipOut": "{name} · Out of stock",
+  "@optStockChipOut": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursOpeningHours": "Opening hours",
+  "hoursShowSchedule": "Show opening hours",
+  "hoursHideSchedule": "Hide opening hours",
+  "hoursClosed": "Closed",
+  "hoursOpen24h": "Open 24 hours",
+  "hoursOpenNow": "Open now",
+  "hoursClosedNowTitle": "Closed right now",
+  "hoursOpensTodayAt": "Opens today at {time}",
+  "@hoursOpensTodayAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursOpensTomorrowAt": "Opens tomorrow at {time}",
+  "@hoursOpensTomorrowAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursOpensDayAt": "Opens {day} at {time}",
+  "@hoursOpensDayAt": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursBrowseNote": "You can still browse, and order once it opens.",
+  "hoursTagOpensAt": "Opens {time}",
+  "@hoursTagOpensAt": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursTagOpensTomorrow": "Opens tomorrow",
+  "hoursTagOpensDay": "Opens {day}",
+  "@hoursTagOpensDay": {
+    "placeholders": {
+      "day": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursTagPaused": "Paused",
+  "hoursStoreClosedTitle": "{store} is closed right now",
+  "@hoursStoreClosedTitle": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursAddWhenOpen": "You can add items once it opens.",
+  "hoursCartClosedNotice": "{store} is closed right now. You can place this order once it opens.",
+  "@hoursCartClosedNotice": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursCartPausedNotice": "{store} has paused new orders. You can place this order once they're back.",
+  "@hoursCartPausedNotice": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursCheckoutClosedBody": "Place order unlocks as soon as the store opens.",
+  "hoursCheckAgain": "Check again",
+  "hoursNoOpenStores": "No stores are open right now",
+  "screenIncreaseQuantity": "Increase quantity",
+  "screenDecreaseQuantity": "Decrease quantity",
+  "screenInCart": "{count} in cart",
+  "@screenInCart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "screenRx": "Rx",
+  "screenOfficialStore": "Official store",
+  "screenStorePaused": "Paused",
+  "screenFreeDeliveryUnlocked": "You've unlocked free delivery",
+  "screenAddMoreForFreeDelivery": "Add {amount} more for free delivery",
+  "@screenAddMoreForFreeDelivery": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "screenSoon": "Soon",
+  "screenDismiss": "Dismiss",
+  "screenSlideLabel": "Slide {index} of {count}",
+  "@screenSlideLabel": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "screenHeaderGreeting": "What would you like today?",
+  "screenLoadFailedTitle": "We couldn't load this page",
+  "screenLoadFailedBody": "Check your internet connection and try again.",
+  "screenRefreshFailed": "Couldn't refresh. Showing the last saved version.",
+  "screenNotFoundTitle": "This page isn't available",
+  "screenNotFoundBody": "It may have ended or moved. Try searching instead.",
+  "screenEmptyTitle": "Nothing here yet",
+  "screenEmptyBody": "Nothing in this section delivers to your area right now.",
+  "screenBrowseAisle": "Browse all items",
+  "screenSearchCategory": "Search this category",
+  "screenListEmpty": "Nothing to show here right now.",
+  "screenListLoadFailed": "We couldn't load this list.",
+  "screenListLoadMoreFailed": "Couldn't load more. Tap to try again.",
+  "screenNoMatches": "No stores match these filters.",
+  "screenEndsIn": "Ends in {time}",
+  "@screenEndsIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "screenCountdownDays": "{count}d",
+  "@screenCountdownDays": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "screenCountdownHours": "{count}h",
+  "@screenCountdownHours": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "screenCountdownMinutes": "{count}m",
+  "@screenCountdownMinutes": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "screenCountdownSeconds": "{count}s",
+  "@screenCountdownSeconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "screenStockLeft": "{count} left",
+  "@screenStockLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "screenCopyCode": "Copy code",
+  "screenCopied": "Copied",
+  "screenCouponCode": "Code {code}",
+  "@screenCouponCode": {
+    "description": "Coupon spotlight line before the minimum order, e.g. Code SAVE15",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "screenAllAisles": "All aisles",
+  "@screenAllAisles": {
+    "description": "Last tile of the bento category mosaic, opens every category"
+  },
+  "screenMinOrder": "Min. order {amount}",
+  "@screenMinOrder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "screenExpires": "Expires {date}",
+  "@screenExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "screenViewOrder": "View order",
+  "screenChipOpenNow": "Open now",
+  "screenChipFreeDelivery": "Free delivery",
+  "screenChipTopRated": "Top rated",
+  "screenChipUnder30": "Under 30 min",
+  "screenChipOffers": "Offers",
+  "screenChipNew": "New",
+  "screenCouponCopied": "Code {code} copied. We'll add it at checkout.",
+  "@screenCouponCopied": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "screenCouponCopiedStore": "Code {code} copied. We'll add it when you check out from {store}.",
+  "@screenCouponCopiedStore": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "screenPreviewBanner": "Preview — not live",
+  "screenPreviewInvalidTitle": "This preview link has expired",
+  "screenPreviewInvalidBody": "Create a new preview from the Screen Builder and scan it again.",
+  "reviewPromptTitle": "How was your order from {store}?",
+  "@reviewPromptTitle": {
+    "placeholders": {
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "reviewPromptSubtitle": "Your rating helps the store and other shoppers.",
+  "reviewPromptNotNow": "Not now",
+  "reviewPromptRateItems": "Rate the items too",
+  "rateItemsTitle": "Rate the items",
+  "rateItemsSubtitle": "Optional — your stars show on each product's page.",
+  "orderYourRating": "Your rating",
+  "orderRatingStore": "Store",
+  "orderRatingDelivery": "Delivery",
+  "cancelReasonTitle": "Why are you cancelling?",
+  "cancelReasonSubtitle": "This helps the store and us do better.",
+  "cancelReasonChangedMind": "Changed my mind",
+  "cancelReasonOrderedByMistake": "Ordered by mistake",
+  "cancelReasonWrongAddress": "Wrong delivery address",
+  "cancelReasonTakingTooLong": "Taking too long",
+  "cancelReasonPaymentIssue": "Problem with payment",
+  "cancelReasonFoundElsewhere": "Found a better option",
+  "cancelReasonOther": "Other reason",
+  "cancelReasonNoteHint": "Anything else we should know? (optional)",
+  "cancelReasonNoteRequired": "Tell us a little about the reason.",
+  "ordersPaymentPending": "Payment pending",
+  "ordersPaymentPendingHint": "Pay to send this order to the store",
+  "ordersBadgeRefunded": "Refunded",
+  "ordersBadgePartiallyRefunded": "Partially refunded",
+  "ordersBadgeCashOnDelivery": "Cash on delivery",
+  "ordersBadgeAwaitingPayment": "Awaiting payment",
+  "ordersRefundedAmount": "{amount} refunded",
+  "@ordersRefundedAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersCancelledBecause": "Reason: {reason}",
+  "@ordersCancelledBecause": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersDownloadReceipt": "Download PDF",
+  "ordersReceiptFailed": "Couldn't create the receipt. Please try again.",
+  "ordersReceiptPreparing": "Preparing your receipt…",
+  "trackingCancellationTitle": "Why it was cancelled",
+  "trackingRejectionTitle": "Why the store declined",
+  "trackingDeliveryProofTitle": "Delivery photo",
+  "trackingDeliveryProofBody": "Taken by your rider at the door.",
+  "trackingDeliveryProofFailed": "The photo couldn't be loaded.",
+  "trackingHistoryTitle": "Order history",
+  "trackingArrivingSoon": "Arriving soon",
+  "trackingGetHelp": "Get help with this order",
+  "trackingGetHelpHint": "Missing items, delays or payment issues",
+  "trackingPaymentRefundedNote": "{amount} has been refunded.",
+  "@trackingPaymentRefundedNote": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "helpWhatsApp": "WhatsApp",
+  "helpWhatsAppSubtitle": "Chat with us",
+  "helpOrderContextTitle": "Help with order {number}",
+  "@helpOrderContextTitle": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "helpOrderContextBody": "Contact us below and we'll know which order it's about.",
+  "helpOrderMessage": "Hi, I need help with order {number}.",
+  "@helpOrderMessage": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "helpOrderSubject": "Order {number}",
+  "@helpOrderSubject": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "helpPoliciesTitle": "Policies",
+  "helpRefundPolicy": "Refund policy",
+  "helpCookiePolicy": "Cookie policy",
+  "chatConsultationTag": "Doctor consultation",
+  "chatLoadEarlier": "Load earlier messages",
+  "notificationsRefreshFailed": "Couldn't refresh. Showing what we had.",
+  "accountDeleteTitle": "Delete account",
+  "accountDeleteIntro": "Your account is deleted {days} days after you confirm. Until then you can sign in and cancel.",
+  "@accountDeleteIntro": {
+    "placeholders": {
+      "days": {
+        "type": "int"
+      }
+    }
+  },
+  "accountDeleteIntroNow": "Your account is deleted shortly after you confirm.",
+  "accountDeleteWhatGoes": "What we delete",
+  "accountDeleteWhatStays": "What we keep",
+  "accountDeleteBlockedTitle": "Finish these first",
+  "accountDeleteWalletWarning": "Your wallet still has {amount}. Deleting your account gives it up, and it can't be refunded afterwards.",
+  "@accountDeleteWalletWarning": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteWalletConsent": "I understand I lose my wallet balance",
+  "accountDeleteReasonLabel": "Why are you leaving? (optional)",
+  "accountDeleteTypeToConfirm": "Type {word} to confirm",
+  "@accountDeleteTypeToConfirm": {
+    "placeholders": {
+      "word": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteConfirmWord": "DELETE",
+  "accountDeleteButton": "Delete my account",
+  "accountDeleteCodeTitle": "Confirm it's you",
+  "accountDeleteCodeBody": "Enter the 6-digit code we sent to {phone}.",
+  "@accountDeleteCodeBody": {
+    "placeholders": {
+      "phone": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteCodeButton": "Confirm and delete",
+  "accountDeletePendingTitle": "Deletion scheduled",
+  "accountDeletePendingBody": "Your account will be deleted on {date}. You can still change your mind until then.",
+  "@accountDeletePendingBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteCancelButton": "Cancel deletion",
+  "accountDeleteCancelled": "Deletion cancelled. Your account stays active.",
+  "accountDeleteScheduledToast": "Your account will be deleted on {date}. Sign in before then to cancel.",
+  "@accountDeleteScheduledToast": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteReauthNeeded": "Confirm it's you by signing in again.",
+  "accountDeletePromptTitle": "Your account is scheduled for deletion",
+  "accountDeletePromptBody": "It will be deleted on {date}. Do you want to keep it?",
+  "@accountDeletePromptBody": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "accountDeleteKeepButton": "Keep my account",
+  "accountDeleteContinueButton": "Continue with deletion",
+  "settingsSectionAccount": "Account",
+  "settingsDeleteAccount": "Delete account",
+  "settingsSignInMethods": "Sign-in methods",
+  "authLinkPhoneInUse": "This phone number belongs to an account that signs in another way. Sign in with Google or Apple, then add the number under Settings → Sign-in methods.",
+  "authLinkEmailInUse": "This email belongs to an account that signs in another way. Sign in that way first (for example with your phone number), then add Google or Apple under Settings → Sign-in methods.",
+  "authLinkConflict": "That sign-in method already belongs to another account with orders or money on it. Contact support to merge the two accounts.",
+  "authLinkAlreadyLinked": "This sign-in method is already linked to your account.",
+  "signInMethodsTitle": "Sign-in methods",
+  "signInMethodsIntro": "Add another way to sign in to this same account, so you never end up with two accounts.",
+  "signInMethodPhone": "Phone number",
+  "signInMethodGoogle": "Google",
+  "signInMethodApple": "Apple",
+  "signInMethodLinked": "Linked",
+  "signInMethodAdd": "Add",
+  "signInMethodAdded": "Sign-in method added.",
+  "signInMethodPhoneHint": "Phone number with country code, e.g. +92 300 1234567",
+  "signInMethodSendCode": "Send code",
+  "signInMethodVerify": "Verify",
+  "pushPrimerTitle": "Know where your order is",
+  "pushPrimerBody": "Turn on notifications to hear when your order is confirmed, on its way and delivered.",
+  "pushPrimerAllow": "Turn on notifications",
+  "pushPrimerLater": "Not now",
+  "routeNotFoundBody": "The link may be out of date. Head back home to keep shopping.",
+  "routeNotFoundHome": "Go to Home",
+  "cartItemOutOfStock": "{title} is out of stock right now.",
+  "@cartItemOutOfStock": {
+    "placeholders": {
+      "title": {
+        "type": "String"
+      }
+    }
+  },
+  "catalogAll": "All",
+  "foodMenuSearchHint": "Search this menu",
+  "foodMenuLoadFailed": "We couldn't load the menu.",
+  "foodMenuNoResults": "No dishes match “{query}”",
+  "@foodMenuNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "foodSoldOut": "Sold out",
+  "storeSearchHint": "Search this store",
+  "storeSearchNoResults": "No products match “{query}”",
+  "@storeSearchNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "promoEnded": "This offer has ended",
+  "promoStartsIn": "Starts in {time}",
+  "@promoStartsIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "promoEndsIn": "Ends in {time}",
+  "@promoEndsIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "cartIssueUnavailable": "No longer available — remove it to check out",
+  "cartIssueOutOfStock": "Out of stock — remove it to check out",
+  "cartIssueOptionUnavailable": "A choice you picked is no longer available",
+  "cartIssueOnlyLeft": "Only {count} left — lower the quantity",
+  "@cartIssueOnlyLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cartIssuePriceChanged": "Price updated (was {price})",
+  "@cartIssuePriceChanged": {
+    "placeholders": {
+      "price": {
+        "type": "String"
+      }
+    }
+  },
+  "cartFixItemsToCheckout": "Fix the items marked above to check out",
+  "ordersReorderSomeUnavailable": "{count, plural, =1{1 item is no longer available and was left out} other{{count} items are no longer available and were left out}}",
+  "@ordersReorderSomeUnavailable": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "snapTooManyRequests": "Too many searches in a row. Wait a minute and try again.",
+  "snapUnavailableTitle": "Photo search isn't available",
+  "snapUnavailableBody": "Type what you're looking for instead.",
+  "snapSearchByName": "Search by name",
+  "foodSearchDishes": "Dishes",
+  "engCouponCopied": "Code {code} copied — it's filled in at your next checkout",
+  "@engCouponCopied": {
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "engCouponEnded": "Ended",
+  "engCouponExpired": "Expired",
+  "engCouponExpires": "Valid until {date}",
+  "@engCouponExpires": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "engCouponMaxDiscount": "Up to {amount} off",
+  "@engCouponMaxDiscount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "engCouponMinSpend": "Min. order {amount}",
+  "@engCouponMinSpend": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "engCouponReferral": "Invite reward",
+  "engCouponUse": "Use",
+  "engCouponUsed": "Used",
+  "engCouponsEmptyBody": "Coupons you earn by inviting friends, or that we send you, appear here.",
+  "engCouponsEmptyTitle": "No coupons yet",
+  "engCouponsTitle": "My coupons",
+  "engFavouriteAdd": "Add to favourites",
+  "engFavouriteFailed": "Couldn't update your favourites. Please try again.",
+  "engFavouriteRemove": "Remove from favourites",
+  "engFavouriteSignIn": "Sign in to save favourites",
+  "engFavourites": "Favourites",
+  "engFavouritesEmptyItemsBody": "Tap the heart on any product to find it here later.",
+  "engFavouritesEmptyItemsTitle": "No saved items yet",
+  "engFavouritesEmptyStoresBody": "Tap the heart on a store or restaurant to keep it close.",
+  "engFavouritesEmptyStoresTitle": "No saved stores yet",
+  "engFavouritesItems": "Items",
+  "engFavouritesStores": "Stores",
+  "engPromoSaveFailed": "Couldn't save your promotions setting. Please try again.",
+  "engPromotionShareText": "Check out this offer: {name}\n{url}",
+  "@engPromotionShareText": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "engReferralApplied": "Code applied! Your reward arrives after your first order is delivered.",
+  "engReferralCodeHint": "Friend's invite code",
+  "engReferralEarned": "Earned",
+  "engReferralFieldLabel": "Invite code (optional)",
+  "engReferralHaveCode": "Got a friend's code?",
+  "engReferralHeadlineReward": "Earn {reward} for every friend whose first order is delivered.",
+  "@engReferralHeadlineReward": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "engReferralInvited": "Friends joined",
+  "engReferralMinOrder": "Their first order needs to be at least {amount}.",
+  "@engReferralMinOrder": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "engReferralNothing": "nothing",
+  "engReferralPaused": "Invite rewards are paused right now.",
+  "engReferralRedeemedClosed": "The invite code you entered can't earn a reward.",
+  "engReferralRedeemedPending": "You entered a friend's code — your reward arrives after your first order is delivered.",
+  "engReferralRedeemedRewarded": "You got your invite reward. Thanks for joining!",
+  "engReferralRewarded": "Rewarded",
+  "engReferralShareWithLink": "Join me on {app}! Use my code {code} when you sign up: {url}",
+  "@engReferralShareWithLink": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "code": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "engReferralShareWithReward": "Join me on {app} and get {reward}! Use my code {code} when you sign up: {url}",
+  "@engReferralShareWithReward": {
+    "placeholders": {
+      "app": {
+        "type": "String"
+      },
+      "code": {
+        "type": "String"
+      },
+      "reward": {
+        "type": "String"
+      },
+      "url": {
+        "type": "String"
+      }
+    }
+  },
+  "engReferralStep3NoRewards": "Any invite rewards running in your area are added once their first order is delivered.",
+  "engReferralStep3Rewards": "When their first order is delivered and paid, you get {referrer} and they get {referred}.",
+  "@engReferralStep3Rewards": {
+    "placeholders": {
+      "referrer": {
+        "type": "String"
+      },
+      "referred": {
+        "type": "String"
+      }
+    }
+  },
+  "engReportBody": "Tell us what's wrong. Our team reviews every report.",
+  "engReportFake": "Fake or misleading",
+  "engReportIrrelevant": "Not about this product or store",
+  "engReportNoteHint": "Add details (optional)",
+  "engReportOffensive": "Offensive or abusive",
+  "engReportOther": "Something else",
+  "engReportPersonalInfo": "Shares personal information",
+  "engReportSend": "Send report",
+  "engReportSignIn": "Sign in to report a review",
+  "engReportSpam": "Spam or advertising",
+  "engReportThanks": "Thanks — our team will take a look.",
+  "engReportTitle": "Report review",
+  "engReviewAnonymous": "Customer",
+  "engReviewCount": "{count, plural, =0{No reviews} =1{1 review} other{{count} reviews}}",
+  "@engReviewCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "engReviewMore": "More",
+  "engReviewPhoto": "Photo {index} of {count}",
+  "@engReviewPhoto": {
+    "placeholders": {
+      "index": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "engReviewReport": "Report",
+  "engReviewReported": "Reported",
+  "engReviewSellerReply": "Reply from the store",
+  "engReviewSortHighest": "Highest",
+  "engReviewSortLowest": "Lowest",
+  "engReviewSortNewest": "Newest",
+  "engReviewSortPhotos": "With photos",
+  "engReviewStarsFilter": "{stars} stars",
+  "@engReviewStarsFilter": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "engReviewStarsShare": "{stars} stars: {count}",
+  "@engReviewStarsShare": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "engReviewsEmpty": "No reviews yet",
+  "engReviewsNoneMatch": "No reviews match this filter.",
+  "engReviewsSeeAll": "{count, plural, =1{See 1 review} other{See all {count} reviews}}",
+  "@engReviewsSeeAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "engReviewsTitle": "Ratings & reviews",
+  "consultCancelBooking": "Cancel booking",
+  "consultDoctorNotes": "Doctor's notes",
+  "consultListEmptyBody": "Book a chat with a verified doctor and it will show up here.",
+  "consultListEmptyTitle": "No consultations yet",
+  "consultListLoadError": "Could not load your consultations. Check your connection and try again.",
+  "consultListTitle": "My consultations",
+  "consultOpenChat": "Open chat",
+  "consultPayNow": "Pay now · {fee}",
+  "@consultPayNow": {
+    "placeholders": {
+      "fee": {
+        "type": "String"
+      }
+    }
+  },
+  "consultPaymentProcessing": "Your payment is still processing. Your consultation opens as soon as it is confirmed.",
+  "consultStatusCancelled": "Cancelled",
+  "consultStatusCompleted": "Completed",
+  "consultStatusInProgress": "In progress",
+  "consultStatusPaid": "Paid",
+  "consultStatusPending": "Awaiting payment",
+  "doctorNoResults": "No doctors match \"{query}\".",
+  "@doctorNoResults": {
+    "placeholders": {
+      "query": {
+        "type": "String"
+      }
+    }
+  },
+  "doctorSearchHint": "Search doctors or specialties",
+  "labAwaitingPayment": "Awaiting payment",
+  "labBookingDetailTitle": "Lab booking",
+  "labBookingsEmptyBody": "Book a test and a phlebotomist collects the sample at home.",
+  "labBookingsEmptyTitle": "No lab bookings yet",
+  "labBookingsLoadError": "Could not load your lab bookings. Check your connection and try again.",
+  "labBookingsTitle": "My lab bookings",
+  "labCancelBooking": "Cancel booking",
+  "labCancelConfirm": "Cancel this booking? Any payment is refunded.",
+  "labCancelReason": "Reason",
+  "labCancelled": "Booking cancelled.",
+  "labChangeCutoff": "Bookings can be changed or cancelled until 2 hours before the visit.",
+  "labInstructions": "Instructions",
+  "labInstructionsHint": "e.g. Gate code, fasting since 8 pm",
+  "labInstructionsLabel": "Instructions for the visit (optional)",
+  "labNoSlots": "No collection slots are free in the next few days.",
+  "labPaid": "Payment confirmed. Your booking is set.",
+  "labPayWith": "Pay with {method}",
+  "@labPayWith": {
+    "placeholders": {
+      "method": {
+        "type": "String"
+      }
+    }
+  },
+  "labReschedule": "Change time",
+  "labRescheduled": "Booking moved to {slot}.",
+  "@labRescheduled": {
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "labSlotFull": "Full",
+  "labSlotsLoadError": "Could not load the available slots.",
+  "labTests": "Tests",
+  "labTimezoneNote": "Times are the lab's local time ({zone}).",
+  "@labTimezoneNote": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "payCheckAgain": "Check again",
+  "payCheckFailed": "Could not check the payment. Please try again.",
+  "payCheckLater": "I'll check later",
+  "payProcessingBody": "The payment provider hasn't confirmed it yet. Don't pay again — we'll update this as soon as it's confirmed.",
+  "payProcessingTitle": "Payment processing",
+  "rxActionFailed": "Something went wrong. Please try again.",
+  "rxAnyNearbyBody": "The first pharmacy near you to review it sends the quote.",
+  "rxAnyNearbyPharmacy": "Any nearby pharmacy",
+  "rxAwaitingQuote": "The pharmacy is preparing your quote.",
+  "rxCheckoutAdd": "Add",
+  "rxCheckoutAddPhotos": "Or add photos of a new prescription",
+  "rxCheckoutNeeded": "Some items need a prescription. Tap to attach one.",
+  "rxCheckoutNeededBody": "Pick a prescription you've uploaded or add photos. The pharmacy checks it before preparing your order.",
+  "rxCheckoutPickerEmpty": "No prescriptions you can use yet — add photos below.",
+  "rxCheckoutPickerTitle": "Attach a prescription",
+  "rxCheckoutSelected": "{count, plural, =1{1 prescription attached} other{{count} prescriptions attached}}",
+  "@rxCheckoutSelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rxCheckoutUploadFailed": "Could not upload your prescription photos. Please try again.",
+  "rxHow3BodyQuote": "The pharmacy sends a quote from its shelves — you check out like any order.",
+  "rxHow3Title": "Review the quote",
+  "rxLinkedOrders": "Orders",
+  "rxNotesHint": "e.g. I need a month's supply",
+  "rxNotesLabel": "Note for the pharmacist (optional)",
+  "rxOpenPage": "Open prescription page",
+  "rxPickerAwaitingReview": "Awaiting review",
+  "rxQuoteAccepted": "You ordered from this quote.",
+  "rxQuoteCheckout": "Review & check out",
+  "rxQuoteCheckoutTitle": "Check out quote",
+  "rxQuoteDecline": "Decline quote",
+  "rxQuoteDeclineConfirm": "Decline this quote? You can still use the prescription for other orders.",
+  "rxQuoteDeclined": "Quote declined.",
+  "rxQuoteExpired": "This quote has expired.",
+  "rxQuoteFeesNote": "Delivery and fees are added at checkout.",
+  "rxQuoteFrom": "Quote from {pharmacy}",
+  "@rxQuoteFrom": {
+    "placeholders": {
+      "pharmacy": {
+        "type": "String"
+      }
+    }
+  },
+  "rxQuoteInsteadOf": "Instead of {name}",
+  "@rxQuoteInsteadOf": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "rxQuoteItemsSubtotal": "Items subtotal",
+  "rxQuoteNotOpen": "This quote is no longer open.",
+  "rxQuoteUnavailable": "Not available",
+  "rxQuoteUnavailableCount": "{count, plural, =1{1 item isn't available} other{{count} items aren't available}}",
+  "@rxQuoteUnavailableCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rxQuoteValidUntil": "Open until {date}",
+  "@rxQuoteValidUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rxRejectedBody": "The pharmacist couldn't accept this prescription.",
+  "rxSendTo": "Send to",
+  "rxStatusApprovedReusable": "Approved",
+  "rxStatusPendingReview": "Awaiting review",
+  "rxStepApproved": "Approved",
+  "rxStepApprovedUntil": "Use it for orders until {date}.",
+  "@rxStepApprovedUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rxStepQuoteReady": "Quote ready",
+  "rxStepQuoteReadyBody": "Review the pharmacy's quote and check out.",
+  "rxStepReview": "Pharmacist review",
+  "rxStepUploaded": "Uploaded",
+  "rxStepUploadedBody": "We've received your prescription.",
+  "rxUploadAgain": "Upload again",
+  "rxUsableForOrders": "You can use it for your next pharmacy orders",
+  "rxUsedUp": "It has been used for as many orders as it allows",
+  "rxUsesLeft": "{count, plural, =0{No orders left} =1{1 more order} other{{count} more orders}}",
+  "@rxUsesLeft": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "rxValidUntil": "Valid until {date}",
+  "@rxValidUntil": {
+    "placeholders": {
+      "date": {
+        "type": "String"
+      }
+    }
+  },
+  "rxYourFiles": "Your prescription",
+  "trackingRiderAtDoor": "Your rider is at the door",
+  "trackingRiderAtDoorBody": "Please meet them to collect your order.",
+  "trackingDeliveryFailed": "Delivery couldn't be completed",
+  "trackingReturningBody": "Your rider couldn't hand the order over. It's going back to the store — we'll keep you posted.",
+  "trackingReturningReason": "{reason}. The order is going back to the store — we'll keep you posted.",
+  "@trackingReturningReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingReturnedTitle": "Returned to the store",
+  "trackingReturnedBody": "The order couldn't be delivered and went back to the store. Any payment is refunded under our refund policy.",
+  "trackingReturnedReason": "{reason}. The order went back to the store. Any payment is refunded under our refund policy.",
+  "@trackingReturnedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "trackingRxChecking": "Pharmacy is checking your prescription",
+  "trackingRxCheckingBody": "They'll confirm your order once the prescription is approved.",
+  "trackingRxRejected": "Prescription not accepted",
+  "trackingRxRejectedBody": "The pharmacy couldn't accept the prescription for this order.",
+  "ordersDeliveryFailed": "Delivery failed · going back to the store",
+  "parcelMyParcels": "My parcels",
+  "parcelHistoryTitle": "My parcels",
+  "parcelHistoryEmptyTitle": "No parcels yet",
+  "parcelHistoryEmptyBody": "Send something across town and track it here.",
+  "parcelHistoryLoadFailed": "We couldn't load your parcels.",
+  "parcelPayment": "Payment",
+  "parcelPayCashPickup": "Cash at pickup",
+  "parcelPayCashPickupHint": "You pay the courier when they collect it",
+  "parcelPayCashDropoff": "Cash on delivery",
+  "parcelPayCashDropoffHint": "The receiver pays the courier at the door",
+  "parcelPayWallet": "Wallet",
+  "parcelPayWalletHint": "Paid now from your wallet balance",
+  "parcelPayCard": "Card",
+  "parcelPayCardHint": "Pay now — we find a courier as soon as it's paid",
+  "parcelReceiver": "Receiver",
+  "parcelReceiverAdd": "Add the receiver's name and phone",
+  "parcelReceiverName": "Receiver's name",
+  "parcelReceiverPhone": "Receiver's phone",
+  "parcelReceiverPhoneRequired": "Add the receiver's phone — they pay the courier",
+  "parcelReceiverSave": "Save",
+  "parcelStatusAwaitingPayment": "Waiting for your payment",
+  "parcelAwaitingPaymentBody": "Pay to send your parcel; we find a courier as soon as it's paid.",
+  "parcelPayNow": "Pay now",
+  "parcelPaymentFailed": "The payment wasn't completed. Try again or choose another way to pay.",
+  "parcelStatusReturned": "Your parcel was returned to the pickup address",
+  "parcelReturningTitle": "Your parcel is coming back",
+  "parcelReturningBody": "The courier couldn't deliver it and is bringing it back to the pickup address.",
+  "parcelFailedReason": "Delivery failed: {reason}",
+  "@parcelFailedReason": {
+    "placeholders": {
+      "reason": {
+        "type": "String"
+      }
+    }
+  },
+  "parcelCourierAtDoor": "The courier is at the drop-off",
+  "parcelCancel": "Cancel request",
+  "parcelCancelConfirmTitle": "Cancel this parcel?",
+  "parcelCancelConfirmBody": "The courier won't collect it. Anything you paid is refunded.",
+  "parcelCancelKeep": "Keep it",
+  "parcelCancelled": "Parcel request cancelled.",
+  "parcelCancelFailed": "We couldn't cancel the request. Try again.",
+  "parcelCallCourier": "Call the courier",
+  "parcelStepRequested": "Requested",
+  "parcelStepAssigned": "Courier assigned",
+  "parcelStepPickedUp": "Picked up",
+  "parcelStepDelivered": "Delivered",
+  "parcelRefunded": "{amount} was refunded.",
+  "@parcelRefunded": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "parcelGetHelp": "Get help",
+  "supportTicketsTitle": "My support requests",
+  "supportNewTicket": "New request",
+  "supportTicketsEmptyTitle": "No support requests yet",
+  "supportTicketsEmptyBody": "Ask us about an order, a parcel, a payment or your account — we reply right here.",
+  "supportLoadFailed": "We couldn't load this. Check your connection and try again.",
+  "supportNewTitle": "Contact support",
+  "supportWhatAbout": "What is it about?",
+  "supportMessageLabel": "Describe the problem",
+  "supportMessageHint": "Tell us what happened. Photos help.",
+  "supportAddPhoto": "Add photo",
+  "supportRemovePhoto": "Remove photo",
+  "supportSend": "Send",
+  "supportSendRequest": "Send request",
+  "supportMessageTooShort": "Please write a little more so we can help.",
+  "supportChooseCategory": "Choose what your request is about.",
+  "supportPhotoFailed": "We couldn't upload a photo. Remove it or try again.",
+  "supportSendFailed": "We couldn't send that. Try again.",
+  "supportAboutOrder": "About order {number}",
+  "@supportAboutOrder": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "supportAboutParcel": "About parcel {number}",
+  "@supportAboutParcel": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "supportReplyHint": "Write a reply…",
+  "supportClose": "Close",
+  "supportReopen": "Reopen",
+  "supportClosedNote": "This request is closed. Reopen it if you still need help.",
+  "supportCloseConfirm": "Close this request? You can reopen it later if you still need help.",
+  "supportYou": "You",
+  "supportAgent": "Support",
+  "supportStatusOpen": "Waiting for support",
+  "supportStatusPending": "Support replied",
+  "supportStatusResolved": "Resolved",
+  "supportStatusClosed": "Closed",
+  "supportMaxPhotos": "You can add up to {count} photos.",
+  "@supportMaxPhotos": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "helpWriteToUs": "Write to us",
+  "helpWriteToUsBody": "Send a request with photos; we reply in the app.",
+  "helpMyTickets": "My support requests",
+  "helpMyTicketsBody": "Your requests and our replies",
+  "helpUnreadReplies": "{count, plural, =1{1 new reply from support} other{{count} new replies from support}}",
+  "@helpUnreadReplies": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "checkoutTaxIncluded": "Includes {tax}",
+  "@checkoutTaxIncluded": {
+    "placeholders": {
+      "tax": {
+        "type": "String"
+      }
+    }
+  },
+  "navOrders": "Orders",
+  "errorRequestTimeout": "This is taking too long. Check your connection and try again.",
+  "errorWriteTimeout": "The server didn't answer in time. Check your connection. If you were placing an order or paying, check My orders before trying again.",
+  "paymentWalletConverted": "≈ {amount} from your wallet",
+  "@paymentWalletConverted": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentWalletOtherCurrency": "Your wallet is in another currency and can't pay this order.",
+  "checkoutRiderNoteTitle": "Note for the rider",
+  "checkoutRiderNoteHint": "Gate code, landmark, where to leave it (optional)",
+  "paymentApplePay": "Apple Pay",
+  "paymentGooglePay": "Google Pay",
+  "paymentPaidFromWallet": "Paid from wallet: {amount}",
+  "@paymentPaidFromWallet": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "paymentPaidFromWalletConverted": "Paid from wallet: {amount} (≈ {total} at {rate})",
+  "@paymentPaidFromWalletConverted": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      },
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "walletConvertedFrom": "{amount} converted",
+  "@walletConvertedFrom": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "patientEditTitle": "Edit family member",
+  "patientSave": "Save",
+  "patientRemove": "Remove from family",
+  "patientSaveFailed": "Could not save this change. Please try again.",
+  "rxCheckoutLimits": "Up to {prescriptions} prescriptions and {files} photos or files per order.",
+  "@rxCheckoutLimits": {
+    "placeholders": {
+      "prescriptions": {
+        "type": "int"
+      },
+      "files": {
+        "type": "int"
+      }
+    }
+  },
+  "labPackageTestCount": "{count, plural, =1{1 test} other{{count} tests}}",
+  "@labPackageTestCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "labPackageSave": "Save {amount}",
+  "@labPackageSave": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "labPackageSeparately": "{amount} if booked separately",
+  "@labPackageSeparately": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "labPackageOverlap": "This package shares tests with {package}. Remove that one first.",
+  "@labPackageOverlap": {
+    "placeholders": {
+      "package": {
+        "type": "String"
+      }
+    }
+  },
+  "labIncludedIn": "Included in {package}",
+  "@labIncludedIn": {
+    "placeholders": {
+      "package": {
+        "type": "String"
+      }
+    }
+  },
+  "labIncludedTests": "Included tests",
+  "settingsPushBlockedBySystem": "Turned off in your phone settings. Tap to open them.",
+  "cardOfficialBadge": "Official",
+  "@cardOfficialBadge": {
+    "description": "Short mark at the foot of a product card from the platform's official store"
+  },
+  "cardOnlyLeft": "Only {count} left",
+  "@cardOnlyLeft": {
+    "description": "Low-stock signal under a product price",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "foodBestsellers": "Bestsellers",
+  "@foodBestsellers": {
+    "description": "Restaurant menu block of the dishes ordered most in the last 30 days"
+  },
+  "foodMenuIndexTitle": "Menu",
+  "@foodMenuIndexTitle": {
+    "description": "Title of the restaurant menu section index sheet, and heading for dishes without a section"
+  },
+  "foodMenuIndexOpen": "Browse menu sections",
+  "@foodMenuIndexOpen": {
+    "description": "Accessibility label of the menu-index button beside the restaurant's section tabs"
+  },
+  "guestSignInTitle": "Sign in for the full experience",
+  "@guestSignInTitle": {
+    "description": "Guest mode: heading of the sign-in card on the Account tab"
+  },
+  "guestSignInBody": "Track orders, save addresses and favourites, and use your wallet.",
+  "@guestSignInBody": {
+    "description": "Guest mode: what an account adds"
+  },
+  "guestSignInButton": "Sign in or sign up",
+  "@guestSignInButton": {
+    "description": "Guest mode: button that opens sign-in"
+  },
+  "guestOrdersTitle": "Your orders live here",
+  "@guestOrdersTitle": {
+    "description": "Guest mode: Orders tab heading"
+  },
+  "guestOrdersBody": "Sign in to place orders, track them live and reorder in a tap.",
+  "@guestOrdersBody": {
+    "description": "Guest mode: Orders tab text"
+  },
+  "guestHaveAccount": "Sign in",
+  "@guestHaveAccount": {
+    "description": "Guest mode: link on the first location screen for customers who already have an account"
+  },
+  "checkoutInstructionsTitle": "Delivery instructions",
+  "@checkoutInstructionsTitle": {
+    "description": "Checkout card title above the doorstep tiles and the rider note"
+  },
+  "checkoutInstructionLeaveAtDoor": "Leave at my door",
+  "@checkoutInstructionLeaveAtDoor": {
+    "description": "Checkout doorstep tile"
+  },
+  "checkoutInstructionNoDoorbell": "Don't ring the bell",
+  "@checkoutInstructionNoDoorbell": {
+    "description": "Checkout doorstep tile"
+  },
+  "checkoutInstructionCallOnArrival": "Call when you arrive",
+  "@checkoutInstructionCallOnArrival": {
+    "description": "Checkout doorstep tile"
+  },
+  "checkoutInstructionLeaveWithSecurity": "Leave with security",
+  "@checkoutInstructionLeaveWithSecurity": {
+    "description": "Checkout doorstep tile (security desk or reception)"
+  },
+  "checkoutSummaryTitle": "Payment summary",
+  "@checkoutSummaryTitle": {
+    "description": "Checkout card title above the bill lines"
+  },
+  "checkoutYouSave": "You're saving {amount} on this order",
+  "@checkoutYouSave": {
+    "description": "Checkout savings line under the total",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutSavedTab": "{amount} saved!",
+  "@checkoutSavedTab": {
+    "description": "Green tab above the checkout total",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "ordersRatePrompt": "What would you rate it?",
+  "@ordersRatePrompt": {
+    "description": "Inline star prompt on a delivered order card"
+  },
+  "ordersRateStars": "{count, plural, =1{Rate 1 star} other{Rate {count} stars}}",
+  "@ordersRateStars": {
+    "description": "Accessibility label of one inline rating star",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "trackingRateHero": "How was your order?",
+  "@trackingRateHero": {
+    "description": "Big rating prompt at the top of a delivered order"
+  },
+  "trackingCopyNumber": "Copy order number",
+  "@trackingCopyNumber": {
+    "description": "Accessibility label of the copyable order number in the order screen title"
+  },
+  "foodMinOrder": "Min. order",
+  "@foodMinOrder": {
+    "description": "Restaurant info card stat label above the store's minimum order"
+  },
+  "foodAddMoreToOrder": "Add {amount} more to place your order",
+  "@foodAddMoreToOrder": {
+    "description": "Basket bar under the store's minimum order",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cartViewBasket": "View basket",
+  "@cartViewBasket": {
+    "description": "Basket bar button while below the store's minimum order (opens the basket, not checkout)"
+  },
+  "cartBelowMinimum": "Add {amount} more to reach {store}'s minimum order",
+  "@cartBelowMinimum": {
+    "description": "Basket screen message above a disabled checkout button",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "storeSortTitle": "Sort",
+  "@storeSortTitle": {
+    "description": "Store list sort dropdown chip and sheet title"
+  },
+  "storeSortRecommended": "Recommended",
+  "@storeSortRecommended": {
+    "description": "Store list default order (the screen editor's)"
+  },
+  "storeSortRating": "Top rated",
+  "@storeSortRating": {
+    "description": "Store list sort option"
+  },
+  "storeSortEta": "Fastest delivery",
+  "@storeSortEta": {
+    "description": "Store list sort option"
+  },
+  "storeSortDistance": "Nearest",
+  "@storeSortDistance": {
+    "description": "Store list sort option"
+  },
+  "storeSortNewest": "Newest",
+  "@storeSortNewest": {
+    "description": "Store list sort option"
+  },
+  "storeSortPopular": "Most popular",
+  "@storeSortPopular": {
+    "description": "Store list sort option"
+  },
+  "storeCuisines": "Cuisines",
+  "@storeCuisines": {
+    "description": "Store list cuisines dropdown chip and sheet title"
+  },
+  "storeListView": "List view",
+  "@storeListView": {
+    "description": "Accessibility label of the store list's list toggle"
+  },
+  "storeGridView": "Grid view",
+  "@storeGridView": {
+    "description": "Accessibility label of the store list's grid toggle"
+  },
+  "productShowMore": "more",
+  "@productShowMore": {
+    "description": "Expands a product name cut at two lines"
+  },
+  "productOffersTitle": "Offers",
+  "@productOffersTitle": {
+    "description": "Product page card of the store's offers"
+  },
+  "productOfferCode": "Code: {code}",
+  "@productOfferCode": {
+    "description": "Voucher code under an offer on the product page",
+    "placeholders": {
+      "code": {
+        "type": "String"
+      }
+    }
+  },
+  "productDeliveryTitle": "Delivery",
+  "@productDeliveryTitle": {
+    "description": "Product page delivery promise card title"
+  },
+  "productArrivesIn": "Arrives in {eta}",
+  "@productArrivesIn": {
+    "description": "Delivery promise",
+    "placeholders": {
+      "eta": {
+        "type": "String"
+      }
+    }
+  },
+  "productArrivesInFrom": "Arrives in {eta} from {store}",
+  "@productArrivesInFrom": {
+    "description": "Delivery promise with the store name",
+    "placeholders": {
+      "eta": {
+        "type": "String"
+      },
+      "store": {
+        "type": "String"
+      }
+    }
+  },
+  "productOrderWithin": "Order within {minutes} min — the store closes soon",
+  "@productOrderWithin": {
+    "description": "Product page delivery card when the store closes within 90 minutes",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "searchFilterSearchHint": "Search across filters",
+  "@searchFilterSearchHint": {
+    "description": "Search field at the top of the filter sheet"
+  },
+  "searchFilterNoMatch": "No filter matches that",
+  "@searchFilterNoMatch": {
+    "description": "Filter sheet search with no matching category or store"
+  },
+  "searchRating": "Rating",
+  "@searchRating": {
+    "description": "Filter sheet rail entry"
+  },
+  "searchRatingAtLeast": "{rating}+",
+  "@searchRatingAtLeast": {
+    "description": "Rating floor tile, e.g. 4.5+",
+    "placeholders": {
+      "rating": {
+        "type": "String"
+      }
+    }
+  },
+  "searchDealsDelivery": "Deals & delivery",
+  "@searchDealsDelivery": {
+    "description": "Filter sheet rail entry: on sale, free delivery, in stock"
+  },
+  "searchOnSale": "On sale",
+  "@searchOnSale": {
+    "description": "Filter: only discounted items"
+  },
+  "searchCategory": "Category",
+  "@searchCategory": {
+    "description": "Filter sheet rail entry"
+  },
+  "searchStore": "Store",
+  "@searchStore": {
+    "description": "Filter sheet rail entry"
+  },
+  "searchSortPriceLow": "Price: low to high",
+  "@searchSortPriceLow": {
+    "description": "Sort option"
+  },
+  "searchSortPriceHigh": "Price: high to low",
+  "@searchSortPriceHigh": {
+    "description": "Sort option"
+  },
+  "searchPriceRange": "Prices here run from {min} to {max}",
+  "@searchPriceRange": {
+    "description": "Hint under the price fields",
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "checkoutFarFromAddress": "You seem far from this address",
+  "@checkoutFarFromAddress": {
+    "description": "Checkout warning when the phone is over 2 km from the delivery address"
+  },
+  "checkoutReceiverTitle": "Receiver details",
+  "@checkoutReceiverTitle": {
+    "description": "Checkout card title"
+  },
+  "checkoutChangeReceiver": "Change receiver",
+  "@checkoutChangeReceiver": {
+    "description": "Checkout: order for someone else"
+  },
+  "checkoutReceiverName": "Receiver's name",
+  "@checkoutReceiverName": {
+    "description": "Checkout field"
+  },
+  "checkoutReceiverPhone": "Receiver's phone",
+  "@checkoutReceiverPhone": {
+    "description": "Checkout field"
+  },
+  "checkoutUseMyDetails": "Use my details",
+  "@checkoutUseMyDetails": {
+    "description": "Checkout: back to receiving the order yourself"
+  },
+  "checkoutReceiverMissing": "Add the receiver's name and phone number",
+  "@checkoutReceiverMissing": {
+    "description": "Checkout error when ordering for someone else without their details"
+  },
+  "navOffers": "Offers",
+  "@navOffers": {
+    "description": "Bottom navigation tab: the Offers page (coupons, deals, stores with offers)"
+  },
+  "offersSearchHint": "Search deals",
+  "@offersSearchHint": {
+    "description": "Search field placeholder on the Offers tab"
+  },
+  "offersEmptyTitle": "No offers right now",
+  "@offersEmptyTitle": {
+    "description": "Offers tab empty state title when nothing is on offer"
+  },
+  "offersEmptyBody": "New coupons and deals near you will show up here. Check back soon.",
+  "@offersEmptyBody": {
+    "description": "Offers tab empty state body"
+  },
+  "searchPriceDrop": "Lowest price in 30 days",
+  "@searchPriceDrop": {
+    "description": "Search filter: products at their lowest price of the last 30 days"
+  },
+  "searchSortPopular": "Best sellers",
+  "@searchSortPopular": {
+    "description": "Sort option: best-selling products first"
+  },
+  "productLowestIn30Days": "Lowest price in 30 days",
+  "@productLowestIn30Days": {
+    "description": "Product page line: the current price is the lowest of the last 30 days"
+  },
+  "productSpecsTitle": "Specifications",
+  "@productSpecsTitle": {
+    "description": "Product page card title: product specifications"
+  },
+  "productSpecsShowAll": "Show all {count}",
+  "@productSpecsShowAll": {
+    "description": "Expands the specifications table",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "productSpecsShowLess": "Show less",
+  "@productSpecsShowLess": {
+    "description": "Collapses the specifications table"
+  },
+  "productBestSeller": "Best seller",
+  "@productBestSeller": {
+    "description": "Product page rank row prefix, before e.g. '#3 in Pizza'"
+  },
+  "checkoutUpsellApply": "Apply",
+  "@checkoutUpsellApply": {
+    "description": "Checkout savings banner button: apply the suggested code"
+  },
+  "checkoutDeliveryTimeTitle": "Delivery time",
+  "@checkoutDeliveryTimeTitle": {
+    "description": "Checkout card title: when to deliver"
+  },
+  "checkoutDeliverNow": "ASAP",
+  "@checkoutDeliverNow": {
+    "description": "Delivery time option: as soon as possible"
+  },
+  "checkoutDeliverNowClosed": "The store is closed right now",
+  "@checkoutDeliverNowClosed": {
+    "description": "Subtitle when ASAP isn't possible because the store is closed"
+  },
+  "checkoutDeliverNowEta": "About {minutes} min",
+  "@checkoutDeliverNowEta": {
+    "description": "ASAP subtitle with the promised minutes",
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "checkoutSchedule": "Schedule",
+  "@checkoutSchedule": {
+    "description": "Delivery time option: pick a slot"
+  },
+  "checkoutSchedulePick": "Pick a delivery time",
+  "@checkoutSchedulePick": {
+    "description": "Schedule option subtitle before a slot is picked"
+  },
+  "checkoutScheduleTitle": "Choose a delivery time",
+  "@checkoutScheduleTitle": {
+    "description": "Slot picker sheet title"
+  },
+  "ordersScheduledFor": "Scheduled · {slot}",
+  "@ordersScheduledFor": {
+    "description": "Order card / tracking: the booked slot, e.g. 'Scheduled · Tomorrow, 9:00 – 9:30 AM'",
+    "placeholders": {
+      "slot": {
+        "type": "String"
+      }
+    }
+  },
+  "hoursScheduleNote": "You can still order now and pick a delivery time for when it opens.",
+  "@hoursScheduleNote": {
+    "description": "Store closed banner body when the store takes scheduled orders"
+  },
+  "adTag": "Ad",
+  "@adTag": {
+    "description": "Short tag on a sponsored (paid) store or product card"
+  },
+  "screenMinSpend": "Min. spend",
+  "@screenMinSpend": {
+    "description": "Voucher fact label: the minimum order"
+  },
+  "screenExpiresLabel": "Expires",
+  "@screenExpiresLabel": {
+    "description": "Voucher fact label: when it ends"
+  },
+  "cartStoresSeparate": "{count, plural, =1{1 store} other{{count} stores}} · each delivers separately",
+  "@cartStoresSeparate": {
+    "description": "Carts header line: number of stores, each delivered on its own",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "cartClearAll": "Clear all",
+  "@cartClearAll": {
+    "description": "Carts header link: empty every cart"
+  },
+  "cartClearAllTitle": "Clear all carts?",
+  "@cartClearAllTitle": {
+    "description": "Confirm dialog title before emptying every cart"
+  },
+  "cartClearAllBody": "Every item in every cart will be removed.",
+  "@cartClearAllBody": {
+    "description": "Confirm dialog body before emptying every cart"
+  },
+  "cartRemoveCart": "Remove this cart",
+  "@cartRemoveCart": {
+    "description": "Cart card menu action: delete this store's cart"
+  },
+  "cartOptions": "Cart options",
+  "@cartOptions": {
+    "description": "Accessibility label of a cart card's ⋯ menu"
+  },
+  "cartAddItems": "Add items",
+  "@cartAddItems": {
+    "description": "Cart card button when the minimum order isn't met"
+  },
+  "cartMinOrderRemaining": "Add {amount} more to reach the {minimum} minimum",
+  "@cartMinOrderRemaining": {
+    "description": "Cart card: how much more reaches the store's minimum order",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "minimum": {
+        "type": "String"
+      }
+    }
+  },
+  "cartScheduleLater": "Schedule for later",
+  "@cartScheduleLater": {
+    "description": "Closed store cart: order now for later"
+  },
+  "checkoutPayWith": "Pay with",
+  "@checkoutPayWith": {
+    "description": "Checkout section title: choose a payment method"
+  },
+  "checkoutReceiver": "Receiver",
+  "@checkoutReceiver": {
+    "description": "Small label above the receiver's name"
+  },
+  "checkoutAddNote": "Add a note",
+  "@checkoutAddNote": {
+    "description": "Instruction tile: add a note for the rider"
+  },
+  "checkoutNoteAdded": "Note added",
+  "@checkoutNoteAdded": {
+    "description": "Instruction tile once a rider note is written"
+  },
+  "checkoutVouchers": "Vouchers",
+  "@checkoutVouchers": {
+    "description": "Checkout section title for promo codes"
+  },
+  "checkoutAddCode": "Add code",
+  "@checkoutAddCode": {
+    "description": "Voucher rail tile: type a promo code"
+  },
+  "checkoutVoucherApplied": "Applied",
+  "@checkoutVoucherApplied": {
+    "description": "Corner tag on the voucher that is applied"
+  },
+  "checkoutBestOffer": "Best offer",
+  "@checkoutBestOffer": {
+    "description": "Corner tag on a better voucher the server suggests"
+  },
+  "checkoutYouSaveLabel": "You save",
+  "@checkoutYouSaveLabel": {
+    "description": "Voucher fact label: the discount amount"
+  },
+  "checkoutTotalSavings": "Total savings",
+  "@checkoutTotalSavings": {
+    "description": "Order summary strip: everything saved"
+  },
+  "checkoutOrderTotal": "Order total",
+  "@checkoutOrderTotal": {
+    "description": "Order summary: the amount to pay"
+  },
+  "checkoutTipDockTitle": "Make your rider's day",
+  "@checkoutTipDockTitle": {
+    "description": "Tip panel above the pay button"
+  },
+  "checkoutTipDockBody": "The whole tip goes to your rider.",
+  "@checkoutTipDockBody": {
+    "description": "Tip panel subtitle"
+  },
+  "checkoutHideTips": "Hide tips",
+  "@checkoutHideTips": {
+    "description": "Accessibility label: close the tip panel"
+  },
+  "checkoutPayWithApplePay": "Pay with Apple Pay",
+  "@checkoutPayWithApplePay": {
+    "description": "Accessibility label of the Apple Pay button"
+  },
+  "checkoutPayWithGooglePay": "Pay with Google Pay",
+  "@checkoutPayWithGooglePay": {
+    "description": "Accessibility label of the Google Pay button"
+  },
+  "checkoutTipCustom": "Custom",
+  "@checkoutTipCustom": {
+    "description": "Tip chip that opens a custom amount"
+  },
+  "checkoutAddVoucher": "Add a voucher",
+  "@checkoutAddVoucher": {
+    "description": "Checkout row that opens the vouchers sheet"
+  },
+  "checkoutVoucherHint": "Enter a code or pick an offer",
+  "@checkoutVoucherHint": {
+    "description": "Checkout voucher row subtitle when nothing is applied"
+  },
+  "checkoutYouSaveAmount": "You save {amount}",
+  "@checkoutYouSaveAmount": {
+    "description": "Checkout voucher row: the discount of the applied code",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "addressLabelCurrent": "Current location",
+  "@addressLabelCurrent": {
+    "description": "Saved address label for the spot the customer used their location at"
+  },
+  "homeAddressOutOfArea": "Outside our delivery area",
+  "@homeAddressOutOfArea": {
+    "description": "Address row note: we don't deliver there"
+  },
+  "homeAddressAddPin": "Add a pin to deliver here",
+  "@homeAddressAddPin": {
+    "description": "Address row note: the address has no map pin yet"
+  },
+  "homeAddressDeliveringHere": "Delivering here",
+  "@homeAddressDeliveringHere": {
+    "description": "Badge on the address the app delivers to now"
+  },
+  "homeAddressEdit": "Edit address",
+  "@homeAddressEdit": {
+    "description": "Accessibility label: edit a saved address"
+  },
+  "addressBuildingLabel": "Building / tower (optional)",
+  "@addressBuildingLabel": {
+    "description": "Address form field: building or tower name"
+  },
+  "addressBuildingHint": "Al Noor Tower",
+  "@addressBuildingHint": {
+    "description": "Address form field example"
+  },
+  "addressFloorLabel": "Floor",
+  "@addressFloorLabel": {
+    "description": "Address form field: floor"
+  },
+  "addressFlatLabel": "Flat / unit",
+  "@addressFlatLabel": {
+    "description": "Address form field: flat / apartment number"
+  },
+  "addressMoreDetailsLabel": "Street details (optional)",
+  "@addressMoreDetailsLabel": {
+    "description": "Address form field: anything else about the address"
+  },
+  "addressPinTitle": "Set the delivery pin",
+  "@addressPinTitle": {
+    "description": "Map screen title: place the delivery pin"
+  },
+  "addressPinAdjust": "Adjust pin on map",
+  "@addressPinAdjust": {
+    "description": "Address form row that opens the map"
+  },
+  "addressPinSet": "Set pin on map",
+  "@addressPinSet": {
+    "description": "Address form row when no pin yet"
+  },
+  "addressPinHelp": "Riders go to the exact pin",
+  "@addressPinHelp": {
+    "description": "Address form row subtitle"
+  },
+  "addressPinConfirm": "Confirm location",
+  "@addressPinConfirm": {
+    "description": "Map screen button"
+  },
+  "addressStreetDetailsHint": "Near the mosque, Gate 2",
+  "@addressStreetDetailsHint": {
+    "description": "Address form example for the street details field"
+  },
+  "walletBalanceHint": "Used at checkout when you pick Wallet",
+  "walletBalanceEmptyHint": "Add money once, pay in one tap",
+  "walletInviteHint": "Rewards land in this wallet",
+  "walletFilterAll": "All",
+  "walletFilterIn": "Money in",
+  "walletFilterOut": "Money out",
+  "walletFilterEmpty": "Nothing here yet",
+  "walletBalanceAfterHint": "Balance after each",
+  "walletHowTitle": "How your wallet fills up",
+  "walletHowTopUp": "Top up",
+  "walletHowTopUpBody": "With any of your payment methods, any time",
+  "walletHowRefunds": "Refunds come back here",
+  "walletHowRefundsBody": "For missing items and cancelled orders",
+  "walletHowInvites": "Invite rewards",
+  "walletHowInvitesBody": "From friends who join with your code",
+  "walletBalanceShort": "Balance {amount}",
+  "@walletBalanceShort": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "walletAmountLabel": "Amount",
+  "walletTopUpRange": "Min {min} · max {max} per top up",
+  "@walletTopUpRange": {
+    "placeholders": {
+      "min": {
+        "type": "String"
+      },
+      "max": {
+        "type": "String"
+      }
+    }
+  },
+  "walletNewBalance": "New balance",
+  "locationSetupPinHint": "Move the map to put the pin on your door.",
+  "locationSetupStreetHint": "Search street, area or building",
+  "locationSetupDeliverHere": "We deliver here",
+  "locationSetupNotHereTitle": "We don't deliver here yet",
+  "locationSetupNotHereBody": "Move the pin into the shaded area.",
+  "locationSetupGoToZone": "Go to {zone}",
+  "@locationSetupGoToZone": {
+    "placeholders": {
+      "zone": {
+        "type": "String"
+      }
+    }
+  },
+  "locationSetupWhereWeDeliver": "Where we deliver",
+  "locationSetupCurrentShort": "Current location",
+  "locationSetupCurrentHint": "Most accurate for riders",
+  "locationSetupSignInLine": "Have an account? {signIn} for your saved addresses",
+  "@locationSetupSignInLine": {
+    "placeholders": {
+      "signIn": {
+        "type": "String"
+      }
+    }
+  },
+  "locationSetupUseSaved": "Choose a saved address",
+  "locationSetupResults": "Results",
+  "checkoutDelivery": "Delivery",
+  "checkoutPickup": "Pickup",
+  "checkoutPickupFrom": "Collect from the store",
+  "checkoutPickupNoFee": "No delivery fee. We'll tell you when it's ready.",
+  "checkoutPickupDirections": "Directions",
+  "checkoutPickupTimeTitle": "Pickup time",
+  "trackingReadyToCollect": "Ready to collect",
+  "trackingCollectFrom": "You'll collect it from",
+  "trackingShowOrderNumber": "Show order {number} at the counter",
+  "@trackingShowOrderNumber": {
+    "placeholders": {
+      "number": {
+        "type": "String"
+      }
+    }
+  },
+  "walletPayInStore": "Pay in store",
+  "walletPayInStoreHint": "Show a code at the counter of a Taste Track store",
+  "walletPayInStoreTitle": "Show this at the counter",
+  "walletPayInStoreBody": "The cashier scans it to add the purchase to your account and take it from your wallet. It works once.",
+  "walletPayInStoreExpires": "New code in {time}",
+  "walletPayInStoreNewCode": "Get a new code",
+  "@walletPayInStoreExpires": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "loadErrorOfflineTitle": "You're offline",
+  "loadErrorOfflineBody": "Check your internet connection and try again.",
+  "loadErrorFailedBody": "We couldn't load this. Please try again in a moment.",
+  "loadErrorInlineTitle": "Couldn't load this",
+  "loadErrorInlineOfflineBody": "Check your connection.",
+  "loadErrorInlineFailedBody": "Please try again.",
+  "loadErrorMore": "Couldn't load more"
+}

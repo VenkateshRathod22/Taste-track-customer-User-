@@ -1,6 +1,6 @@
 {
   "@@locale": "en",
-  "appTitle": "RapidMart",
+  "appTitle": "Taste Track",
   "@appTitle": {
     "description": "Application name shown in the OS task switcher"
   },
@@ -3584,7 +3584,7 @@
     }
   },
   "walletPayInStore": "Pay in store",
-  "walletPayInStoreHint": "Show a code at the counter of a RapidMart store",
+  "walletPayInStoreHint": "Show a code at the counter of a Taste Track store",
   "walletPayInStoreTitle": "Show this at the counter",
   "walletPayInStoreBody": "The cashier scans it to add the purchase to your account and take it from your wallet. It works once.",
   "walletPayInStoreExpires": "New code in {time}",
