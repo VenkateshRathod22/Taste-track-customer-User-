@@ -1,131 +1,45 @@
 {
   "project_info": {
-    "project_number": "414180735356",
-    "project_id": "exb5c53",
-    "storage_bucket": "exb5c53.firebasestorage.app"
+    "project_number": "456916389431",
+    "project_id": "track969696",
+    "storage_bucket": "track969696.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:414180735356:android:0deb0517b608690a080cf9",
+        "mobilesdk_app_id": "1:456916389431:android:3ec2c02b0970a9cb14f9b2",
         "android_client_info": {
           "package_name": "com.app.tracks"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAW7zKMzjHRkCM808sabdniSVfQcEPIfrc"
+          "current_key": "AIzaSyCwUpMsY5P0qSYFMit3woiXai8xCM6WTGE"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
-              "client_type": 3
-            },
-            {
-              "client_id": "414180735356-1d7eect2vq0h0gqgdhjhunohbmakq0gp.apps.googleusercontent.com",
-              "client_type": 2,
-              "ios_info": {
-                "bundle_id": "com.app.marts"
-              }
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     },
     {
       "client_info": {
-        "mobilesdk_app_id": "1:414180735356:android:5846b477fda3f673080cf9",
+        "mobilesdk_app_id": "1:456916389431:android:d506e92626aaa36114f9b2",
         "android_client_info": {
           "package_name": "com.app.tracks2"
         }
       },
-      "oauth_client": [
-        {
-          "client_id": "414180735356-b8e972t5cvnoh19f9ovuo5h8nmjcb0ef.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.app.tracks2",
-            "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
-          }
-        },
-        {
-          "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
+      "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyAW7zKMzjHRkCM808sabdniSVfQcEPIfrc"
+          "current_key": "AIzaSyCwUpMsY5P0qSYFMit3woiXai8xCM6WTGE"
         }
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
-              "client_type": 3
-            },
-            {
-              "client_id": "414180735356-1d7eect2vq0h0gqgdhjhunohbmakq0gp.apps.googleusercontent.com",
-              "client_type": 2,
-              "ios_info": {
-                "bundle_id": "com.app.marts"
-              }
-            }
-          ]
-        }
-      }
-    },
-    {
-      "client_info": {
-        "mobilesdk_app_id": "1:414180735356:android:122648b7aa1f5b39080cf9",
-        "android_client_info": {
-          "package_name": "com.myfoozzybusiness"
-        }
-      },
-      "oauth_client": [
-        {
-          "client_id": "414180735356-6spj1imefbs17habbbrgu3kfbilq9665.apps.googleusercontent.com",
-          "client_type": 1,
-          "android_info": {
-            "package_name": "com.myfoozzybusiness",
-            "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
-          }
-        },
-        {
-          "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
-          "client_type": 3
-        }
-      ],
-      "api_key": [
-        {
-          "current_key": "AIzaSyAW7zKMzjHRkCM808sabdniSVfQcEPIfrc"
-        }
-      ],
-      "services": {
-        "appinvite_service": {
-          "other_platform_oauth_client": [
-            {
-              "client_id": "414180735356-k9apgn5pvfac5rc4q5ggmr9j1vev0fo9.apps.googleusercontent.com",
-              "client_type": 3
-            },
-            {
-              "client_id": "414180735356-1d7eect2vq0h0gqgdhjhunohbmakq0gp.apps.googleusercontent.com",
-              "client_type": 2,
-              "ios_info": {
-                "bundle_id": "com.app.marts"
-              }
-            }
-          ]
+          "other_platform_oauth_client": []
         }
       }
     }
