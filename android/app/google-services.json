@@ -12,7 +12,36 @@
           "package_name": "com.app.tracks"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "456916389431-9ob45km8i7skfc40d18201st5hmnpf84.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.tracks",
+            "certificate_hash": "7e6eca32a75cfeed848d4810bde72683e5162c80"
+          }
+        },
+        {
+          "client_id": "456916389431-b6ijlfnsk4a8478tt6dg154e7m3lehk6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.tracks",
+            "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
+          }
+        },
+        {
+          "client_id": "456916389431-u72u56of27b3ktth6pi38l9tg92fnu4d.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.tracks",
+            "certificate_hash": "8004b1908eb4fc498a9cd8564f69bd2641e98d13"
+          }
+        },
+        {
+          "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyCwUpMsY5P0qSYFMit3woiXai8xCM6WTGE"
@@ -20,7 +49,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     },
@@ -31,7 +65,20 @@
           "package_name": "com.app.tracks2"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "456916389431-risqqo3s6fnd82tqk8ihag39cui6646t.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.app.tracks2",
+            "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
+          }
+        },
+        {
+          "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyCwUpMsY5P0qSYFMit3woiXai8xCM6WTGE"
@@ -39,7 +86,49 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:456916389431:android:d7e8018bf9010a7914f9b2",
+        "android_client_info": {
+          "package_name": "com.feeleducation.staff"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "456916389431-8pubhr18muup9j0ppsl72acepltv7p8r.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.feeleducation.staff",
+            "certificate_hash": "7bee2aa2354c0883850bfaabaf2a8437eb066f37"
+          }
+        },
+        {
+          "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCwUpMsY5P0qSYFMit3woiXai8xCM6WTGE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "456916389431-k7cj1lcbtl4rp24pqg8vtvo18aqhl2jm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }

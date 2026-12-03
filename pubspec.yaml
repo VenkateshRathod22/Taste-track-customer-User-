@@ -1,7 +1,7 @@
 name: rapidmart_customer
 description: RapidMart Customer app — browse, Snap to Shop visual search, cart, checkout and order tracking.
 publish_to: "none"
-version: 1.0.7+8
+version: 1.0.10+11
 
 environment:
   sdk: ">=3.3.0 <4.0.0"

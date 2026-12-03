@@ -55,13 +55,47 @@ Future<void> main() async {
 /// The operator's brand colour (bootstrap `branding.primary_color`) drives
 /// primary/accent: applied from the cached bootstrap before the first frame,
 /// then again whenever a refresh brings a different colour.
+// void _followBrandColour() {
+//   final config = Get.find<AppConfigController>();
+//   RapidMartBrand.applyPrimary(config.branding.primaryColor);
+//   ever<AppBootstrap?>(config.bootstrapRx, (next) {
+//     if (next != null &&
+//         RapidMartBrand.applyPrimary(next.branding.primaryColor)) {
+//       Get.forceAppUpdate();
+//     }
+//   });
+// }
+
 void _followBrandColour() {
   final config = Get.find<AppConfigController>();
+
+  debugPrint(
+    'API PRIMARY: ${config.branding.primaryColor}',
+  );
+
   RapidMartBrand.applyPrimary(config.branding.primaryColor);
+
+  debugPrint(
+    'BRAND PRIMARY: ${RapidBrand.colors.primary}',
+  );
+
+  debugPrint(
+    'RAPID COLORS PRIMARY: ${RapidColors.primary}',
+  );
+
   ever<AppBootstrap?>(config.bootstrapRx, (next) {
-    if (next != null &&
-        RapidMartBrand.applyPrimary(next.branding.primaryColor)) {
-      Get.forceAppUpdate();
+    if (next != null) {
+      debugPrint(
+        'UPDATED API PRIMARY: ${next.branding.primaryColor}',
+      );
+
+      if (RapidMartBrand.applyPrimary(next.branding.primaryColor)) {
+        Get.forceAppUpdate();
+
+        debugPrint(
+          'UPDATED BRAND PRIMARY: ${RapidBrand.colors.primary}',
+        );
+      }
     }
   });
 }
