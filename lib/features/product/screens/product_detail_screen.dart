@@ -119,7 +119,7 @@ class ProductDetailScreen extends GetView<ProductDetailController> {
     });
   }
 
-  static const _heroHeight = 320.0;
+  static const _heroHeight = 400.0;
 
   Widget _buildHero(BuildContext context) {
     return SizedBox(
@@ -170,15 +170,20 @@ class ProductDetailScreen extends GetView<ProductDetailController> {
     // Real product photos fill the full hero; placeholders respect top safe area.
     final url = controller.heroImageUrl;
     if (url != null) {
-      return ColoredBox(
-        color: RapidColors.surface2,
-        child: Image.network(
-          url,
-          fit: BoxFit.cover,
-          width: double.infinity,
-          height: _heroHeight,
-          errorBuilder: (_, __, ___) => _heroPlaceholder(context),
-        ),
+      return Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          ColoredBox(
+            color: RapidColors.surface2,
+            child: Image.network(
+              url,
+              fit: BoxFit.cover,
+              width: double.infinity,
+              height: _heroHeight,
+              errorBuilder: (_, __, ___) => _heroPlaceholder(context),
+            ),
+          ),
+        ],
       );
     }
     return _heroPlaceholder(context);
@@ -199,7 +204,7 @@ class ProductDetailScreen extends GetView<ProductDetailController> {
 
   Widget _buildThumbs() {
     final images = controller.imageUrls;
-    if (images.length <= 1) return const SizedBox.shrink();
+    // if (images.length <= 1) return const SizedBox.shrink();
 
     return Container(
       color: RapidColors.surface,
@@ -216,6 +221,13 @@ class ProductDetailScreen extends GetView<ProductDetailController> {
             child: Container(
               width: 56,
               height: 56,
+              foregroundDecoration: BoxDecoration(
+                borderRadius: RapidRadius.brMd,
+                border: Border.all(
+                  color: selected ? RapidColors.primary : RapidColors.border,
+                  width: selected ? 1.5 : 1,
+                ),
+              ),
               decoration: BoxDecoration(
                 color: RapidColors.surface2,
                 borderRadius: RapidRadius.brMd,
