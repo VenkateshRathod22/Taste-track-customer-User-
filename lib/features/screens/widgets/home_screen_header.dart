@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:phosphor_icons/phosphor_icons.dart';
+import 'package:rapidmart_customer/core/network/api_media.dart';
+import 'package:rapidmart_customer/features/home/controllers/home_controller.dart';
+import 'package:rapidmart_customer/features/home/model/hoome_banner_model.dart';
 import 'package:rapidmart_screens/rapidmart_screens.dart'
     show
         HeaderSearchData,
@@ -10,6 +13,7 @@ import 'package:rapidmart_screens/rapidmart_screens.dart'
         ScreenHost,
         ScreenThemeScope;
 import 'package:rapidmart_ui/rapidmart_ui.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../../../core/auth/session_store.dart';
 import '../../../core/config/app_config_controller.dart';
@@ -17,6 +21,7 @@ import '../../../core/i18n/address_label.dart';
 import '../../../core/i18n/l10n.dart';
 import '../../../core/navigation/app_nav.dart';
 import '../../notifications/data/inbox_controller.dart';
+import 'dart:async';
 
 /// The home screen's `header_search`: the package's own title/address and
 /// search bar, plus the app chrome the section catalogue has no slot for —
@@ -84,7 +89,369 @@ class HomeScreenHeader extends StatelessWidget {
             ),
           ],
         ),
+
+        // Promotional banner below search
+        const SizedBox(height: 12),
+
+        Padding(
+          padding: const EdgeInsetsDirectional.fromSTEB(16, 0, 16, 8),
+          child: _HomePromoBanner(
+            onTap: () => host.onSearchTap(null),
+          ),
+        ),
       ],
+    );
+  }
+}
+
+//* Banner section.
+
+class _HomePromoBanner extends StatefulWidget {
+  const _HomePromoBanner({
+    required this.onTap,
+  });
+
+  final VoidCallback onTap;
+
+  @override
+  State<_HomePromoBanner> createState() => _HomePromoBannerState();
+}
+
+class _HomePromoBannerState extends State<_HomePromoBanner> {
+  final HomeController controller = Get.find<HomeController>();
+
+  final PageController _pageController = PageController();
+
+  Timer? _sliderTimer;
+
+  int _currentIndex = 0;
+
+  @override
+  void initState() {
+    super.initState();
+
+    _sliderTimer = Timer.periodic(
+      const Duration(seconds: 3),
+      (_) {
+        final count = controller.homeBanners.length;
+
+        if (!mounted || count <= 1 || !_pageController.hasClients) {
+          return;
+        }
+
+        final nextIndex = (_currentIndex + 1) % count;
+
+        _pageController.animateToPage(
+          nextIndex,
+          duration: const Duration(milliseconds: 500),
+          curve: Curves.easeInOut,
+        );
+      },
+    );
+  }
+
+  @override
+  void dispose() {
+    _sliderTimer?.cancel();
+    _pageController.dispose();
+    super.dispose();
+  }
+
+  String _imageUrl(HomeBanner banner) {
+    return resolveMediaUrl(banner.imageUrl) ?? banner.imageUrl;
+  }
+
+  Future<void> _onBannerTap(HomeBanner banner) async {
+    final target = banner.linkTarget?.trim() ?? '';
+
+    if (banner.linkType.toLowerCase() == 'url' && target.isNotEmpty) {
+      final uri = Uri.tryParse(target);
+
+      if (uri == null || !['http', 'https'].contains(uri.scheme)) {
+        return;
+      }
+
+      try {
+        await launchUrl(
+          uri,
+          mode: LaunchMode.externalApplication,
+        );
+      } catch (error) {
+        debugPrint('Banner URL error: $error');
+      }
+
+      return;
+    }
+
+    widget.onTap();
+  }
+
+  Alignment _overlayAlignment(String position) {
+    switch (position) {
+      case 'top_left':
+        return Alignment.topLeft;
+      case 'top_right':
+        return Alignment.topRight;
+      case 'bottom_right':
+        return Alignment.bottomRight;
+      case 'center':
+        return Alignment.center;
+      case 'bottom_left':
+      default:
+        return Alignment.bottomLeft;
+    }
+  }
+
+  Widget _buildBanner(HomeBanner banner) {
+    return GestureDetector(
+      onTap: () => _onBannerTap(banner),
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          Image.network(
+            _imageUrl(banner),
+            fit: BoxFit.cover,
+
+            // Show shimmer until the image is fully loaded.
+            loadingBuilder: (context, child, loadingProgress) {
+              if (loadingProgress == null) {
+                return child;
+              }
+
+              return const SizedBox.expand(
+                child: _BannerShimmer(),
+              );
+            },
+
+            errorBuilder: (context, error, stackTrace) {
+              debugPrint('Banner image error: $error');
+
+              return Container(
+                color: RapidColors.surface2,
+                alignment: Alignment.center,
+                child: Icon(
+                  Icons.image_not_supported_outlined,
+                  color: RapidColors.inkMuted,
+                ),
+              );
+            },
+          ),
+          // Optional overlay.
+          if (banner.overlayEnabled)
+            Positioned.fill(
+              child: Container(
+                decoration: BoxDecoration(
+                  color: banner.overlayGradient ? null : Colors.black54,
+                  gradient: banner.overlayGradient
+                      ? LinearGradient(
+                          begin: banner.overlayPosition.startsWith('top')
+                              ? Alignment.topCenter
+                              : Alignment.bottomCenter,
+                          end: banner.overlayPosition.startsWith('top')
+                              ? Alignment.bottomCenter
+                              : Alignment.topCenter,
+                          colors: [
+                            Colors.black.withValues(alpha: 0.65),
+                            Colors.transparent,
+                          ],
+                        )
+                      : null,
+                ),
+              ),
+            ),
+
+          if (banner.overlayEnabled)
+            Align(
+              alignment: _overlayAlignment(
+                banner.overlayPosition,
+              ),
+              child: Padding(
+                padding: const EdgeInsets.all(16),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (banner.badgeText != null)
+                      Text(
+                        banner.badgeText!,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 11,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                    const SizedBox(height: 5),
+                    Text(
+                      banner.title,
+                      style: const TextStyle(
+                        color: Colors.white,
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                      ),
+                    ),
+                    if (banner.subtitle != null)
+                      Text(
+                        banner.subtitle!,
+                        style: const TextStyle(
+                          color: Colors.white,
+                          fontSize: 12,
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+            ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildIndicators(int count) {
+    if (count <= 1) return const SizedBox.shrink();
+
+    return Padding(
+      padding: const EdgeInsets.only(top: 9),
+      child: Row(
+        mainAxisAlignment: MainAxisAlignment.center,
+        children: List.generate(
+          count,
+          (index) {
+            final active = index == _currentIndex;
+
+            return AnimatedContainer(
+              duration: const Duration(milliseconds: 250),
+              margin: const EdgeInsets.symmetric(horizontal: 3),
+              width: active ? 20 : 7,
+              height: 7,
+              decoration: BoxDecoration(
+                color: active
+                    ? RapidColors.primary
+                    : RapidColors.inkMuted.withValues(alpha: 0.3),
+                borderRadius: BorderRadius.circular(20),
+              ),
+            );
+          },
+        ),
+      ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Obx(() {
+      final banners = controller.homeBanners.toList();
+      final loading = controller.isBannersLoading.value;
+
+      if (banners.isEmpty && loading) {
+        return const AspectRatio(
+          aspectRatio: 358 / 168,
+          child: ClipRRect(
+            borderRadius: BorderRadius.all(
+              Radius.circular(18),
+            ),
+            child: _BannerShimmer(),
+          ),
+        );
+      }
+
+      if (banners.isEmpty) {
+        return const SizedBox.shrink();
+      }
+
+      final ratio = banners.first.aspectRatio;
+
+      return Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          AspectRatio(
+            aspectRatio: ratio,
+            child: ClipRRect(
+              borderRadius: BorderRadius.circular(18),
+              child: PageView.builder(
+                key: ValueKey(banners.length),
+                controller: _pageController,
+                itemCount: banners.length,
+                onPageChanged: (index) {
+                  setState(() {
+                    _currentIndex = index;
+                  });
+                },
+                itemBuilder: (context, index) {
+                  return _buildBanner(banners[index]);
+                },
+              ),
+            ),
+          ),
+          _buildIndicators(banners.length),
+        ],
+      );
+    });
+  }
+}
+
+class _BannerShimmer extends StatefulWidget {
+  const _BannerShimmer();
+
+  @override
+  State<_BannerShimmer> createState() => _BannerShimmerState();
+}
+
+class _BannerShimmerState extends State<_BannerShimmer>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _controller;
+
+  @override
+  void initState() {
+    super.initState();
+
+    _controller = AnimationController(
+      vsync: this,
+      duration: const Duration(milliseconds: 1400),
+    )..repeat();
+  }
+
+  @override
+  void dispose() {
+    _controller.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final baseColor = RapidColors.surface2;
+    final highlightColor = RapidColors.surface;
+
+    return AnimatedBuilder(
+      animation: _controller,
+      builder: (context, child) {
+        return ShaderMask(
+          blendMode: BlendMode.srcATop,
+          shaderCallback: (rect) {
+            final value = _controller.value * 2;
+
+            return LinearGradient(
+              begin: Alignment(-1 + value, 0),
+              end: Alignment(0 + value, 0),
+              colors: [
+                baseColor,
+                highlightColor,
+                baseColor,
+              ],
+              stops: const [
+                0.1,
+                0.5,
+                0.9,
+              ],
+            ).createShader(rect);
+          },
+          child: child,
+        );
+      },
+      child: Container(
+        width: double.infinity,
+        height: double.infinity,
+        color: baseColor,
+      ),
     );
   }
 }

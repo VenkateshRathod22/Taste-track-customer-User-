@@ -1,5 +1,9 @@
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:rapidmart_customer/features/home/data/home_repository.dart';
+import 'package:rapidmart_customer/features/home/model/hoome_banner_model.dart';
 import 'package:rapidmart_ui/rapidmart_ui.dart';
 
 import '../../notifications/data/inbox_controller.dart';
@@ -29,7 +33,9 @@ class HomeController extends GetxController {
   ZoneRepository get _zones => Get.find<ZoneRepository>();
   SessionStore get _session => Get.find<SessionStore>();
 
-  final ApiClient _api = ApiClient();
+  late final ApiClient _api = ApiClient();
+
+  late final HomeRepository _homeRepository = HomeRepository(apiClient: _api);
 
   /// Zone the carts were last checked against — the out-of-zone prompt only
   /// runs when the zone actually changes.
@@ -56,8 +62,14 @@ class HomeController extends GetxController {
   @override
   void onInit() {
     super.onInit();
+
     refreshDeliveryLabel();
+
+    // Fetch home promotional banners.
+    unawaited(fetchHomeBanners());
+
     _cartsCheckedForZoneId = _zones.activeZone?.id;
+
     if (Get.isRegistered<InboxController>()) {
       Get.find<InboxController>().refreshCounts();
     }
@@ -174,5 +186,42 @@ class HomeController extends GetxController {
         cart.clearShop(basket.shopId);
       }
     }
+  }
+
+  // Home promotional banners
+  final RxList<HomeBanner> homeBanners = <HomeBanner>[].obs;
+
+  final RxBool isBannersLoading = false.obs;
+
+  final RxnString bannerError = RxnString();
+
+  /// Fetch home promotional banners from API.
+  Future<void> fetchHomeBanners() async {
+    if (isBannersLoading.value) return;
+
+    isBannersLoading.value = true;
+    bannerError.value = null;
+
+    try {
+      final result = await _homeRepository.fetchHomeBanners();
+
+      homeBanners.assignAll(result);
+
+      debugPrint(
+        'HOME BANNERS LOADED: ${homeBanners.length}',
+      );
+    } catch (error, stackTrace) {
+      bannerError.value = error.toString();
+
+      debugPrint('HOME BANNERS ERROR: $error');
+      debugPrintStack(stackTrace: stackTrace);
+    } finally {
+      isBannersLoading.value = false;
+    }
+  }
+
+  /// Refresh banners manually.
+  Future<void> refreshHomeBanners() async {
+    await fetchHomeBanners();
   }
 }
