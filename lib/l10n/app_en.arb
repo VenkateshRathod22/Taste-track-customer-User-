@@ -3602,5 +3602,8 @@
   "loadErrorInlineTitle": "Couldn't load this",
   "loadErrorInlineOfflineBody": "Check your connection.",
   "loadErrorInlineFailedBody": "Please try again.",
-  "loadErrorMore": "Couldn't load more"
+  "loadErrorMore": "Couldn't load more",
+  "storeApplyForCreditTitle": "Apply for Credit",
+  "storeApplyForCreditDescription": "Get a credit facility for your business.",
+  "storeApplyForCreditButton": "Apply Now"
 }

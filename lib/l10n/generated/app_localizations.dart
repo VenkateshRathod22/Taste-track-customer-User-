@@ -9080,6 +9080,24 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Couldn\'t load more'**
   String get loadErrorMore;
+
+  /// No description provided for @storeApplyForCreditTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply for Credit'**
+  String get storeApplyForCreditTitle;
+
+  /// No description provided for @storeApplyForCreditDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Get a credit facility for your business.'**
+  String get storeApplyForCreditDescription;
+
+  /// No description provided for @storeApplyForCreditButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Apply Now'**
+  String get storeApplyForCreditButton;
 }
 
 class _AppLocalizationsDelegate

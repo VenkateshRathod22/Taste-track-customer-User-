@@ -5354,4 +5354,14 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get loadErrorMore => 'مزید لوڈ نہیں ہو سکا';
+
+  @override
+  String get storeApplyForCreditTitle => 'Apply for Credit';
+
+  @override
+  String get storeApplyForCreditDescription =>
+      'Get a credit facility for your business.';
+
+  @override
+  String get storeApplyForCreditButton => 'Apply Now';
 }

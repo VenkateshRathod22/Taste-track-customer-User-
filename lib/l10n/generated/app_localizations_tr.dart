@@ -5346,4 +5346,14 @@ class AppLocalizationsTr extends AppLocalizations {
 
   @override
   String get loadErrorMore => 'Daha fazlası yüklenemedi';
+
+  @override
+  String get storeApplyForCreditTitle => 'Apply for Credit';
+
+  @override
+  String get storeApplyForCreditDescription =>
+      'Get a credit facility for your business.';
+
+  @override
+  String get storeApplyForCreditButton => 'Apply Now';
 }

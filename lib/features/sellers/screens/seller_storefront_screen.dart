@@ -32,10 +32,17 @@ extension on StorefrontTab {
 }
 
 class SellerStorefrontScreen extends GetView<SellerStorefrontController> {
-  const SellerStorefrontScreen({super.key, this.controllerTag});
+  const SellerStorefrontScreen({
+    super.key,
+    this.controllerTag,
+    this.onApplyForCredit,
+  });
 
   /// Per-page controller tag (see SellerStorefrontBinding).
   final String? controllerTag;
+
+  /// Connect this to the app's credit-application route from the caller.
+  final VoidCallback? onApplyForCredit;
 
   @override
   String? get tag => controllerTag;
@@ -511,85 +518,195 @@ class SellerStorefrontScreen extends GetView<SellerStorefrontController> {
         : context.l10n.storeDeliveryFee(Money.format(seller.deliveryFee));
     final min = seller.freeDeliveryMin;
 
-    return Container(
-      margin: const EdgeInsets.fromLTRB(16, 14, 16, 0),
-      decoration: BoxDecoration(
-        border: Border.all(color: RapidColors.border),
-        borderRadius: BorderRadius.circular(16),
-      ),
-      clipBehavior: Clip.antiAlias,
-      child: Column(
-        children: [
-          _InfoRow(
-            icon: PhosphorIconsRegular.truck,
-            child: Row(
-              children: [
-                Expanded(
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Container(
+          margin: const EdgeInsets.fromLTRB(16, 14, 16, 0),
+          decoration: BoxDecoration(
+            border: Border.all(color: RapidColors.border),
+            borderRadius: BorderRadius.circular(16),
+          ),
+          clipBehavior: Clip.antiAlias,
+          child: Column(
+            children: [
+              _InfoRow(
+                icon: PhosphorIconsRegular.truck,
+                child: Row(
+                  children: [
+                    Expanded(
+                      child: Text.rich(
+                        TextSpan(
+                          style: RapidTextStyles.caption
+                              .copyWith(fontSize: 13, height: 1.4),
+                          children: [
+                            TextSpan(
+                              text: fee,
+                              style: RapidTextStyles.captionBold.copyWith(
+                                fontSize: 13,
+                                fontWeight: FontWeight.w700,
+                                color: RapidColors.ink,
+                              ),
+                            ),
+                            if (min != null && seller.deliveryFee > 0)
+                              TextSpan(
+                                text: ' · ${context.l10n.storeFreeDeliveryOver(
+                                  Money.format(min, decimals: 0),
+                                )}',
+                              ),
+                          ],
+                        ),
+                      ),
+                    ),
+                    if (seller.deliveryHint != null)
+                      Text(
+                        seller.deliveryHint!,
+                        style: RapidTextStyles.captionBold.copyWith(
+                          fontSize: 12,
+                          fontWeight: FontWeight.w800,
+                          color: RapidColors.primary,
+                        ),
+                      ),
+                  ],
+                ),
+              ),
+              if (seller.hours.isSet) ...[
+                Divider(height: 1, color: RapidColors.border),
+                StoreHoursSection(seller: seller),
+              ],
+              if (seller.returnsLabel.isNotEmpty) ...[
+                Divider(height: 1, color: RapidColors.border),
+                _InfoRow(
+                  icon: PhosphorIconsRegular.arrowUUpLeft,
                   child: Text.rich(
                     TextSpan(
-                      style: RapidTextStyles.caption
-                          .copyWith(fontSize: 13, height: 1.4),
+                      style: RapidTextStyles.caption.copyWith(fontSize: 13),
                       children: [
                         TextSpan(
-                          text: fee,
+                          text: seller.returnsLabel.split(' within').first,
                           style: RapidTextStyles.captionBold.copyWith(
                             fontSize: 13,
                             fontWeight: FontWeight.w700,
                             color: RapidColors.ink,
                           ),
                         ),
-                        if (min != null && seller.deliveryFee > 0)
+                        if (seller.returnsLabel.contains(' within'))
                           TextSpan(
-                            text: ' · ${context.l10n.storeFreeDeliveryOver(
-                              Money.format(min, decimals: 0),
-                            )}',
+                            text:
+                                ' within${seller.returnsLabel.split(' within').last}',
                           ),
                       ],
                     ),
                   ),
                 ),
-                if (seller.deliveryHint != null)
-                  Text(
-                    seller.deliveryHint!,
-                    style: RapidTextStyles.captionBold.copyWith(
-                      fontSize: 12,
-                      fontWeight: FontWeight.w800,
-                      color: RapidColors.primary,
+              ],
+            ],
+          ),
+        ),
+        const SizedBox(height: 10),
+        _buildApplyForCreditCard(context),
+      ],
+    );
+  }
+
+  /// Green credit CTA, styled with the semantic success colors from RapidColors.
+  Widget _buildApplyForCreditCard(BuildContext context) {
+    return Container(
+      margin: const EdgeInsets.symmetric(horizontal: 16),
+      decoration: BoxDecoration(
+        color: RapidColors.successSoft,
+        borderRadius: BorderRadius.circular(16),
+        border: Border.all(
+          color: RapidColors.success.withValues(alpha: 0.35),
+        ),
+      ),
+      child: Material(
+        color: Colors.transparent,
+        child: InkWell(
+          onTap: onApplyForCredit,
+          borderRadius: BorderRadius.circular(16),
+          child: Padding(
+            padding: const EdgeInsets.symmetric(
+              horizontal: 14,
+              vertical: 14,
+            ),
+            child: Row(
+              children: [
+                Container(
+                  width: 44,
+                  height: 44,
+                  decoration: BoxDecoration(
+                    color: RapidColors.surface,
+                    shape: BoxShape.circle,
+                  ),
+                  child: Center(
+                    child: PhosphorIcon(
+                      PhosphorIconsRegular.wallet,
+                      size: 23,
+                      color: RapidColors.success,
                     ),
                   ),
+                ),
+                const SizedBox(width: 12),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        context.l10n.storeApplyForCreditTitle,
+                        style: RapidTextStyles.captionBold.copyWith(
+                          fontSize: 15,
+                          fontWeight: FontWeight.w800,
+                          color: RapidColors.success,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        context.l10n.storeApplyForCreditDescription,
+                        style: RapidTextStyles.caption.copyWith(
+                          fontSize: 12,
+                          color: RapidColors.inkMuted,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+                const SizedBox(width: 8),
+                Container(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 12,
+                    vertical: 9,
+                  ),
+                  decoration: BoxDecoration(
+                    color: RapidColors.surface,
+                    borderRadius: BorderRadius.circular(24),
+                    border: Border.all(
+                      color: RapidColors.success,
+                    ),
+                  ),
+                  child: Row(
+                    mainAxisSize: MainAxisSize.min,
+                    children: [
+                      Text(
+                        context.l10n.storeApplyForCreditButton,
+                        style: RapidTextStyles.captionBold.copyWith(
+                          fontSize: 12,
+                          color: RapidColors.success,
+                        ),
+                      ),
+                      const SizedBox(width: 4),
+                      PhosphorIcon(
+                        PhosphorIconsRegular.arrowRight,
+                        size: 14,
+                        color: RapidColors.success,
+                      ),
+                    ],
+                  ),
+                ),
               ],
             ),
           ),
-          if (seller.hours.isSet) ...[
-            Divider(height: 1, color: RapidColors.border),
-            StoreHoursSection(seller: seller),
-          ],
-          if (seller.returnsLabel.isNotEmpty) ...[
-            Divider(height: 1, color: RapidColors.border),
-            _InfoRow(
-              icon: PhosphorIconsRegular.arrowUUpLeft,
-              child: Text.rich(
-                TextSpan(
-                  style: RapidTextStyles.caption.copyWith(fontSize: 13),
-                  children: [
-                    TextSpan(
-                      text: seller.returnsLabel.split(' within').first,
-                      style: RapidTextStyles.captionBold.copyWith(
-                        fontSize: 13,
-                        fontWeight: FontWeight.w700,
-                        color: RapidColors.ink,
-                      ),
-                    ),
-                    if (seller.returnsLabel.contains(' within'))
-                      TextSpan(
-                          text:
-                              ' within${seller.returnsLabel.split(' within').last}'),
-                  ],
-                ),
-              ),
-            ),
-          ],
-        ],
+        ),
       ),
     );
   }

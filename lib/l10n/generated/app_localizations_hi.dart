@@ -5346,4 +5346,14 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get loadErrorMore => 'और लोड नहीं हो सका';
+
+  @override
+  String get storeApplyForCreditTitle => 'क्रेडिट के लिए आवेदन करें';
+
+  @override
+  String get storeApplyForCreditDescription =>
+      'अपने व्यवसाय के लिए क्रेडिट सुविधा प्राप्त करें।';
+
+  @override
+  String get storeApplyForCreditButton => 'अभी आवेदन करें';
 }

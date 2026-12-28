@@ -5417,4 +5417,14 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get loadErrorMore => 'Impossible d\'en charger plus';
+
+  @override
+  String get storeApplyForCreditTitle => 'Apply for Credit';
+
+  @override
+  String get storeApplyForCreditDescription =>
+      'Get a credit facility for your business.';
+
+  @override
+  String get storeApplyForCreditButton => 'Apply Now';
 }

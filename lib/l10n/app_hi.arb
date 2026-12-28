@@ -1494,5 +1494,8 @@
   "loadErrorInlineTitle": "लोड नहीं हो सका",
   "loadErrorInlineOfflineBody": "अपना कनेक्शन जाँचें।",
   "loadErrorInlineFailedBody": "फिर से कोशिश करें।",
-  "loadErrorMore": "और लोड नहीं हो सका"
+  "loadErrorMore": "और लोड नहीं हो सका",
+  "storeApplyForCreditTitle": "क्रेडिट के लिए आवेदन करें",
+  "storeApplyForCreditDescription": "अपने व्यवसाय के लिए क्रेडिट सुविधा प्राप्त करें।",
+  "storeApplyForCreditButton": "अभी आवेदन करें"
 }

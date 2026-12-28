@@ -5370,4 +5370,14 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get loadErrorMore => 'No se pudo cargar más';
+
+  @override
+  String get storeApplyForCreditTitle => 'Apply for Credit';
+
+  @override
+  String get storeApplyForCreditDescription =>
+      'Get a credit facility for your business.';
+
+  @override
+  String get storeApplyForCreditButton => 'Apply Now';
 }

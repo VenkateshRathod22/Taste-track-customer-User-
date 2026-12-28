@@ -5362,4 +5362,14 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get loadErrorMore => 'تعذّر تحميل المزيد';
+
+  @override
+  String get storeApplyForCreditTitle => 'Apply for Credit';
+
+  @override
+  String get storeApplyForCreditDescription =>
+      'Get a credit facility for your business.';
+
+  @override
+  String get storeApplyForCreditButton => 'Apply Now';
 }
