@@ -5372,4 +5372,60 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get storeApplyForCreditButton => 'Apply Now';
+
+  @override
+  String get creditApplicationSubtitle =>
+      'Fill in the details to request a credit facility.';
+
+  @override
+  String get creditTypeLabel => 'Credit Type';
+
+  @override
+  String get creditTypeB2b => 'Business (B2B)';
+
+  @override
+  String get creditTypeB2c => 'Consumer (B2C)';
+
+  @override
+  String get creditAmountLabel => 'Requested Amount';
+
+  @override
+  String get creditAmountHint => 'Enter credit amount';
+
+  @override
+  String get creditAmountRequired => 'Please enter the requested amount.';
+
+  @override
+  String get creditAmountInvalid => 'Please enter a valid amount.';
+
+  @override
+  String get creditRemarksLabel => 'Remarks (Optional)';
+
+  @override
+  String get creditRemarksHint => 'Enter additional remarks';
+
+  @override
+  String get creditSubmitButton => 'Submit Application';
+
+  @override
+  String get creditApplicationServiceUnavailable =>
+      'Credit application service is not connected yet.';
+
+  @override
+  String get creditApplicationSubmitFailed =>
+      'Unable to submit your application. Please try again.';
+
+  @override
+  String get creditApplicationSuccessTitle => 'Request Submitted Successfully!';
+
+  @override
+  String get creditApplicationSuccessDescription =>
+      'Your credit request has been submitted successfully. Our team will review your application and update you.';
+
+  @override
+  String get creditApplicationBackToStore => 'Back to Store';
+
+  @override
+  String get creditVendorIdMissing =>
+      'Vendor information is missing. Please try again.';
 }

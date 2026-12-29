@@ -1,3 +1,5 @@
+import 'dart:developer';
+
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:phosphor_icons/phosphor_icons.dart';
@@ -21,6 +23,7 @@ import '../../engagement/data/review_models.dart';
 import '../../engagement/screens/reviews_screen.dart';
 import '../../engagement/widgets/favourite_button.dart';
 import '../../search/widgets/search_results_shimmer.dart';
+import 'seller_credit_application_screen.dart';
 
 extension on StorefrontTab {
   String label(AppLocalizations l10n) => switch (this) {
@@ -35,14 +38,14 @@ class SellerStorefrontScreen extends GetView<SellerStorefrontController> {
   const SellerStorefrontScreen({
     super.key,
     this.controllerTag,
-    this.onApplyForCredit,
+    this.onSubmitCreditApplication,
   });
 
   /// Per-page controller tag (see SellerStorefrontBinding).
   final String? controllerTag;
 
   /// Connect this to the app's credit-application route from the caller.
-  final VoidCallback? onApplyForCredit;
+  final CreditApplicationSubmit? onSubmitCreditApplication;
 
   @override
   String? get tag => controllerTag;
@@ -604,13 +607,54 @@ class SellerStorefrontScreen extends GetView<SellerStorefrontController> {
           ),
         ),
         const SizedBox(height: 10),
-        _buildApplyForCreditCard(context),
+        _buildApplyForCreditCard(context, seller),
       ],
     );
   }
 
   /// Green credit CTA, styled with the semantic success colors from RapidColors.
-  Widget _buildApplyForCreditCard(BuildContext context) {
+  Widget _buildApplyForCreditCard(
+    BuildContext context,
+    Seller seller,
+  ) {
+    void _logSellerData(Seller seller) {
+      debugPrint('''
+------------------ SELLER DATA ------------------
+id: ${seller.id}
+name: ${seller.name}
+category: ${seller.category}
+rating: ${seller.rating}
+orders: ${seller.orders}
+reviews: ${seller.reviews}
+eta: ${seller.eta}
+badge: ${seller.badge}
+color: ${seller.color}
+soft: ${seller.soft}
+hoursLabel: ${seller.hoursLabel}
+deliveryFee: ${seller.deliveryFee}
+freeDeliveryMin: ${seller.freeDeliveryMin}
+minOrder: ${seller.minOrder}
+acceptsScheduled: ${seller.acceptsScheduled}
+priceLevel: ${seller.priceLevel}
+cuisines: ${seller.cuisines}
+deliveryHint: ${seller.deliveryHint}
+returnsLabel: ${seller.returnsLabel}
+replyTime: ${seller.replyTime}
+logoUrl: ${seller.logoUrl}
+coverUrl: ${seller.coverUrl}
+verified: ${seller.verified}
+isAcceptingOrders: ${seller.isAcceptingOrders}
+isOpenNow: ${seller.isOpenNow}
+canOrder: ${seller.canOrder}
+opensAt: ${seller.opensAt}
+closesAt: ${seller.closesAt}
+module: ${seller.module}
+isOfficial: ${seller.isOfficial}
+hours.isSet: ${seller.hours.isSet}
+categories: ${seller.categories.map((c) => '${c.slug} (${c.name})').toList()}
+-------------------------------------------------''');
+    }
+
     return Container(
       margin: const EdgeInsets.symmetric(horizontal: 16),
       decoration: BoxDecoration(
@@ -623,7 +667,29 @@ class SellerStorefrontScreen extends GetView<SellerStorefrontController> {
       child: Material(
         color: Colors.transparent,
         child: InkWell(
-          onTap: onApplyForCredit,
+          onTap: () {
+            log("------------------Vendor id ${seller.id}");
+
+            _logSellerData(seller);
+
+            if (seller.id == null) {
+              ScaffoldMessenger.of(context).showSnackBar(
+                SnackBar(
+                  content: Text(
+                    context.l10n.creditVendorIdMissing,
+                  ),
+                ),
+              );
+              return;
+            }
+
+            // Get.to(
+            //   () => SellerCreditApplicationScreen(
+            //     profileHeader: _buildProfileHeader(context, seller),
+            //     vendorId: int.tryParse(vendorId) ?? 0,
+            //   ),
+            // );
+          },
           borderRadius: BorderRadius.circular(16),
           child: Padding(
             padding: const EdgeInsets.symmetric(

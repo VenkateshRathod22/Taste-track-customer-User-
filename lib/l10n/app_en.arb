@@ -3605,5 +3605,22 @@
   "loadErrorMore": "Couldn't load more",
   "storeApplyForCreditTitle": "Apply for Credit",
   "storeApplyForCreditDescription": "Get a credit facility for your business.",
-  "storeApplyForCreditButton": "Apply Now"
+  "storeApplyForCreditButton": "Apply Now",
+  "creditApplicationSubtitle": "Fill in the details to request a credit facility.",
+  "creditTypeLabel": "Credit Type",
+  "creditTypeB2b": "Business (B2B)",
+  "creditTypeB2c": "Consumer (B2C)",
+  "creditAmountLabel": "Requested Amount",
+  "creditAmountHint": "Enter credit amount",
+  "creditAmountRequired": "Please enter the requested amount.",
+  "creditAmountInvalid": "Please enter a valid amount.",
+  "creditRemarksLabel": "Remarks (Optional)",
+  "creditRemarksHint": "Enter additional remarks",
+  "creditSubmitButton": "Submit Application",
+  "creditApplicationServiceUnavailable": "Credit application service is not connected yet.",
+  "creditApplicationSubmitFailed": "Unable to submit your application. Please try again.",
+  "creditApplicationSuccessTitle": "Request Submitted Successfully!",
+  "creditApplicationSuccessDescription": "Your credit request has been submitted successfully. Our team will review your application and update you.",
+  "creditApplicationBackToStore": "Back to Store",
+  "creditVendorIdMissing": "Vendor information is missing. Please try again."
 }

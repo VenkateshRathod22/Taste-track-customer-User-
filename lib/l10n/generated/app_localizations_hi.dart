@@ -5356,4 +5356,60 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get storeApplyForCreditButton => 'अभी आवेदन करें';
+
+  @override
+  String get creditApplicationSubtitle =>
+      'क्रेडिट सुविधा का अनुरोध करने के लिए विवरण भरें।';
+
+  @override
+  String get creditTypeLabel => 'क्रेडिट का प्रकार';
+
+  @override
+  String get creditTypeB2b => 'व्यवसाय (B2B)';
+
+  @override
+  String get creditTypeB2c => 'उपभोक्ता (B2C)';
+
+  @override
+  String get creditAmountLabel => 'अनुरोधित राशि';
+
+  @override
+  String get creditAmountHint => 'क्रेडिट राशि दर्ज करें';
+
+  @override
+  String get creditAmountRequired => 'कृपया अनुरोधित राशि दर्ज करें।';
+
+  @override
+  String get creditAmountInvalid => 'कृपया सही राशि दर्ज करें।';
+
+  @override
+  String get creditRemarksLabel => 'टिप्पणी (वैकल्पिक)';
+
+  @override
+  String get creditRemarksHint => 'अतिरिक्त टिप्पणी दर्ज करें';
+
+  @override
+  String get creditSubmitButton => 'आवेदन जमा करें';
+
+  @override
+  String get creditApplicationServiceUnavailable =>
+      'क्रेडिट आवेदन सेवा अभी कनेक्ट नहीं है।';
+
+  @override
+  String get creditApplicationSubmitFailed =>
+      'आपका आवेदन जमा नहीं हो सका। कृपया दोबारा प्रयास करें।';
+
+  @override
+  String get creditApplicationSuccessTitle => 'आवेदन सफलतापूर्वक जमा हुआ!';
+
+  @override
+  String get creditApplicationSuccessDescription =>
+      'आपका क्रेडिट अनुरोध सफलतापूर्वक जमा हो गया है। हमारी टीम आपके आवेदन की समीक्षा करेगी और आपको अपडेट देगी।';
+
+  @override
+  String get creditApplicationBackToStore => 'स्टोर पर वापस जाएं';
+
+  @override
+  String get creditVendorIdMissing =>
+      'विक्रेता की जानकारी उपलब्ध नहीं है। कृपया दोबारा प्रयास करें।';
 }

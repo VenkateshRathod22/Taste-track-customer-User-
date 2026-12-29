@@ -9098,6 +9098,108 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Apply Now'**
   String get storeApplyForCreditButton;
+
+  /// No description provided for @creditApplicationSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Fill in the details to request a credit facility.'**
+  String get creditApplicationSubtitle;
+
+  /// No description provided for @creditTypeLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Type'**
+  String get creditTypeLabel;
+
+  /// No description provided for @creditTypeB2b.
+  ///
+  /// In en, this message translates to:
+  /// **'Business (B2B)'**
+  String get creditTypeB2b;
+
+  /// No description provided for @creditTypeB2c.
+  ///
+  /// In en, this message translates to:
+  /// **'Consumer (B2C)'**
+  String get creditTypeB2c;
+
+  /// No description provided for @creditAmountLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Requested Amount'**
+  String get creditAmountLabel;
+
+  /// No description provided for @creditAmountHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter credit amount'**
+  String get creditAmountHint;
+
+  /// No description provided for @creditAmountRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter the requested amount.'**
+  String get creditAmountRequired;
+
+  /// No description provided for @creditAmountInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Please enter a valid amount.'**
+  String get creditAmountInvalid;
+
+  /// No description provided for @creditRemarksLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Remarks (Optional)'**
+  String get creditRemarksLabel;
+
+  /// No description provided for @creditRemarksHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter additional remarks'**
+  String get creditRemarksHint;
+
+  /// No description provided for @creditSubmitButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit Application'**
+  String get creditSubmitButton;
+
+  /// No description provided for @creditApplicationServiceUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit application service is not connected yet.'**
+  String get creditApplicationServiceUnavailable;
+
+  /// No description provided for @creditApplicationSubmitFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to submit your application. Please try again.'**
+  String get creditApplicationSubmitFailed;
+
+  /// No description provided for @creditApplicationSuccessTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Request Submitted Successfully!'**
+  String get creditApplicationSuccessTitle;
+
+  /// No description provided for @creditApplicationSuccessDescription.
+  ///
+  /// In en, this message translates to:
+  /// **'Your credit request has been submitted successfully. Our team will review your application and update you.'**
+  String get creditApplicationSuccessDescription;
+
+  /// No description provided for @creditApplicationBackToStore.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Store'**
+  String get creditApplicationBackToStore;
+
+  /// No description provided for @creditVendorIdMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor information is missing. Please try again.'**
+  String get creditVendorIdMissing;
 }
 
 class _AppLocalizationsDelegate

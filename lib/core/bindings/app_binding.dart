@@ -49,6 +49,7 @@ import '../../features/lab_tests/data/lab_test_repository.dart';
 import '../../features/promotions/data/promotion_repository.dart';
 import '../../features/search/data/search_repository.dart';
 import '../../features/search/data/visual_search_repository.dart';
+import '../../features/sellers/data/seller_credit_repository.dart';
 
 class AppBinding {
   const AppBinding._();
@@ -57,13 +58,21 @@ class AppBinding {
     final prefs = await SharedPreferences.getInstance();
     final sessionStore = SessionStore(prefs);
 
+    final apiClient = Get.put<ApiClient>(
+      ApiClient(token: sessionStore.accessToken),
+      permanent: true,
+    );
+
     Get.put<SessionStore>(sessionStore, permanent: true);
     Get.put<LocaleController>(
       LocaleController(sessionStore: sessionStore),
       permanent: true,
     );
     final auth = Get.put<AuthRepository>(
-      AuthRepository(sessionStore: sessionStore),
+      AuthRepository(
+        sessionStore: sessionStore,
+        apiClient: apiClient,
+      ),
       permanent: true,
     )..onSessionExpired = handleSessionExpired;
     // Any authenticated call that comes back 401 signs the customer out
@@ -78,6 +87,7 @@ class AppBinding {
     Get.put<CatalogRepository>(CatalogRepository(), permanent: true);
     Get.put<ShopRepository>(ShopRepository(), permanent: true);
     Get.put<ProductRepository>(ProductRepository(), permanent: true);
+    Get.put<SellerCreditRepository>(SellerCreditRepository(), permanent: true);
     Get.put<RestaurantRepository>(RestaurantRepository(), permanent: true);
     Get.put<OrderRepository>(OrderRepository(), permanent: true);
     Get.put<AddressRepository>(AddressRepository(), permanent: true);
@@ -117,6 +127,7 @@ class AppBinding {
     // Content links opened before sign-in wait here until the shell
     // (docs/ENGAGEMENT.md §Links).
     Get.put<PendingLinkStore>(PendingLinkStore(prefs: prefs), permanent: true);
+
     // rapidmart:// and verified https links: Screen Builder device previews
     // (spec P2.9) and content links (product, store, promotion, invite,
     // order — docs/ENGAGEMENT.md §Links). A link that cold-started the app
