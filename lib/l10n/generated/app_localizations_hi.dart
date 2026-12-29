@@ -5412,4 +5412,123 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get creditVendorIdMissing =>
       'विक्रेता की जानकारी उपलब्ध नहीं है। कृपया दोबारा प्रयास करें।';
+
+  @override
+  String get creditKycTitle => 'KYC सत्यापन';
+
+  @override
+  String get creditKycSubtitle =>
+      'क्रेडिट सेवाओं का लाभ उठाने के लिए अपनी पहचान सत्यापित करें।';
+
+  @override
+  String get creditKycVendorIdMissing =>
+      'वेंडर आईडी उपलब्ध नहीं है। कृपया अपने वेंडर अकाउंट से KYC खोलें।';
+
+  @override
+  String get creditKycDetailsTitle => 'पहचान का विवरण';
+
+  @override
+  String get creditKycAadhaarNumber => 'आधार नंबर (वैकल्पिक)';
+
+  @override
+  String get creditKycAadhaarHint => 'अपना 12 अंकों का आधार नंबर दर्ज करें';
+
+  @override
+  String get creditKycAadhaarInvalid =>
+      'कृपया सही 12 अंकों का आधार नंबर दर्ज करें।';
+
+  @override
+  String get creditKycPanNumber => 'पैन नंबर (वैकल्पिक)';
+
+  @override
+  String get creditKycPanHint => 'उदाहरण: ABCDE1234F';
+
+  @override
+  String get creditKycPanInvalid => 'कृपया सही पैन नंबर दर्ज करें।';
+
+  @override
+  String get creditKycDocumentsTitle => 'KYC दस्तावेज़ अपलोड करें';
+
+  @override
+  String get creditKycAadhaarFront => 'आधार कार्ड का आगे का भाग';
+
+  @override
+  String get creditKycAadhaarBack => 'आधार कार्ड का पीछे का भाग';
+
+  @override
+  String get creditKycPanCard => 'पैन कार्ड';
+
+  @override
+  String get creditKycAdditionalDocument => 'अतिरिक्त दस्तावेज़';
+
+  @override
+  String get creditKycOptional => 'वैकल्पिक';
+
+  @override
+  String get creditKycRequiredLabel => 'अनिवार्य दस्तावेज़';
+
+  @override
+  String get creditKycFileRules =>
+      'अनुमत फॉर्मेट: JPG, PNG, WEBP और PDF। प्रत्येक फाइल अधिकतम 10 MB।';
+
+  @override
+  String get creditKycChooseFile => 'अपलोड करें';
+
+  @override
+  String get creditKycChangeFile => 'बदलें';
+
+  @override
+  String get creditKycRemoveFile => 'फाइल हटाएं';
+
+  @override
+  String get creditKycConsent =>
+      'मैं पुष्टि करता/करती हूं कि दी गई जानकारी और दस्तावेज़ सही हैं और उनके सत्यापन के लिए सहमति देता/देती हूं।';
+
+  @override
+  String get creditKycConsentRequired =>
+      'कृपया KYC सत्यापन के लिए अपनी सहमति दें।';
+
+  @override
+  String get creditKycRequiredDocuments =>
+      'कृपया आधार कार्ड का आगे और पीछे का भाग तथा पैन कार्ड अपलोड करें।';
+
+  @override
+  String get creditKycFileTooLarge =>
+      'फाइल का आकार 10 MB से अधिक नहीं होना चाहिए।';
+
+  @override
+  String get creditKycFileUnavailable =>
+      'चयनित फाइल पढ़ी नहीं जा सकी। कृपया दोबारा चुनें।';
+
+  @override
+  String get creditKycSubmit => 'KYC जमा करें';
+
+  @override
+  String get creditKycSubmitting => 'जमा किया जा रहा है...';
+
+  @override
+  String get creditKycSubmitFailed =>
+      'KYC जमा नहीं हो सकी। कृपया पुनः प्रयास करें।';
+
+  @override
+  String get creditKycSubmittedTitle => 'KYC सफलतापूर्वक जमा हो गई';
+
+  @override
+  String get creditKycSubmittedBody =>
+      'आपके दस्तावेज़ सत्यापन के लिए जमा कर दिए गए हैं। आप अपने अकाउंट में उनका स्टेटस देख सकते हैं।';
+
+  @override
+  String get creditKycOverallStatus => 'सत्यापन की स्थिति';
+
+  @override
+  String get creditKycStatusSubmitted => 'जमा किया गया';
+
+  @override
+  String get creditKycStatusApproved => 'स्वीकृत';
+
+  @override
+  String get creditKycStatusRejected => 'अस्वीकृत';
+
+  @override
+  String get creditKycBack => 'प्रोफाइल पर वापस जाएं';
 }

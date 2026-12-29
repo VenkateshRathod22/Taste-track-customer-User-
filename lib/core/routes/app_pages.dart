@@ -1,4 +1,5 @@
 import 'package:get/get.dart';
+import 'package:rapidmart_customer/features/credit_kyc/screens/credit_kyc_screen.dart';
 
 import '../bindings/main_binding.dart';
 import '../../features/account/screens/account_deletion_screen.dart';
@@ -287,6 +288,13 @@ class FoodSearchBinding extends Bindings {
 }
 
 class MyOrdersBinding extends Bindings {
+  @override
+  void dependencies() {
+    Get.put(MyOrdersController());
+  }
+}
+
+class KyuBinding extends Bindings {
   @override
   void dependencies() {
     Get.put(MyOrdersController());
@@ -754,6 +762,21 @@ abstract final class AppPages {
       name: AppRoutes.snapAnalyzing,
       page: () => const SnapAnalyzingScreen(),
       binding: SnapAnalyzingBinding(),
+    ),
+
+    GetPage(
+      name: AppRoutes.profileKyc,
+      page: () {
+        final args = Get.arguments;
+
+        final int vendorId = args is num
+            ? args.toInt()
+            : args is Map && args['vendorId'] is num
+                ? (args['vendorId'] as num).toInt()
+                : 0;
+
+        return CreditKycScreen(vendorId: 26);
+      },
     ),
   ];
 }

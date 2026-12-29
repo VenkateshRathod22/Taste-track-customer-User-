@@ -5420,4 +5420,121 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get creditVendorIdMissing =>
       'Vendor information is missing. Please try again.';
+
+  @override
+  String get creditKycTitle => 'KYC Verification';
+
+  @override
+  String get creditKycSubtitle =>
+      'Complete your identity verification to access credit services.';
+
+  @override
+  String get creditKycVendorIdMissing =>
+      'Vendor ID is missing. Please open KYC from your vendor account.';
+
+  @override
+  String get creditKycDetailsTitle => 'Identity Details';
+
+  @override
+  String get creditKycAadhaarNumber => 'Aadhaar Number (Optional)';
+
+  @override
+  String get creditKycAadhaarHint => 'Enter your 12-digit Aadhaar number';
+
+  @override
+  String get creditKycAadhaarInvalid =>
+      'Enter a valid 12-digit Aadhaar number.';
+
+  @override
+  String get creditKycPanNumber => 'PAN Number (Optional)';
+
+  @override
+  String get creditKycPanHint => 'Example: ABCDE1234F';
+
+  @override
+  String get creditKycPanInvalid => 'Enter a valid PAN number.';
+
+  @override
+  String get creditKycDocumentsTitle => 'Upload KYC Documents';
+
+  @override
+  String get creditKycAadhaarFront => 'Aadhaar Front';
+
+  @override
+  String get creditKycAadhaarBack => 'Aadhaar Back';
+
+  @override
+  String get creditKycPanCard => 'PAN Card';
+
+  @override
+  String get creditKycAdditionalDocument => 'Additional Document';
+
+  @override
+  String get creditKycOptional => 'Optional';
+
+  @override
+  String get creditKycRequiredLabel => 'Required document';
+
+  @override
+  String get creditKycFileRules =>
+      'Allowed: JPG, PNG, WEBP and PDF. Maximum 10 MB per file.';
+
+  @override
+  String get creditKycChooseFile => 'Upload';
+
+  @override
+  String get creditKycChangeFile => 'Change';
+
+  @override
+  String get creditKycRemoveFile => 'Remove file';
+
+  @override
+  String get creditKycConsent =>
+      'I confirm that the information and documents provided are genuine and I consent to their verification.';
+
+  @override
+  String get creditKycConsentRequired =>
+      'Please accept the KYC verification consent.';
+
+  @override
+  String get creditKycRequiredDocuments =>
+      'Please upload Aadhaar front, Aadhaar back and PAN card.';
+
+  @override
+  String get creditKycFileTooLarge => 'File size must not exceed 10 MB.';
+
+  @override
+  String get creditKycFileUnavailable =>
+      'Unable to read the selected file. Please select it again.';
+
+  @override
+  String get creditKycSubmit => 'Submit KYC';
+
+  @override
+  String get creditKycSubmitting => 'Submitting...';
+
+  @override
+  String get creditKycSubmitFailed => 'Unable to submit KYC. Please try again.';
+
+  @override
+  String get creditKycSubmittedTitle => 'KYC Submitted Successfully';
+
+  @override
+  String get creditKycSubmittedBody =>
+      'Your documents have been submitted for verification. You can check the status from your account.';
+
+  @override
+  String get creditKycOverallStatus => 'Overall Verification Status';
+
+  @override
+  String get creditKycStatusSubmitted => 'Submitted';
+
+  @override
+  String get creditKycStatusApproved => 'Approved';
+
+  @override
+  String get creditKycStatusRejected => 'Rejected';
+
+  @override
+  String get creditKycBack => 'Back to Profile';
 }

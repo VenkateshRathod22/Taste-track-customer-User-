@@ -9200,6 +9200,222 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Vendor information is missing. Please try again.'**
   String get creditVendorIdMissing;
+
+  /// No description provided for @creditKycTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'KYC Verification'**
+  String get creditKycTitle;
+
+  /// No description provided for @creditKycSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Complete your identity verification to access credit services.'**
+  String get creditKycSubtitle;
+
+  /// No description provided for @creditKycVendorIdMissing.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor ID is missing. Please open KYC from your vendor account.'**
+  String get creditKycVendorIdMissing;
+
+  /// No description provided for @creditKycDetailsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Identity Details'**
+  String get creditKycDetailsTitle;
+
+  /// No description provided for @creditKycAadhaarNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Aadhaar Number (Optional)'**
+  String get creditKycAadhaarNumber;
+
+  /// No description provided for @creditKycAadhaarHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter your 12-digit Aadhaar number'**
+  String get creditKycAadhaarHint;
+
+  /// No description provided for @creditKycAadhaarInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid 12-digit Aadhaar number.'**
+  String get creditKycAadhaarInvalid;
+
+  /// No description provided for @creditKycPanNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'PAN Number (Optional)'**
+  String get creditKycPanNumber;
+
+  /// No description provided for @creditKycPanHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Example: ABCDE1234F'**
+  String get creditKycPanHint;
+
+  /// No description provided for @creditKycPanInvalid.
+  ///
+  /// In en, this message translates to:
+  /// **'Enter a valid PAN number.'**
+  String get creditKycPanInvalid;
+
+  /// No description provided for @creditKycDocumentsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload KYC Documents'**
+  String get creditKycDocumentsTitle;
+
+  /// No description provided for @creditKycAadhaarFront.
+  ///
+  /// In en, this message translates to:
+  /// **'Aadhaar Front'**
+  String get creditKycAadhaarFront;
+
+  /// No description provided for @creditKycAadhaarBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Aadhaar Back'**
+  String get creditKycAadhaarBack;
+
+  /// No description provided for @creditKycPanCard.
+  ///
+  /// In en, this message translates to:
+  /// **'PAN Card'**
+  String get creditKycPanCard;
+
+  /// No description provided for @creditKycAdditionalDocument.
+  ///
+  /// In en, this message translates to:
+  /// **'Additional Document'**
+  String get creditKycAdditionalDocument;
+
+  /// No description provided for @creditKycOptional.
+  ///
+  /// In en, this message translates to:
+  /// **'Optional'**
+  String get creditKycOptional;
+
+  /// No description provided for @creditKycRequiredLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Required document'**
+  String get creditKycRequiredLabel;
+
+  /// No description provided for @creditKycFileRules.
+  ///
+  /// In en, this message translates to:
+  /// **'Allowed: JPG, PNG, WEBP and PDF. Maximum 10 MB per file.'**
+  String get creditKycFileRules;
+
+  /// No description provided for @creditKycChooseFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Upload'**
+  String get creditKycChooseFile;
+
+  /// No description provided for @creditKycChangeFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Change'**
+  String get creditKycChangeFile;
+
+  /// No description provided for @creditKycRemoveFile.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove file'**
+  String get creditKycRemoveFile;
+
+  /// No description provided for @creditKycConsent.
+  ///
+  /// In en, this message translates to:
+  /// **'I confirm that the information and documents provided are genuine and I consent to their verification.'**
+  String get creditKycConsent;
+
+  /// No description provided for @creditKycConsentRequired.
+  ///
+  /// In en, this message translates to:
+  /// **'Please accept the KYC verification consent.'**
+  String get creditKycConsentRequired;
+
+  /// No description provided for @creditKycRequiredDocuments.
+  ///
+  /// In en, this message translates to:
+  /// **'Please upload Aadhaar front, Aadhaar back and PAN card.'**
+  String get creditKycRequiredDocuments;
+
+  /// No description provided for @creditKycFileTooLarge.
+  ///
+  /// In en, this message translates to:
+  /// **'File size must not exceed 10 MB.'**
+  String get creditKycFileTooLarge;
+
+  /// No description provided for @creditKycFileUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to read the selected file. Please select it again.'**
+  String get creditKycFileUnavailable;
+
+  /// No description provided for @creditKycSubmit.
+  ///
+  /// In en, this message translates to:
+  /// **'Submit KYC'**
+  String get creditKycSubmit;
+
+  /// No description provided for @creditKycSubmitting.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitting...'**
+  String get creditKycSubmitting;
+
+  /// No description provided for @creditKycSubmitFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to submit KYC. Please try again.'**
+  String get creditKycSubmitFailed;
+
+  /// No description provided for @creditKycSubmittedTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'KYC Submitted Successfully'**
+  String get creditKycSubmittedTitle;
+
+  /// No description provided for @creditKycSubmittedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your documents have been submitted for verification. You can check the status from your account.'**
+  String get creditKycSubmittedBody;
+
+  /// No description provided for @creditKycOverallStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Overall Verification Status'**
+  String get creditKycOverallStatus;
+
+  /// No description provided for @creditKycStatusSubmitted.
+  ///
+  /// In en, this message translates to:
+  /// **'Submitted'**
+  String get creditKycStatusSubmitted;
+
+  /// No description provided for @creditKycStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get creditKycStatusApproved;
+
+  /// No description provided for @creditKycStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected'**
+  String get creditKycStatusRejected;
+
+  /// No description provided for @creditKycBack.
+  ///
+  /// In en, this message translates to:
+  /// **'Back to Profile'**
+  String get creditKycBack;
 }
 
 class _AppLocalizationsDelegate
