@@ -19,6 +19,7 @@ abstract final class AppRoutes {
   static const walletPayInStore = '/wallet/pay-in-store';
   static const walletReferral = '/wallet/referral';
   static const profileAddresses = '/profile/addresses';
+  static const profileKyc = '/profile/kyc';
   static const profileAddressForm = '/profile/addresses/form';
   static const profileSettings = '/profile/settings';
   static const profileLanguage = '/profile/settings/language';

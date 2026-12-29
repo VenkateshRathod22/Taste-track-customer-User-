@@ -193,6 +193,11 @@ class ProfileScreen extends StatelessWidget {
             _ProfileList(
               children: [
                 _ProfileRow(
+                  icon: PhosphorIconsRegular.identificationCard,
+                  label: "KYC",
+                  onTap: () => AppNav.toNamed(AppRoutes.profileKyc),
+                ),
+                _ProfileRow(
                   icon: PhosphorIconsRegular.mapPin,
                   label: l10n.profileAddresses,
                   onTap: () => AppNav.toNamed(AppRoutes.profileAddresses),

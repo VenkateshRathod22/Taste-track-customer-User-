@@ -17,7 +17,7 @@ class SellerCreditApplicationScreen extends StatefulWidget {
   });
 
   final Widget profileHeader;
-  final int vendorId;
+  final String vendorId;
 
   @override
   State<SellerCreditApplicationScreen> createState() =>

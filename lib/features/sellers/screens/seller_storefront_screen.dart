@@ -683,12 +683,12 @@ categories: ${seller.categories.map((c) => '${c.slug} (${c.name})').toList()}
               return;
             }
 
-            // Get.to(
-            //   () => SellerCreditApplicationScreen(
-            //     profileHeader: _buildProfileHeader(context, seller),
-            //     vendorId: int.tryParse(vendorId) ?? 0,
-            //   ),
-            // );
+            Get.to(
+              () => SellerCreditApplicationScreen(
+                profileHeader: _buildProfileHeader(context, seller),
+                vendorId: seller.id,
+              ),
+            );
           },
           borderRadius: BorderRadius.circular(16),
           child: Padding(
