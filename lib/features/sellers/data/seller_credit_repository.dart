@@ -170,4 +170,77 @@ class SellerCreditRepository extends GetxService {
       auth: true,
     );
   }
+
+  Future<Map<String, dynamic>> fetchCreditWallets() async {
+    await _syncToken();
+    return _api.get('/api/credit-wallets', auth: true);
+  }
+
+  Future<Map<String, dynamic>> fetchCreditWalletDetail({
+    required String vendorId,
+    String? creditType,
+  }) async {
+    final cleanVendorId = vendorId.trim();
+    if (cleanVendorId.isEmpty) {
+      throw ArgumentError.value(vendorId, 'vendorId');
+    }
+
+    await _syncToken();
+
+    final query = <String, String>{
+      if (creditType != null && creditType.trim().isNotEmpty)
+        'credit_type': creditType.trim().toLowerCase(),
+    };
+
+    return _api.get(
+      '/api/credit-wallets/${Uri.encodeComponent(cleanVendorId)}',
+      query: query.isEmpty ? null : query,
+      auth: true,
+    );
+  }
+
+  Future<Map<String, dynamic>> fetchCreditWalletTransactions({
+    required String vendorId,
+    String? transactionType,
+    int perPage = 20,
+  }) async {
+    final cleanVendorId = vendorId.trim();
+    if (cleanVendorId.isEmpty) {
+      throw ArgumentError.value(vendorId, 'vendorId');
+    }
+
+    await _syncToken();
+
+    final query = <String, String>{
+      if (transactionType != null && transactionType.trim().isNotEmpty)
+        'transaction_type': transactionType.trim(),
+      'per_page': '${perPage.clamp(1, 50)}',
+    };
+
+    return _api.get(
+      '/api/credit-wallets/${Uri.encodeComponent(cleanVendorId)}/transactions',
+      query: query,
+      auth: true,
+    );
+  }
+
+  Future<Map<String, dynamic>> fetchCreditWalletStatements({
+    required String vendorId,
+    int perPage = 12,
+  }) async {
+    final cleanVendorId = vendorId.trim();
+    if (cleanVendorId.isEmpty) {
+      throw ArgumentError.value(vendorId, 'vendorId');
+    }
+
+    await _syncToken();
+
+    return _api.get(
+      '/api/credit-wallets/${Uri.encodeComponent(cleanVendorId)}/statements',
+      query: <String, String>{
+        'per_page': '${perPage.clamp(1, 50)}',
+      },
+      auth: true,
+    );
+  }
 }

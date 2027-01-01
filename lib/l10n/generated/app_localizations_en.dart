@@ -5659,4 +5659,157 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get creditRequestCancelling => 'Cancelling...';
+
+  @override
+  String get creditWalletsTitle => 'Credit Wallets';
+
+  @override
+  String get creditWalletsLoadFailed => 'Could not load credit wallets.';
+
+  @override
+  String get creditWalletsEmpty => 'No credit wallets found.';
+
+  @override
+  String get creditWalletSummaryTitle => 'Credit summary';
+
+  @override
+  String get creditWalletTotalApproved => 'Total approved credit';
+
+  @override
+  String get creditWalletTotalUsed => 'Total used credit';
+
+  @override
+  String get creditWalletTotalAvailable => 'Total available credit';
+
+  @override
+  String get creditWalletTotalOutstanding => 'Total outstanding';
+
+  @override
+  String get creditWalletApprovedLimit => 'Approved limit';
+
+  @override
+  String get creditWalletUsedCredit => 'Used credit';
+
+  @override
+  String get creditWalletAvailableBalance => 'Available balance';
+
+  @override
+  String get creditWalletOutstandingDues => 'Outstanding dues';
+
+  @override
+  String get creditWalletDueDate => 'Due date';
+
+  @override
+  String get creditWalletStatusActive => 'Active';
+
+  @override
+  String get creditWalletStatusBlocked => 'Blocked';
+
+  @override
+  String get creditWalletStatusInactive => 'Inactive';
+
+  @override
+  String get creditWalletStatusVerified => 'Verified';
+
+  @override
+  String get creditWalletStatusPending => 'Pending';
+
+  @override
+  String get creditWalletStatusRejected => 'Rejected';
+
+  @override
+  String get creditWalletOverdue => 'Overdue';
+
+  @override
+  String get creditWalletDetailTitle => 'Credit wallet details';
+
+  @override
+  String get creditWalletDetailFailed =>
+      'Could not load credit wallet details.';
+
+  @override
+  String get creditWalletDetailNotFound => 'Credit wallet not found.';
+
+  @override
+  String get creditWalletInformationTitle => 'Credit information';
+
+  @override
+  String get creditWalletVendorId => 'Vendor ID';
+
+  @override
+  String get creditWalletVendorSlug => 'Vendor slug';
+
+  @override
+  String get creditWalletKycStatus => 'KYC status';
+
+  @override
+  String get creditWalletOverdueSince => 'Overdue since';
+
+  @override
+  String get creditWalletAccountsTitle => 'Wallet accounts';
+
+  @override
+  String get creditWalletType => 'Credit type';
+
+  @override
+  String get creditWalletDueDay => 'Due day of month';
+
+  @override
+  String get creditWalletValidFrom => 'Valid from';
+
+  @override
+  String get creditWalletValidUntil => 'Valid until';
+
+  @override
+  String get creditWalletBlockedReason => 'Blocked reason';
+
+  @override
+  String get creditWalletOrdersTitle => 'Credit orders';
+
+  @override
+  String get creditWalletOrderTotal => 'Order total';
+
+  @override
+  String get creditWalletPaymentHistoryTitle => 'Payment history';
+
+  @override
+  String get creditWalletTransactionsTitle => 'Transactions';
+
+  @override
+  String get creditWalletTransactionsFailed =>
+      'Could not load credit transactions.';
+
+  @override
+  String get creditWalletTransactionsEmpty => 'No credit transactions found.';
+
+  @override
+  String get creditWalletOrder => 'Order';
+
+  @override
+  String get creditWalletBalanceBefore => 'Balance before';
+
+  @override
+  String get creditWalletBalanceAfter => 'Balance after';
+
+  @override
+  String get creditWalletOutstandingAfter => 'Outstanding after';
+
+  @override
+  String get creditWalletReference => 'Reference';
+
+  @override
+  String get creditWalletDownloadStatement => 'Download statement';
+
+  @override
+  String get creditWalletStatementsTitle => 'Monthly statements';
+
+  @override
+  String get creditWalletStatementsFailed => 'Could not load statements.';
+
+  @override
+  String get creditWalletNoStatements => 'No statements are available.';
+
+  @override
+  String get creditWalletStatementDownloadFailed =>
+      'Could not prepare the statement PDF. Please try again.';
 }

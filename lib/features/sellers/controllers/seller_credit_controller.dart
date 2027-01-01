@@ -749,6 +749,184 @@ class SellerCreditController extends GetxController {
       creditRequestCancelLoading.value = false;
     }
   }
+  // Add these wallet observables and methods inside your existing SellerCreditController.
+// Reuses your existing _creditMapList() helper.
+
+  // -----------------------------------------------------
+// CREDIT WALLETS
+// -----------------------------------------------------
+  final creditWallets = <Map<String, dynamic>>[].obs;
+  final creditWalletSummary = Rxn<Map<String, dynamic>>();
+  final creditWalletsLoading = false.obs;
+  final creditWalletsError = RxnString();
+
+  final creditWalletDetail = Rxn<Map<String, dynamic>>();
+  final creditWalletDetailLoading = false.obs;
+  final creditWalletDetailError = RxnString();
+
+  final creditWalletTransactions = <Map<String, dynamic>>[].obs;
+  final creditWalletTransactionsLoading = false.obs;
+  final creditWalletTransactionsError = RxnString();
+
+  final creditWalletStatements = <Map<String, dynamic>>[].obs;
+  final creditWalletStatementsLoading = false.obs;
+  final creditWalletStatementsError = RxnString();
+
+  int _creditWalletListGeneration = 0;
+  int _creditWalletDetailGeneration = 0;
+  int _creditWalletTransactionsGeneration = 0;
+
+  Future<void> loadCreditWallets() async {
+    final generation = ++_creditWalletListGeneration;
+    creditWalletsLoading.value = true;
+    creditWalletsError.value = null;
+
+    try {
+      final response = await _repository.fetchCreditWallets();
+      if (generation != _creditWalletListGeneration) return;
+
+      final rawData = response['data'];
+      if (rawData is! List) {
+        throw const FormatException('Invalid credit wallets response.');
+      }
+
+      creditWallets.assignAll(_creditMapList(rawData));
+
+      final rawSummary = response['summary'];
+      creditWalletSummary.value =
+          rawSummary is Map ? Map<String, dynamic>.from(rawSummary) : null;
+    } catch (error) {
+      if (generation == _creditWalletListGeneration) {
+        creditWalletsError.value = error.toString();
+      }
+    } finally {
+      if (generation == _creditWalletListGeneration) {
+        creditWalletsLoading.value = false;
+      }
+    }
+  }
+
+  Future<void> loadCreditWalletDetail({
+    required String vendorId,
+    String? creditType,
+  }) async {
+    if (vendorId.trim().isEmpty) {
+      creditWalletDetailError.value = 'Vendor ID is required.';
+      return;
+    }
+
+    final generation = ++_creditWalletDetailGeneration;
+    creditWalletDetailLoading.value = true;
+    creditWalletDetailError.value = null;
+    creditWalletDetail.value = null;
+    creditWalletTransactions.clear();
+    creditWalletTransactionsError.value = null;
+
+    Map<String, dynamic>? loadedDetail;
+
+    try {
+      final response = await _repository.fetchCreditWalletDetail(
+        vendorId: vendorId,
+        creditType: creditType,
+      );
+
+      if (generation != _creditWalletDetailGeneration) return;
+
+      final rawData = response['data'];
+      if (rawData is! Map) {
+        throw const FormatException('Invalid credit wallet detail response.');
+      }
+
+      loadedDetail = Map<String, dynamic>.from(rawData);
+      creditWalletDetail.value = loadedDetail;
+
+      // Detail endpoint already includes transactions; keep them as a fallback.
+      creditWalletTransactions.assignAll(
+        _creditMapList(loadedDetail['transactions']),
+      );
+    } catch (error) {
+      if (generation == _creditWalletDetailGeneration) {
+        creditWalletDetailError.value = error.toString();
+      }
+    } finally {
+      if (generation == _creditWalletDetailGeneration) {
+        creditWalletDetailLoading.value = false;
+      }
+    }
+
+    // Also call the dedicated transactions endpoint requested for this screen.
+    // On success it replaces the fallback transactions from the detail response.
+    if (loadedDetail != null && generation == _creditWalletDetailGeneration) {
+      await loadCreditWalletTransactions(vendorId: vendorId, perPage: 20);
+    }
+  }
+
+  Future<void> loadCreditWalletTransactions({
+    required String vendorId,
+    String? transactionType,
+    int perPage = 20,
+  }) async {
+    final generation = ++_creditWalletTransactionsGeneration;
+    creditWalletTransactionsLoading.value = true;
+    creditWalletTransactionsError.value = null;
+
+    try {
+      final response = await _repository.fetchCreditWalletTransactions(
+        vendorId: vendorId,
+        transactionType: transactionType,
+        perPage: perPage,
+      );
+
+      if (generation != _creditWalletTransactionsGeneration) return;
+
+      final rawData = response['data'];
+      if (rawData is! List) {
+        throw const FormatException(
+            'Invalid credit wallet transactions response.');
+      }
+
+      creditWalletTransactions.assignAll(_creditMapList(rawData));
+    } catch (error) {
+      if (generation == _creditWalletTransactionsGeneration) {
+        creditWalletTransactionsError.value = error.toString();
+        // Do not clear the fallback transactions returned by the detail endpoint.
+      }
+    } finally {
+      if (generation == _creditWalletTransactionsGeneration) {
+        creditWalletTransactionsLoading.value = false;
+      }
+    }
+  }
+
+  Future<bool> loadCreditWalletStatements({
+    required String vendorId,
+    int perPage = 12,
+  }) async {
+    creditWalletStatementsLoading.value = true;
+    creditWalletStatementsError.value = null;
+    creditWalletStatements.clear();
+
+    try {
+      final response = await _repository.fetchCreditWalletStatements(
+        vendorId: vendorId,
+        perPage: perPage,
+      );
+
+      final rawData = response['data'];
+      if (rawData is! List) {
+        throw const FormatException(
+            'Invalid credit wallet statements response.');
+      }
+
+      creditWalletStatements.assignAll(_creditMapList(rawData));
+      return true;
+    } catch (error) {
+      creditWalletStatementsError.value = error.toString();
+      return false;
+    } finally {
+      creditWalletStatementsLoading.value = false;
+    }
+  }
 
   // -------------------------------------------------
   // RESET

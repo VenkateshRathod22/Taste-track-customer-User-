@@ -5678,4 +5678,157 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get creditRequestCancelling => 'रद्द किया जा रहा है...';
+
+  @override
+  String get creditWalletsTitle => 'क्रेडिट वॉलेट';
+
+  @override
+  String get creditWalletsLoadFailed => 'क्रेडिट वॉलेट लोड नहीं हो सके।';
+
+  @override
+  String get creditWalletsEmpty => 'कोई क्रेडिट वॉलेट उपलब्ध नहीं है।';
+
+  @override
+  String get creditWalletSummaryTitle => 'क्रेडिट सारांश';
+
+  @override
+  String get creditWalletTotalApproved => 'कुल स्वीकृत क्रेडिट';
+
+  @override
+  String get creditWalletTotalUsed => 'कुल उपयोग किया गया क्रेडिट';
+
+  @override
+  String get creditWalletTotalAvailable => 'कुल उपलब्ध क्रेडिट';
+
+  @override
+  String get creditWalletTotalOutstanding => 'कुल बकाया राशि';
+
+  @override
+  String get creditWalletApprovedLimit => 'स्वीकृत सीमा';
+
+  @override
+  String get creditWalletUsedCredit => 'उपयोग किया गया क्रेडिट';
+
+  @override
+  String get creditWalletAvailableBalance => 'उपलब्ध बैलेंस';
+
+  @override
+  String get creditWalletOutstandingDues => 'बकाया राशि';
+
+  @override
+  String get creditWalletDueDate => 'भुगतान की अंतिम तिथि';
+
+  @override
+  String get creditWalletStatusActive => 'सक्रिय';
+
+  @override
+  String get creditWalletStatusBlocked => 'ब्लॉक किया गया';
+
+  @override
+  String get creditWalletStatusInactive => 'निष्क्रिय';
+
+  @override
+  String get creditWalletStatusVerified => 'सत्यापित';
+
+  @override
+  String get creditWalletStatusPending => 'लंबित';
+
+  @override
+  String get creditWalletStatusRejected => 'अस्वीकृत';
+
+  @override
+  String get creditWalletOverdue => 'भुगतान की तारीख निकल चुकी है';
+
+  @override
+  String get creditWalletDetailTitle => 'क्रेडिट वॉलेट विवरण';
+
+  @override
+  String get creditWalletDetailFailed =>
+      'क्रेडिट वॉलेट का विवरण लोड नहीं हो सका।';
+
+  @override
+  String get creditWalletDetailNotFound => 'क्रेडिट वॉलेट नहीं मिला।';
+
+  @override
+  String get creditWalletInformationTitle => 'क्रेडिट जानकारी';
+
+  @override
+  String get creditWalletVendorId => 'विक्रेता आईडी';
+
+  @override
+  String get creditWalletVendorSlug => 'विक्रेता स्लग';
+
+  @override
+  String get creditWalletKycStatus => 'KYC स्थिति';
+
+  @override
+  String get creditWalletOverdueSince => 'बकाया होने की तारीख';
+
+  @override
+  String get creditWalletAccountsTitle => 'वॉलेट खाते';
+
+  @override
+  String get creditWalletType => 'क्रेडिट प्रकार';
+
+  @override
+  String get creditWalletDueDay => 'हर महीने भुगतान का दिन';
+
+  @override
+  String get creditWalletValidFrom => 'मान्य होने की शुरुआत';
+
+  @override
+  String get creditWalletValidUntil => 'मान्य होने की अंतिम तिथि';
+
+  @override
+  String get creditWalletBlockedReason => 'ब्लॉक करने का कारण';
+
+  @override
+  String get creditWalletOrdersTitle => 'क्रेडिट ऑर्डर';
+
+  @override
+  String get creditWalletOrderTotal => 'ऑर्डर की कुल राशि';
+
+  @override
+  String get creditWalletPaymentHistoryTitle => 'भुगतान इतिहास';
+
+  @override
+  String get creditWalletTransactionsTitle => 'लेन-देन';
+
+  @override
+  String get creditWalletTransactionsFailed =>
+      'क्रेडिट लेन-देन लोड नहीं हो सके।';
+
+  @override
+  String get creditWalletTransactionsEmpty => 'कोई क्रेडिट लेन-देन नहीं मिला।';
+
+  @override
+  String get creditWalletOrder => 'ऑर्डर';
+
+  @override
+  String get creditWalletBalanceBefore => 'पहले का बैलेंस';
+
+  @override
+  String get creditWalletBalanceAfter => 'बाद का बैलेंस';
+
+  @override
+  String get creditWalletOutstandingAfter => 'बाद की बकाया राशि';
+
+  @override
+  String get creditWalletReference => 'रेफरेंस';
+
+  @override
+  String get creditWalletDownloadStatement => 'स्टेटमेंट डाउनलोड करें';
+
+  @override
+  String get creditWalletStatementsTitle => 'मासिक स्टेटमेंट';
+
+  @override
+  String get creditWalletStatementsFailed => 'स्टेटमेंट लोड नहीं हो सके।';
+
+  @override
+  String get creditWalletNoStatements => 'कोई स्टेटमेंट उपलब्ध नहीं है।';
+
+  @override
+  String get creditWalletStatementDownloadFailed =>
+      'स्टेटमेंट PDF तैयार नहीं हो सका। कृपया पुनः प्रयास करें।';
 }

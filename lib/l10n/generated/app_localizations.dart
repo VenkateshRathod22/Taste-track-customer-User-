@@ -9692,6 +9692,306 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Cancelling...'**
   String get creditRequestCancelling;
+
+  /// No description provided for @creditWalletsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Wallets'**
+  String get creditWalletsTitle;
+
+  /// No description provided for @creditWalletsLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load credit wallets.'**
+  String get creditWalletsLoadFailed;
+
+  /// No description provided for @creditWalletsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No credit wallets found.'**
+  String get creditWalletsEmpty;
+
+  /// No description provided for @creditWalletSummaryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit summary'**
+  String get creditWalletSummaryTitle;
+
+  /// No description provided for @creditWalletTotalApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Total approved credit'**
+  String get creditWalletTotalApproved;
+
+  /// No description provided for @creditWalletTotalUsed.
+  ///
+  /// In en, this message translates to:
+  /// **'Total used credit'**
+  String get creditWalletTotalUsed;
+
+  /// No description provided for @creditWalletTotalAvailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Total available credit'**
+  String get creditWalletTotalAvailable;
+
+  /// No description provided for @creditWalletTotalOutstanding.
+  ///
+  /// In en, this message translates to:
+  /// **'Total outstanding'**
+  String get creditWalletTotalOutstanding;
+
+  /// No description provided for @creditWalletApprovedLimit.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved limit'**
+  String get creditWalletApprovedLimit;
+
+  /// No description provided for @creditWalletUsedCredit.
+  ///
+  /// In en, this message translates to:
+  /// **'Used credit'**
+  String get creditWalletUsedCredit;
+
+  /// No description provided for @creditWalletAvailableBalance.
+  ///
+  /// In en, this message translates to:
+  /// **'Available balance'**
+  String get creditWalletAvailableBalance;
+
+  /// No description provided for @creditWalletOutstandingDues.
+  ///
+  /// In en, this message translates to:
+  /// **'Outstanding dues'**
+  String get creditWalletOutstandingDues;
+
+  /// No description provided for @creditWalletDueDate.
+  ///
+  /// In en, this message translates to:
+  /// **'Due date'**
+  String get creditWalletDueDate;
+
+  /// No description provided for @creditWalletStatusActive.
+  ///
+  /// In en, this message translates to:
+  /// **'Active'**
+  String get creditWalletStatusActive;
+
+  /// No description provided for @creditWalletStatusBlocked.
+  ///
+  /// In en, this message translates to:
+  /// **'Blocked'**
+  String get creditWalletStatusBlocked;
+
+  /// No description provided for @creditWalletStatusInactive.
+  ///
+  /// In en, this message translates to:
+  /// **'Inactive'**
+  String get creditWalletStatusInactive;
+
+  /// No description provided for @creditWalletStatusVerified.
+  ///
+  /// In en, this message translates to:
+  /// **'Verified'**
+  String get creditWalletStatusVerified;
+
+  /// No description provided for @creditWalletStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get creditWalletStatusPending;
+
+  /// No description provided for @creditWalletStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected'**
+  String get creditWalletStatusRejected;
+
+  /// No description provided for @creditWalletOverdue.
+  ///
+  /// In en, this message translates to:
+  /// **'Overdue'**
+  String get creditWalletOverdue;
+
+  /// No description provided for @creditWalletDetailTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit wallet details'**
+  String get creditWalletDetailTitle;
+
+  /// No description provided for @creditWalletDetailFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load credit wallet details.'**
+  String get creditWalletDetailFailed;
+
+  /// No description provided for @creditWalletDetailNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit wallet not found.'**
+  String get creditWalletDetailNotFound;
+
+  /// No description provided for @creditWalletInformationTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit information'**
+  String get creditWalletInformationTitle;
+
+  /// No description provided for @creditWalletVendorId.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor ID'**
+  String get creditWalletVendorId;
+
+  /// No description provided for @creditWalletVendorSlug.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor slug'**
+  String get creditWalletVendorSlug;
+
+  /// No description provided for @creditWalletKycStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'KYC status'**
+  String get creditWalletKycStatus;
+
+  /// No description provided for @creditWalletOverdueSince.
+  ///
+  /// In en, this message translates to:
+  /// **'Overdue since'**
+  String get creditWalletOverdueSince;
+
+  /// No description provided for @creditWalletAccountsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Wallet accounts'**
+  String get creditWalletAccountsTitle;
+
+  /// No description provided for @creditWalletType.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit type'**
+  String get creditWalletType;
+
+  /// No description provided for @creditWalletDueDay.
+  ///
+  /// In en, this message translates to:
+  /// **'Due day of month'**
+  String get creditWalletDueDay;
+
+  /// No description provided for @creditWalletValidFrom.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid from'**
+  String get creditWalletValidFrom;
+
+  /// No description provided for @creditWalletValidUntil.
+  ///
+  /// In en, this message translates to:
+  /// **'Valid until'**
+  String get creditWalletValidUntil;
+
+  /// No description provided for @creditWalletBlockedReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Blocked reason'**
+  String get creditWalletBlockedReason;
+
+  /// No description provided for @creditWalletOrdersTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit orders'**
+  String get creditWalletOrdersTitle;
+
+  /// No description provided for @creditWalletOrderTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Order total'**
+  String get creditWalletOrderTotal;
+
+  /// No description provided for @creditWalletPaymentHistoryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Payment history'**
+  String get creditWalletPaymentHistoryTitle;
+
+  /// No description provided for @creditWalletTransactionsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Transactions'**
+  String get creditWalletTransactionsTitle;
+
+  /// No description provided for @creditWalletTransactionsFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load credit transactions.'**
+  String get creditWalletTransactionsFailed;
+
+  /// No description provided for @creditWalletTransactionsEmpty.
+  ///
+  /// In en, this message translates to:
+  /// **'No credit transactions found.'**
+  String get creditWalletTransactionsEmpty;
+
+  /// No description provided for @creditWalletOrder.
+  ///
+  /// In en, this message translates to:
+  /// **'Order'**
+  String get creditWalletOrder;
+
+  /// No description provided for @creditWalletBalanceBefore.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance before'**
+  String get creditWalletBalanceBefore;
+
+  /// No description provided for @creditWalletBalanceAfter.
+  ///
+  /// In en, this message translates to:
+  /// **'Balance after'**
+  String get creditWalletBalanceAfter;
+
+  /// No description provided for @creditWalletOutstandingAfter.
+  ///
+  /// In en, this message translates to:
+  /// **'Outstanding after'**
+  String get creditWalletOutstandingAfter;
+
+  /// No description provided for @creditWalletReference.
+  ///
+  /// In en, this message translates to:
+  /// **'Reference'**
+  String get creditWalletReference;
+
+  /// No description provided for @creditWalletDownloadStatement.
+  ///
+  /// In en, this message translates to:
+  /// **'Download statement'**
+  String get creditWalletDownloadStatement;
+
+  /// No description provided for @creditWalletStatementsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Monthly statements'**
+  String get creditWalletStatementsTitle;
+
+  /// No description provided for @creditWalletStatementsFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not load statements.'**
+  String get creditWalletStatementsFailed;
+
+  /// No description provided for @creditWalletNoStatements.
+  ///
+  /// In en, this message translates to:
+  /// **'No statements are available.'**
+  String get creditWalletNoStatements;
+
+  /// No description provided for @creditWalletStatementDownloadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Could not prepare the statement PDF. Please try again.'**
+  String get creditWalletStatementDownloadFailed;
 }
 
 class _AppLocalizationsDelegate

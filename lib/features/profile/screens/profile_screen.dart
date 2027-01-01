@@ -1,6 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 import 'package:phosphor_icons/phosphor_icons.dart';
+import 'package:rapidmart_customer/features/sellers/controllers/seller_credit_controller.dart';
+import 'package:rapidmart_customer/features/sellers/data/seller_credit_repository.dart';
+import 'package:rapidmart_customer/features/sellers/screens/credit_wallets_screen.dart';
 import 'package:rapidmart_ui/rapidmart_ui.dart';
 
 import '../../parcel/screens/parcel_history_screen.dart';
@@ -176,12 +179,36 @@ class ProfileScreen extends StatelessWidget {
                   onTap: () => Get.to(() => const ParcelHistoryScreen()),
                 ),
 
-                //! add option Credit request screen
+                // //! add option Credit request screen
+                // _ProfileRow(
+                //   icon: PhosphorIconsRegular.creditCard,
+                //   label: l10n.creditRequestsTitle,
+                //   onTap: () => AppNav.toNamed(
+                //     AppRoutes.profileCreditRequests,
+                //   ),
+                // ),
                 _ProfileRow(
-                  icon: PhosphorIconsRegular.creditCard,
-                  label: l10n.creditRequestsTitle,
-                  onTap: () => AppNav.toNamed(
-                    AppRoutes.profileCreditRequests,
+                  icon: PhosphorIconsRegular.wallet,
+                  label: l10n.creditWalletsTitle,
+                  onTap: () => Get.to(
+                    () => const CreditWalletsScreen(),
+                    binding: BindingsBuilder(() {
+                      if (!Get.isRegistered<SellerCreditRepository>()) {
+                        Get.put<SellerCreditRepository>(
+                          SellerCreditRepository(),
+                          permanent: true,
+                        );
+                      }
+
+                      if (!Get.isRegistered<SellerCreditController>()) {
+                        Get.put<SellerCreditController>(
+                          SellerCreditController(
+                            repository: Get.find<SellerCreditRepository>(),
+                          ),
+                          permanent: true,
+                        );
+                      }
+                    }),
                   ),
                 ),
 
