@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:developer';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -6,6 +7,7 @@ import 'package:firebase_core/firebase_core.dart';
 import 'package:firebase_messaging/firebase_messaging.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:get/get.dart';
+import 'package:rapidmart_customer/init.dart';
 import 'package:rapidmart_ui/rapidmart_ui.dart';
 
 import 'core/auth/firebase_auth_bootstrap.dart';
@@ -47,6 +49,11 @@ Future<void> main() async {
           darkModeEnabled ? Brightness.light : Brightness.dark,
     ),
   );
+  try {
+    await Init().initialize();
+  } catch (e) {
+    log("Init initialize error: $e");
+  }
   runApp(RapidMartCustomerApp(
       initialThemeMode: darkModeEnabled ? ThemeMode.dark : ThemeMode.light));
   unawaited(AppBinding.startPush());

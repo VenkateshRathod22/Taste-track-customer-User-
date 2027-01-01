@@ -1515,7 +1515,6 @@
   "creditApplicationSuccessDescription": "आपका क्रेडिट अनुरोध सफलतापूर्वक जमा हो गया है। हमारी टीम आपके आवेदन की समीक्षा करेगी और आपको अपडेट देगी।",
   "creditApplicationBackToStore": "स्टोर पर वापस जाएं",
   "creditVendorIdMissing": "विक्रेता की जानकारी उपलब्ध नहीं है। कृपया दोबारा प्रयास करें।",
-
   "creditKycTitle": "KYC सत्यापन",
   "creditKycSubtitle": "क्रेडिट सेवाओं का लाभ उठाने के लिए अपनी पहचान सत्यापित करें।",
   "creditKycVendorIdMissing": "वेंडर आईडी उपलब्ध नहीं है। कृपया अपने वेंडर अकाउंट से KYC खोलें।",
@@ -1551,5 +1550,51 @@
   "creditKycStatusSubmitted": "जमा किया गया",
   "creditKycStatusApproved": "स्वीकृत",
   "creditKycStatusRejected": "अस्वीकृत",
-  "creditKycBack": "प्रोफाइल पर वापस जाएं"
+  "creditKycBack": "प्रोफाइल पर वापस जाएं",
+  "creditRequestsTitle": "क्रेडिट अनुरोध",
+  "creditRequestsSummaryTitle": "क्रेडिट अनुरोध का सारांश",
+  "creditRequestsVendorsTitle": "क्रेडिट के लिए आवेदन करने वाले विक्रेता",
+  "creditRequestsTotal": "कुल अनुरोध",
+  "creditRequestsVendors": "विक्रेता",
+  "creditRequestsRequestedAmount": "अनुरोधित राशि",
+  "creditRequestsApprovedAmount": "स्वीकृत राशि",
+  "creditRequestsCount": "अनुरोध",
+  "creditRequestsStatusFilter": "स्थिति",
+  "creditRequestsTypeFilter": "क्रेडिट प्रकार",
+  "creditRequestsAll": "सभी",
+  "creditRequestsIndividualRequests": "व्यक्तिगत अनुरोध",
+  "creditRequestsNoIndividualRequests": "कोई व्यक्तिगत अनुरोध उपलब्ध नहीं है।",
+  "creditRequestsLoadMore": "और देखें",
+  "creditRequestsLoadFailed": "क्रेडिट अनुरोध लोड नहीं हो सके।",
+  "creditRequestsRetry": "पुनः प्रयास करें",
+  "creditRequestsEmptyTitle": "कोई क्रेडिट अनुरोध नहीं",
+  "creditRequestsEmptyBody": "आपके जमा किए गए क्रेडिट अनुरोध यहां दिखाई देंगे।",
+  "creditRequestStatusPending": "लंबित",
+  "creditRequestStatusApproved": "स्वीकृत",
+  "creditRequestStatusRejected": "अस्वीकृत",
+  "creditRequestStatusCancelled": "रद्द",
+  "creditRequestDetailTitle": "क्रेडिट अनुरोध का विवरण",
+  "creditRequestDetailLoadFailed": "अनुरोध का विवरण लोड नहीं हो सका।",
+  "creditRequestDetailNotFound": "क्रेडिट अनुरोध का विवरण नहीं मिला।",
+  "creditRequestNumber": "क्रेडिट अनुरोध #{requestId}",
+  "@creditRequestNumber": {
+    "placeholders": {
+      "requestId": {
+        "type": "String"
+      }
+    }
+  },
+  "creditRequestNumberLabel": "अनुरोध आईडी",
+  "creditRequestVendorDetails": "विक्रेता का विवरण",
+  "creditRequestVendorName": "विक्रेता का नाम",
+  "creditRequestVendorId": "विक्रेता आईडी",
+  "creditRequestVendorCity": "विक्रेता का शहर",
+  "creditRequestInformation": "अनुरोध की जानकारी",
+  "creditRequestStatus": "अनुरोध की स्थिति",
+  "creditRequestRequestedAt": "अनुरोध की तारीख",
+  "creditRequestReviewedAt": "समीक्षा की तारीख",
+  "creditRequestRemarks": "टिप्पणी",
+  "creditRequestNoRemarks": "कोई टिप्पणी नहीं दी गई।",
+  "creditRequestRejectionReason": "अस्वीकृति का कारण",
+  "creditRequestNotApprovedYet": "अभी तक स्वीकृत नहीं"
 }

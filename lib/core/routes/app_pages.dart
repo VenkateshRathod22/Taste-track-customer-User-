@@ -1,5 +1,8 @@
 import 'package:get/get.dart';
 import 'package:rapidmart_customer/features/credit_kyc/screens/credit_kyc_screen.dart';
+import 'package:rapidmart_customer/features/sellers/controllers/seller_credit_controller.dart';
+import 'package:rapidmart_customer/features/sellers/data/seller_credit_repository.dart';
+import 'package:rapidmart_customer/features/sellers/screens/credit_requests_screen.dart';
 
 import '../bindings/main_binding.dart';
 import '../../features/account/screens/account_deletion_screen.dart';
@@ -374,6 +377,29 @@ class SellersBinding extends Bindings {
   }
 }
 
+class SellersCreditBinding extends Bindings {
+  @override
+  void dependencies() {
+    // Register repository only once.
+    if (!Get.isRegistered<SellerCreditRepository>()) {
+      Get.put<SellerCreditRepository>(
+        SellerCreditRepository(),
+        permanent: true,
+      );
+    }
+
+    // Register controller only once.
+    if (!Get.isRegistered<SellerCreditController>()) {
+      Get.put<SellerCreditController>(
+        SellerCreditController(
+          repository: Get.find<SellerCreditRepository>(),
+        ),
+        permanent: true,
+      );
+    }
+  }
+}
+
 /// One controller per storefront page, tagged like [ProductDetailBinding]
 /// so storefront A → product → storefront B → back never deletes A's
 /// controller. The store id is handed over here, once.
@@ -724,7 +750,10 @@ abstract final class AppPages {
     GetPage(
       name: AppRoutes.sellers,
       page: () => const SellersScreen(),
-      binding: SellersBinding(),
+      bindings: [
+        SellersBinding(),
+        SellersCreditBinding(),
+      ],
     ),
     GetPage(
       name: AppRoutes.seller,
@@ -777,6 +806,11 @@ abstract final class AppPages {
 
         return CreditKycScreen(vendorId: 26);
       },
+    ),
+    GetPage(
+      name: AppRoutes.profileCreditRequests,
+      page: () => const CreditRequestsScreen(),
+      binding: SellersCreditBinding(),
     ),
   ];
 }

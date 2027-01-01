@@ -5531,4 +5531,128 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get creditKycBack => 'प्रोफाइल पर वापस जाएं';
+
+  @override
+  String get creditRequestsTitle => 'क्रेडिट अनुरोध';
+
+  @override
+  String get creditRequestsSummaryTitle => 'क्रेडिट अनुरोध का सारांश';
+
+  @override
+  String get creditRequestsVendorsTitle =>
+      'क्रेडिट के लिए आवेदन करने वाले विक्रेता';
+
+  @override
+  String get creditRequestsTotal => 'कुल अनुरोध';
+
+  @override
+  String get creditRequestsVendors => 'विक्रेता';
+
+  @override
+  String get creditRequestsRequestedAmount => 'अनुरोधित राशि';
+
+  @override
+  String get creditRequestsApprovedAmount => 'स्वीकृत राशि';
+
+  @override
+  String get creditRequestsCount => 'अनुरोध';
+
+  @override
+  String get creditRequestsStatusFilter => 'स्थिति';
+
+  @override
+  String get creditRequestsTypeFilter => 'क्रेडिट प्रकार';
+
+  @override
+  String get creditRequestsAll => 'सभी';
+
+  @override
+  String get creditRequestsIndividualRequests => 'व्यक्तिगत अनुरोध';
+
+  @override
+  String get creditRequestsNoIndividualRequests =>
+      'कोई व्यक्तिगत अनुरोध उपलब्ध नहीं है।';
+
+  @override
+  String get creditRequestsLoadMore => 'और देखें';
+
+  @override
+  String get creditRequestsLoadFailed => 'क्रेडिट अनुरोध लोड नहीं हो सके।';
+
+  @override
+  String get creditRequestsRetry => 'पुनः प्रयास करें';
+
+  @override
+  String get creditRequestsEmptyTitle => 'कोई क्रेडिट अनुरोध नहीं';
+
+  @override
+  String get creditRequestsEmptyBody =>
+      'आपके जमा किए गए क्रेडिट अनुरोध यहां दिखाई देंगे।';
+
+  @override
+  String get creditRequestStatusPending => 'लंबित';
+
+  @override
+  String get creditRequestStatusApproved => 'स्वीकृत';
+
+  @override
+  String get creditRequestStatusRejected => 'अस्वीकृत';
+
+  @override
+  String get creditRequestStatusCancelled => 'रद्द';
+
+  @override
+  String get creditRequestDetailTitle => 'क्रेडिट अनुरोध का विवरण';
+
+  @override
+  String get creditRequestDetailLoadFailed =>
+      'अनुरोध का विवरण लोड नहीं हो सका।';
+
+  @override
+  String get creditRequestDetailNotFound =>
+      'क्रेडिट अनुरोध का विवरण नहीं मिला।';
+
+  @override
+  String creditRequestNumber(String requestId) {
+    return 'क्रेडिट अनुरोध #$requestId';
+  }
+
+  @override
+  String get creditRequestNumberLabel => 'अनुरोध आईडी';
+
+  @override
+  String get creditRequestVendorDetails => 'विक्रेता का विवरण';
+
+  @override
+  String get creditRequestVendorName => 'विक्रेता का नाम';
+
+  @override
+  String get creditRequestVendorId => 'विक्रेता आईडी';
+
+  @override
+  String get creditRequestVendorCity => 'विक्रेता का शहर';
+
+  @override
+  String get creditRequestInformation => 'अनुरोध की जानकारी';
+
+  @override
+  String get creditRequestStatus => 'अनुरोध की स्थिति';
+
+  @override
+  String get creditRequestRequestedAt => 'अनुरोध की तारीख';
+
+  @override
+  String get creditRequestReviewedAt => 'समीक्षा की तारीख';
+
+  @override
+  String get creditRequestRemarks => 'टिप्पणी';
+
+  @override
+  String get creditRequestNoRemarks => 'कोई टिप्पणी नहीं दी गई।';
+
+  @override
+  String get creditRequestRejectionReason => 'अस्वीकृति का कारण';
+
+  @override
+  String get creditRequestNotApprovedYet => 'अभी तक स्वीकृत नहीं';
 }

@@ -9416,6 +9416,240 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Back to Profile'**
   String get creditKycBack;
+
+  /// No description provided for @creditRequestsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Requests'**
+  String get creditRequestsTitle;
+
+  /// No description provided for @creditRequestsSummaryTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Request Summary'**
+  String get creditRequestsSummaryTitle;
+
+  /// No description provided for @creditRequestsVendorsTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendors Applied for Credit'**
+  String get creditRequestsVendorsTitle;
+
+  /// No description provided for @creditRequestsTotal.
+  ///
+  /// In en, this message translates to:
+  /// **'Total Requests'**
+  String get creditRequestsTotal;
+
+  /// No description provided for @creditRequestsVendors.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendors'**
+  String get creditRequestsVendors;
+
+  /// No description provided for @creditRequestsRequestedAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Requested Amount'**
+  String get creditRequestsRequestedAmount;
+
+  /// No description provided for @creditRequestsApprovedAmount.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved Amount'**
+  String get creditRequestsApprovedAmount;
+
+  /// No description provided for @creditRequestsCount.
+  ///
+  /// In en, this message translates to:
+  /// **'requests'**
+  String get creditRequestsCount;
+
+  /// No description provided for @creditRequestsStatusFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'Status'**
+  String get creditRequestsStatusFilter;
+
+  /// No description provided for @creditRequestsTypeFilter.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Type'**
+  String get creditRequestsTypeFilter;
+
+  /// No description provided for @creditRequestsAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get creditRequestsAll;
+
+  /// No description provided for @creditRequestsIndividualRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'Individual Requests'**
+  String get creditRequestsIndividualRequests;
+
+  /// No description provided for @creditRequestsNoIndividualRequests.
+  ///
+  /// In en, this message translates to:
+  /// **'No individual requests available.'**
+  String get creditRequestsNoIndividualRequests;
+
+  /// No description provided for @creditRequestsLoadMore.
+  ///
+  /// In en, this message translates to:
+  /// **'Load More'**
+  String get creditRequestsLoadMore;
+
+  /// No description provided for @creditRequestsLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to load credit requests.'**
+  String get creditRequestsLoadFailed;
+
+  /// No description provided for @creditRequestsRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Retry'**
+  String get creditRequestsRetry;
+
+  /// No description provided for @creditRequestsEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No Credit Requests'**
+  String get creditRequestsEmptyTitle;
+
+  /// No description provided for @creditRequestsEmptyBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Your submitted credit requests will appear here.'**
+  String get creditRequestsEmptyBody;
+
+  /// No description provided for @creditRequestStatusPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Pending'**
+  String get creditRequestStatusPending;
+
+  /// No description provided for @creditRequestStatusApproved.
+  ///
+  /// In en, this message translates to:
+  /// **'Approved'**
+  String get creditRequestStatusApproved;
+
+  /// No description provided for @creditRequestStatusRejected.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejected'**
+  String get creditRequestStatusRejected;
+
+  /// No description provided for @creditRequestStatusCancelled.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelled'**
+  String get creditRequestStatusCancelled;
+
+  /// No description provided for @creditRequestDetailTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Request Details'**
+  String get creditRequestDetailTitle;
+
+  /// No description provided for @creditRequestDetailLoadFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to load request details.'**
+  String get creditRequestDetailLoadFailed;
+
+  /// No description provided for @creditRequestDetailNotFound.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit request details not found.'**
+  String get creditRequestDetailNotFound;
+
+  /// No description provided for @creditRequestNumber.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit Request #{requestId}'**
+  String creditRequestNumber(String requestId);
+
+  /// No description provided for @creditRequestNumberLabel.
+  ///
+  /// In en, this message translates to:
+  /// **'Request ID'**
+  String get creditRequestNumberLabel;
+
+  /// No description provided for @creditRequestVendorDetails.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor Details'**
+  String get creditRequestVendorDetails;
+
+  /// No description provided for @creditRequestVendorName.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor Name'**
+  String get creditRequestVendorName;
+
+  /// No description provided for @creditRequestVendorId.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor ID'**
+  String get creditRequestVendorId;
+
+  /// No description provided for @creditRequestVendorCity.
+  ///
+  /// In en, this message translates to:
+  /// **'Vendor City'**
+  String get creditRequestVendorCity;
+
+  /// No description provided for @creditRequestInformation.
+  ///
+  /// In en, this message translates to:
+  /// **'Request Information'**
+  String get creditRequestInformation;
+
+  /// No description provided for @creditRequestStatus.
+  ///
+  /// In en, this message translates to:
+  /// **'Request Status'**
+  String get creditRequestStatus;
+
+  /// No description provided for @creditRequestRequestedAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Requested At'**
+  String get creditRequestRequestedAt;
+
+  /// No description provided for @creditRequestReviewedAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Reviewed At'**
+  String get creditRequestReviewedAt;
+
+  /// No description provided for @creditRequestRemarks.
+  ///
+  /// In en, this message translates to:
+  /// **'Remarks'**
+  String get creditRequestRemarks;
+
+  /// No description provided for @creditRequestNoRemarks.
+  ///
+  /// In en, this message translates to:
+  /// **'No remarks provided.'**
+  String get creditRequestNoRemarks;
+
+  /// No description provided for @creditRequestRejectionReason.
+  ///
+  /// In en, this message translates to:
+  /// **'Rejection Reason'**
+  String get creditRequestRejectionReason;
+
+  /// No description provided for @creditRequestNotApprovedYet.
+  ///
+  /// In en, this message translates to:
+  /// **'Not approved yet'**
+  String get creditRequestNotApprovedYet;
 }
 
 class _AppLocalizationsDelegate

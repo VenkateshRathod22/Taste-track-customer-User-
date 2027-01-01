@@ -64,7 +64,6 @@ class CreditKycRepository {
 
     // Submit the stored paths using the API's *_path alternative.
     final body = <String, dynamic>{
-      'vendor_id': vendorId,
       'consent_accepted': 1,
       'aadhaar_front_path': aadhaarFrontPath,
       'aadhaar_back_path': aadhaarBackPath,

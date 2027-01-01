@@ -210,7 +210,7 @@ class AuthScreen extends GetView<AuthController> {
                       FocusManager.instance.primaryFocus?.unfocus(),
                   inputFormatters: [
                     FilteringTextInputFormatter.digitsOnly,
-                    LengthLimitingTextInputFormatter(15),
+                    LengthLimitingTextInputFormatter(10),
                   ],
                   style: RapidTextStyles.body,
                   decoration: InputDecoration(

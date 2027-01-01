@@ -5545,4 +5545,125 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get creditKycBack => 'Back to Profile';
+
+  @override
+  String get creditRequestsTitle => 'Credit Requests';
+
+  @override
+  String get creditRequestsSummaryTitle => 'Credit Request Summary';
+
+  @override
+  String get creditRequestsVendorsTitle => 'Vendors Applied for Credit';
+
+  @override
+  String get creditRequestsTotal => 'Total Requests';
+
+  @override
+  String get creditRequestsVendors => 'Vendors';
+
+  @override
+  String get creditRequestsRequestedAmount => 'Requested Amount';
+
+  @override
+  String get creditRequestsApprovedAmount => 'Approved Amount';
+
+  @override
+  String get creditRequestsCount => 'requests';
+
+  @override
+  String get creditRequestsStatusFilter => 'Status';
+
+  @override
+  String get creditRequestsTypeFilter => 'Credit Type';
+
+  @override
+  String get creditRequestsAll => 'All';
+
+  @override
+  String get creditRequestsIndividualRequests => 'Individual Requests';
+
+  @override
+  String get creditRequestsNoIndividualRequests =>
+      'No individual requests available.';
+
+  @override
+  String get creditRequestsLoadMore => 'Load More';
+
+  @override
+  String get creditRequestsLoadFailed => 'Unable to load credit requests.';
+
+  @override
+  String get creditRequestsRetry => 'Retry';
+
+  @override
+  String get creditRequestsEmptyTitle => 'No Credit Requests';
+
+  @override
+  String get creditRequestsEmptyBody =>
+      'Your submitted credit requests will appear here.';
+
+  @override
+  String get creditRequestStatusPending => 'Pending';
+
+  @override
+  String get creditRequestStatusApproved => 'Approved';
+
+  @override
+  String get creditRequestStatusRejected => 'Rejected';
+
+  @override
+  String get creditRequestStatusCancelled => 'Cancelled';
+
+  @override
+  String get creditRequestDetailTitle => 'Credit Request Details';
+
+  @override
+  String get creditRequestDetailLoadFailed => 'Unable to load request details.';
+
+  @override
+  String get creditRequestDetailNotFound => 'Credit request details not found.';
+
+  @override
+  String creditRequestNumber(String requestId) {
+    return 'Credit Request #$requestId';
+  }
+
+  @override
+  String get creditRequestNumberLabel => 'Request ID';
+
+  @override
+  String get creditRequestVendorDetails => 'Vendor Details';
+
+  @override
+  String get creditRequestVendorName => 'Vendor Name';
+
+  @override
+  String get creditRequestVendorId => 'Vendor ID';
+
+  @override
+  String get creditRequestVendorCity => 'Vendor City';
+
+  @override
+  String get creditRequestInformation => 'Request Information';
+
+  @override
+  String get creditRequestStatus => 'Request Status';
+
+  @override
+  String get creditRequestRequestedAt => 'Requested At';
+
+  @override
+  String get creditRequestReviewedAt => 'Reviewed At';
+
+  @override
+  String get creditRequestRemarks => 'Remarks';
+
+  @override
+  String get creditRequestNoRemarks => 'No remarks provided.';
+
+  @override
+  String get creditRequestRejectionReason => 'Rejection Reason';
+
+  @override
+  String get creditRequestNotApprovedYet => 'Not approved yet';
 }

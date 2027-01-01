@@ -175,6 +175,16 @@ class ProfileScreen extends StatelessWidget {
                   label: l10n.parcelHistoryTitle,
                   onTap: () => Get.to(() => const ParcelHistoryScreen()),
                 ),
+
+                //! add option Credit request screen
+                _ProfileRow(
+                  icon: PhosphorIconsRegular.creditCard,
+                  label: l10n.creditRequestsTitle,
+                  onTap: () => AppNav.toNamed(
+                    AppRoutes.profileCreditRequests,
+                  ),
+                ),
+
                 Obx(() {
                   final unread =
                       Get.find<InboxController>().unreadMessages.value;

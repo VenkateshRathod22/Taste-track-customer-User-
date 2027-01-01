@@ -86,4 +86,5 @@ abstract final class AppRoutes {
   static String prescriptionQuoteCheckoutWithId(String id) =>
       '/pharmacy/prescription/$id/checkout';
   static String labBookingWithId(String id) => '/pharmacy/lab-bookings/$id';
+  static const profileCreditRequests = '/profile/credit-requests';
 }
