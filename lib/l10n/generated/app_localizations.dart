@@ -9650,6 +9650,48 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Not approved yet'**
   String get creditRequestNotApprovedYet;
+
+  /// No description provided for @creditRequestCancelButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel request'**
+  String get creditRequestCancelButton;
+
+  /// No description provided for @creditRequestCancelConfirmTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancel credit request?'**
+  String get creditRequestCancelConfirmTitle;
+
+  /// No description provided for @creditRequestCancelConfirmMessage.
+  ///
+  /// In en, this message translates to:
+  /// **'Are you sure you want to cancel this credit request? This action cannot be undone.'**
+  String get creditRequestCancelConfirmMessage;
+
+  /// No description provided for @creditRequestKeepButton.
+  ///
+  /// In en, this message translates to:
+  /// **'Keep request'**
+  String get creditRequestKeepButton;
+
+  /// No description provided for @creditRequestCancelSuccess.
+  ///
+  /// In en, this message translates to:
+  /// **'Credit request cancelled.'**
+  String get creditRequestCancelSuccess;
+
+  /// No description provided for @creditRequestCancelFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Unable to cancel credit request. Please try again.'**
+  String get creditRequestCancelFailed;
+
+  /// No description provided for @creditRequestCancelling.
+  ///
+  /// In en, this message translates to:
+  /// **'Cancelling...'**
+  String get creditRequestCancelling;
 }
 
 class _AppLocalizationsDelegate

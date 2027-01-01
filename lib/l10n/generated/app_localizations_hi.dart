@@ -5655,4 +5655,27 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get creditRequestNotApprovedYet => 'अभी तक स्वीकृत नहीं';
+
+  @override
+  String get creditRequestCancelButton => 'अनुरोध रद्द करें';
+
+  @override
+  String get creditRequestCancelConfirmTitle => 'क्रेडिट अनुरोध रद्द करें?';
+
+  @override
+  String get creditRequestCancelConfirmMessage =>
+      'क्या आप वाकई इस क्रेडिट अनुरोध को रद्द करना चाहते हैं? यह कार्रवाई वापस नहीं ली जा सकती।';
+
+  @override
+  String get creditRequestKeepButton => 'अनुरोध जारी रखें';
+
+  @override
+  String get creditRequestCancelSuccess => 'क्रेडिट अनुरोध रद्द कर दिया गया।';
+
+  @override
+  String get creditRequestCancelFailed =>
+      'क्रेडिट अनुरोध रद्द नहीं हो सका। कृपया पुनः प्रयास करें।';
+
+  @override
+  String get creditRequestCancelling => 'रद्द किया जा रहा है...';
 }

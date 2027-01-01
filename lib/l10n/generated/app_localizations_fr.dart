@@ -5721,4 +5721,27 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get creditRequestNotApprovedYet => 'Not approved yet';
+
+  @override
+  String get creditRequestCancelButton => 'Cancel request';
+
+  @override
+  String get creditRequestCancelConfirmTitle => 'Cancel credit request?';
+
+  @override
+  String get creditRequestCancelConfirmMessage =>
+      'Are you sure you want to cancel this credit request? This action cannot be undone.';
+
+  @override
+  String get creditRequestKeepButton => 'Keep request';
+
+  @override
+  String get creditRequestCancelSuccess => 'Credit request cancelled.';
+
+  @override
+  String get creditRequestCancelFailed =>
+      'Unable to cancel credit request. Please try again.';
+
+  @override
+  String get creditRequestCancelling => 'Cancelling...';
 }

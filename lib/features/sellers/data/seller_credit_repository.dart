@@ -155,4 +155,19 @@ class SellerCreditRepository extends GetxService {
       auth: true,
     );
   }
+
+  Future<Map<String, dynamic>> cancelCreditRequest({
+    required int requestId,
+  }) async {
+    if (requestId <= 0) {
+      throw ArgumentError.value(requestId, 'requestId');
+    }
+
+    await _syncToken();
+
+    return _api.post(
+      '/api/credit-requests/$requestId/cancel',
+      auth: true,
+    );
+  }
 }

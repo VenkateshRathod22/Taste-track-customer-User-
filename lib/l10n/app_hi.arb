@@ -1596,5 +1596,12 @@
   "creditRequestRemarks": "टिप्पणी",
   "creditRequestNoRemarks": "कोई टिप्पणी नहीं दी गई।",
   "creditRequestRejectionReason": "अस्वीकृति का कारण",
-  "creditRequestNotApprovedYet": "अभी तक स्वीकृत नहीं"
+  "creditRequestNotApprovedYet": "अभी तक स्वीकृत नहीं",
+  "creditRequestCancelButton": "अनुरोध रद्द करें",
+  "creditRequestCancelConfirmTitle": "क्रेडिट अनुरोध रद्द करें?",
+  "creditRequestCancelConfirmMessage": "क्या आप वाकई इस क्रेडिट अनुरोध को रद्द करना चाहते हैं? यह कार्रवाई वापस नहीं ली जा सकती।",
+  "creditRequestKeepButton": "अनुरोध जारी रखें",
+  "creditRequestCancelSuccess": "क्रेडिट अनुरोध रद्द कर दिया गया।",
+  "creditRequestCancelFailed": "क्रेडिट अनुरोध रद्द नहीं हो सका। कृपया पुनः प्रयास करें।",
+  "creditRequestCancelling": "रद्द किया जा रहा है..."
 }

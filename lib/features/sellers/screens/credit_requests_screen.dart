@@ -314,31 +314,35 @@ class _CreditRequestsScreenState extends State<CreditRequestsScreen> {
     return Row(
       children: [
         Expanded(
-          child: Obx(() => _filterDropdown(
-                label: l10n.creditRequestsStatusFilter,
-                value: controller.creditRequestStatusFilter.value,
-                items: {
-                  'all': l10n.creditRequestsAll,
-                  'pending': l10n.creditRequestStatusPending,
-                  'approved': l10n.creditRequestStatusApproved,
-                  'rejected': l10n.creditRequestStatusRejected,
-                  'cancelled': l10n.creditRequestStatusCancelled,
-                },
-                onChanged: controller.setCreditRequestStatusFilter,
-              )),
+          child: Obx(
+            () => _filterDropdown(
+              label: l10n.creditRequestsStatusFilter,
+              value: controller.creditRequestStatusFilter.value,
+              items: {
+                'all': l10n.creditRequestsAll,
+                'pending': l10n.creditRequestStatusPending,
+                'approved': l10n.creditRequestStatusApproved,
+                'rejected': l10n.creditRequestStatusRejected,
+                'cancelled': l10n.creditRequestStatusCancelled,
+              },
+              onChanged: controller.setCreditRequestStatusFilter,
+            ),
+          ),
         ),
         const SizedBox(width: 12),
         Expanded(
-          child: Obx(() => _filterDropdown(
-                label: l10n.creditRequestsTypeFilter,
-                value: controller.creditTypeFilter.value,
-                items: {
-                  'all': l10n.creditRequestsAll,
-                  'b2b': 'B2B',
-                  'b2c': 'B2C',
-                },
-                onChanged: controller.setCreditTypeFilter,
-              )),
+          child: Obx(
+            () => _filterDropdown(
+              label: l10n.creditRequestsTypeFilter,
+              value: controller.creditTypeFilter.value,
+              items: {
+                'all': l10n.creditRequestsAll,
+                'b2b': 'B2B',
+                'b2c': 'B2C',
+              },
+              onChanged: controller.setCreditTypeFilter,
+            ),
+          ),
         ),
       ],
     );
@@ -350,43 +354,54 @@ class _CreditRequestsScreenState extends State<CreditRequestsScreen> {
     required Map<String, String> items,
     required ValueChanged<String> onChanged,
   }) {
+    // Always ensure the selected value exists.
+    final selectedValue = items.containsKey(value) ? value : 'all';
+
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
           label,
-          style: RapidTextStyles.caption,
+          style: RapidTextStyles.caption.copyWith(
+            color: RapidColors.inkMuted,
+          ),
         ),
         const SizedBox(height: 6),
-        DropdownButtonFormField<String>(
-          value: value,
-          isExpanded: true,
-          decoration: InputDecoration(
-            filled: true,
-            fillColor: RapidColors.surface2,
-            contentPadding: const EdgeInsets.symmetric(
-              horizontal: 12,
-              vertical: 10,
-            ),
-            border: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(12),
-              borderSide: BorderSide(color: RapidColors.border),
-            ),
+        Container(
+          height: 50,
+          padding: const EdgeInsets.symmetric(horizontal: 12),
+          decoration: BoxDecoration(
+            color: RapidColors.surface2,
+            borderRadius: BorderRadius.circular(12),
+            border: Border.all(color: RapidColors.border),
           ),
-          items: items.entries
-              .map(
-                (entry) => DropdownMenuItem(
+          child: DropdownButtonHideUnderline(
+            child: DropdownButton<String>(
+              value: selectedValue,
+              isExpanded: true,
+              icon: Icon(
+                Icons.keyboard_arrow_down,
+                color: RapidColors.inkMuted,
+              ),
+              items: items.entries.map((entry) {
+                return DropdownMenuItem<String>(
                   value: entry.key,
                   child: Text(
                     entry.value,
                     overflow: TextOverflow.ellipsis,
+                    style: RapidTextStyles.bodyMedium,
                   ),
-                ),
-              )
-              .toList(),
-          onChanged: (next) {
-            if (next != null) onChanged(next);
-          },
+                );
+              }).toList(),
+              onChanged: (nextValue) {
+                if (nextValue == null || nextValue == selectedValue) {
+                  return;
+                }
+
+                onChanged(nextValue);
+              },
+            ),
+          ),
         ),
       ],
     );

@@ -221,10 +221,11 @@ class SellerCreditController extends GetxController {
 
   final hasMoreCreditRequests = false.obs;
 
+  int _creditRequestGeneration = 0;
   int _creditCurrentPage = 1;
   int _creditLastPage = 1;
-  int _creditPerPage = 20;
 
+  static const int _creditPerPage = 20;
 // =====================================================
 // CREDIT REQUEST DETAIL
 // =====================================================
@@ -241,17 +242,34 @@ class SellerCreditController extends GetxController {
   Future<void> loadCreditRequests({
     bool reset = true,
   }) async {
-    if (creditRequestsLoading.value || creditRequestsLoadingMore.value) {
-      return;
+    // Pagination requests should not overlap.
+    // Filter requests (reset=true) can replace an ongoing request.
+    if (!reset) {
+      if (creditRequestsLoading.value ||
+          creditRequestsLoadingMore.value ||
+          !hasMoreCreditRequests.value) {
+        return;
+      }
     }
 
-    if (!reset && !hasMoreCreditRequests.value) return;
+    // Each request gets a generation number.
+    // Only the newest request is allowed to update the screen.
+    final generation = ++_creditRequestGeneration;
 
     final nextPage = reset ? 1 : _creditCurrentPage + 1;
 
     if (reset) {
       creditRequestsLoading.value = true;
       creditRequestsError.value = null;
+
+      // Clear previous filter results immediately.
+      creditRequests.clear();
+      creditVendorSummaries.clear();
+      creditRequestSummary.value = null;
+
+      hasMoreCreditRequests.value = false;
+      _creditCurrentPage = 1;
+      _creditLastPage = 1;
     } else {
       creditRequestsLoadingMore.value = true;
     }
@@ -267,9 +285,18 @@ class SellerCreditController extends GetxController {
         perPage: _creditPerPage,
       );
 
+      // Ignore stale responses from previous filter selections.
+      if (generation != _creditRequestGeneration) return;
+
       final rawData = response['data'];
 
-      final List<Map<String, dynamic>> newRequests = _creditMapList(rawData);
+      if (rawData is! List) {
+        throw const FormatException(
+          'Invalid credit requests response.',
+        );
+      }
+
+      final newRequests = _creditMapList(rawData);
 
       if (reset) {
         creditRequests.assignAll(newRequests);
@@ -278,12 +305,16 @@ class SellerCreditController extends GetxController {
             creditRequests.map((item) => item['id']?.toString()).toSet();
 
         for (final item in newRequests) {
-          if (!existingIds.contains(item['id']?.toString())) {
+          final id = item['id']?.toString();
+
+          if (id != null && !existingIds.contains(id)) {
             creditRequests.add(item);
+            existingIds.add(id);
           }
         }
       }
 
+      // Read summary.
       final rawSummary = response['summary'];
 
       if (rawSummary is Map) {
@@ -291,23 +322,33 @@ class SellerCreditController extends GetxController {
 
         creditRequestSummary.value = summary;
 
-        final vendors = _creditMapList(summary['vendors']);
+        // Respect the backend's vendor grouping, even when the list is empty.
+        final vendorsFromApi = summary['vendors'] is List
+            ? _creditMapList(summary['vendors'])
+            : <Map<String, dynamic>>[];
 
-        if (vendors.isNotEmpty) {
-          creditVendorSummaries.assignAll(vendors);
-        } else {
-          creditVendorSummaries.assignAll(
-            _groupCreditRequests(creditRequests.toList()),
-          );
-        }
+        creditVendorSummaries.assignAll(
+          _buildFilteredVendorSummaries(
+            summaryVendors: vendorsFromApi,
+            requests: creditRequests.toList(),
+            status: status,
+            creditType: creditType,
+          ),
+        );
       } else {
         creditRequestSummary.value = null;
 
         creditVendorSummaries.assignAll(
-          _groupCreditRequests(creditRequests.toList()),
+          _buildFilteredVendorSummaries(
+            summaryVendors: const [],
+            requests: creditRequests.toList(),
+            status: status,
+            creditType: creditType,
+          ),
         );
       }
 
+      // Pagination.
       final meta = response['meta'];
 
       if (meta is Map) {
@@ -321,10 +362,15 @@ class SellerCreditController extends GetxController {
 
       hasMoreCreditRequests.value = _creditCurrentPage < _creditLastPage;
     } catch (error) {
-      creditRequestsError.value = error.toString();
+      if (generation == _creditRequestGeneration) {
+        creditRequestsError.value = error.toString();
+      }
     } finally {
-      creditRequestsLoading.value = false;
-      creditRequestsLoadingMore.value = false;
+      // An older request must not turn off the latest request's loading state.
+      if (generation == _creditRequestGeneration) {
+        creditRequestsLoading.value = false;
+        creditRequestsLoadingMore.value = false;
+      }
     }
   }
 
@@ -333,17 +379,20 @@ class SellerCreditController extends GetxController {
 // =====================================================
 
   Future<void> setCreditRequestStatusFilter(String value) async {
+    if (creditRequestStatusFilter.value == value) return;
+
     creditRequestStatusFilter.value = value;
 
     await loadCreditRequests(reset: true);
   }
 
   Future<void> setCreditTypeFilter(String value) async {
+    if (creditTypeFilter.value == value) return;
+
     creditTypeFilter.value = value;
 
     await loadCreditRequests(reset: true);
   }
-
 // =====================================================
 // PAGINATION + REFRESH
 // =====================================================
@@ -469,6 +518,236 @@ class SellerCreditController extends GetxController {
       fetchGlobalStatus(forceRefresh: true),
       fetchVendorStatus(vendorId: vendorId),
     ]);
+  }
+
+  // =====================================================
+// FILTER VENDOR SUMMARIES
+// =====================================================
+
+  String _requestStatus(Map<String, dynamic> request) {
+    return (request['status'] ?? '').toString().toLowerCase().trim();
+  }
+
+  String _requestCreditType(Map<String, dynamic> request) {
+    return (request['credit_type'] ?? request['credits_type'] ?? '')
+        .toString()
+        .toLowerCase()
+        .trim();
+  }
+
+  num _requestAmount(dynamic value) {
+    if (value is num) return value;
+
+    return num.tryParse(value?.toString() ?? '') ?? 0;
+  }
+
+  DateTime? _requestDate(Map<String, dynamic> request) {
+    final value = request['requested_at'] ?? request['created_at'];
+
+    if (value == null) return null;
+
+    return DateTime.tryParse(value.toString());
+  }
+
+  bool _matchesCreditFilters(
+    Map<String, dynamic> request, {
+    required String status,
+    required String creditType,
+  }) {
+    final requestStatus = _requestStatus(request);
+    final requestType = _requestCreditType(request);
+
+    final statusMatches = status == 'all' || requestStatus == status;
+
+    final typeMatches = creditType == 'all' || requestType == creditType;
+
+    return statusMatches && typeMatches;
+  }
+
+  List<Map<String, dynamic>> _buildFilteredVendorSummaries({
+    required List<Map<String, dynamic>> summaryVendors,
+    required List<Map<String, dynamic>> requests,
+    required String status,
+    required String creditType,
+  }) {
+    // Group top-level request records by vendor ID as a fallback.
+    final requestsByVendor = <String, List<Map<String, dynamic>>>{};
+
+    for (final request in requests) {
+      final vendor = request['vendor'] is Map
+          ? Map<String, dynamic>.from(request['vendor'])
+          : <String, dynamic>{};
+
+      final vendorId = (request['vendor_id'] ?? vendor['id'] ?? '').toString();
+
+      if (vendorId.isEmpty) continue;
+
+      requestsByVendor.putIfAbsent(vendorId, () => []).add(request);
+    }
+
+    final sourceVendors = summaryVendors.isNotEmpty
+        ? summaryVendors
+        : _groupCreditRequests(requests);
+
+    final result = <Map<String, dynamic>>[];
+
+    for (final vendor in sourceVendors) {
+      final vendorId = (vendor['vendor_id'] ?? '').toString();
+
+      // Prefer the detailed nested requests from summary.vendors.
+      // If missing, use the top-level data records.
+      final nestedRequests = _creditMapList(vendor['requests']);
+
+      final sourceRequests = nestedRequests.isNotEmpty
+          ? nestedRequests
+          : requestsByVendor[vendorId] ?? <Map<String, dynamic>>[];
+
+      final filteredRequests = sourceRequests
+          .where(
+            (request) => _matchesCreditFilters(
+              request,
+              status: status,
+              creditType: creditType,
+            ),
+          )
+          .toList();
+
+      // If this vendor has request records, exclude it when none match.
+      if (sourceRequests.isNotEmpty && filteredRequests.isEmpty) {
+        continue;
+      }
+
+      // When individual records are unavailable, use the latest vendor
+      // fields as a fallback. This cannot identify older matching requests.
+      if (sourceRequests.isEmpty) {
+        final latestStatus =
+            (vendor['latest_status'] ?? '').toString().toLowerCase();
+
+        final latestType =
+            (vendor['latest_credit_type'] ?? '').toString().toLowerCase();
+
+        if (status != 'all' && status != latestStatus) continue;
+        if (creditType != 'all' && creditType != latestType) continue;
+
+        result.add({
+          ...vendor,
+          'requests': <Map<String, dynamic>>[],
+        });
+
+        continue;
+      }
+
+      // Latest request first.
+      filteredRequests.sort((a, b) {
+        final dateA = _requestDate(a);
+        final dateB = _requestDate(b);
+
+        if (dateA == null && dateB == null) return 0;
+        if (dateA == null) return 1;
+        if (dateB == null) return -1;
+
+        return dateB.compareTo(dateA);
+      });
+
+      final latest = filteredRequests.first;
+
+      final totalRequested = filteredRequests.fold<num>(
+        0,
+        (total, request) =>
+            total +
+            _requestAmount(
+              request['requested_amount'] ?? request['amount'],
+            ),
+      );
+
+      final totalApproved = filteredRequests.fold<num>(
+        0,
+        (total, request) =>
+            total +
+            _requestAmount(
+              request['approved_amount'],
+            ),
+      );
+
+      result.add({
+        ...vendor,
+        'requests': filteredRequests,
+        'requests_count': filteredRequests.length,
+        'total_requested_amount': totalRequested,
+        'total_approved_amount': totalApproved,
+        'latest_status': latest['status'] ?? vendor['latest_status'],
+        'latest_status_label':
+            latest['status_label'] ?? vendor['latest_status_label'],
+        'latest_credit_type': latest['credit_type'] ?? latest['credits_type'],
+        'latest_requested_amount':
+            latest['requested_amount'] ?? latest['amount'],
+        'latest_approved_amount': latest['approved_amount'],
+        'latest_requested_at': latest['requested_at'] ?? latest['created_at'],
+      });
+    }
+
+    return result;
+  }
+
+  final creditRequestCancelLoading = false.obs;
+  final creditRequestCancelError = RxnString();
+
+  Future<bool> cancelCreditRequest({
+    required int requestId,
+  }) async {
+    if (requestId <= 0 || creditRequestCancelLoading.value) {
+      return false;
+    }
+
+    creditRequestCancelLoading.value = true;
+    creditRequestCancelError.value = null;
+
+    try {
+      final response = await _repository.cancelCreditRequest(
+        requestId: requestId,
+      );
+
+      if (response['success'] != true) {
+        throw StateError(
+          response['message']?.toString() ?? 'Failed to cancel credit request.',
+        );
+      }
+
+      final rawData = response['data'];
+
+      if (rawData is! Map) {
+        throw const FormatException(
+          'Invalid cancel credit request response.',
+        );
+      }
+
+      final updatedRequest = Map<String, dynamic>.from(rawData);
+
+      // Update the detail screen immediately with the API response.
+      creditRequestDetail.value = updatedRequest;
+
+      // Update the local request list if this request is already loaded.
+      final index = creditRequests.indexWhere(
+        (item) => item['id']?.toString() == requestId.toString(),
+      );
+
+      if (index != -1) {
+        creditRequests[index] = {
+          ...creditRequests[index],
+          ...updatedRequest,
+        };
+      }
+
+      // Reload the list and summary so vendor totals and statuses stay current.
+      await refreshCreditRequests();
+
+      return true;
+    } catch (error) {
+      creditRequestCancelError.value = error.toString();
+      return false;
+    } finally {
+      creditRequestCancelLoading.value = false;
+    }
   }
 
   // -------------------------------------------------

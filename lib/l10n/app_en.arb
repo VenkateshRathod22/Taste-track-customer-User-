@@ -3704,5 +3704,12 @@
   "creditRequestRemarks": "Remarks",
   "creditRequestNoRemarks": "No remarks provided.",
   "creditRequestRejectionReason": "Rejection Reason",
-  "creditRequestNotApprovedYet": "Not approved yet"
+  "creditRequestNotApprovedYet": "Not approved yet",
+  "creditRequestCancelButton": "Cancel request",
+  "creditRequestCancelConfirmTitle": "Cancel credit request?",
+  "creditRequestCancelConfirmMessage": "Are you sure you want to cancel this credit request? This action cannot be undone.",
+  "creditRequestKeepButton": "Keep request",
+  "creditRequestCancelSuccess": "Credit request cancelled.",
+  "creditRequestCancelFailed": "Unable to cancel credit request. Please try again.",
+  "creditRequestCancelling": "Cancelling..."
 }

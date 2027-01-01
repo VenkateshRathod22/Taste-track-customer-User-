@@ -94,6 +94,92 @@ class _CreditRequestDetailScreenState extends State<CreditRequestDetailScreen> {
     }
   }
 
+  Future<void> _confirmCancelRequest() async {
+    final l10n = context.l10n;
+
+    final confirmed = await showDialog<bool>(
+      context: context,
+      builder: (dialogContext) {
+        final dialogL10n = dialogContext.l10n;
+
+        return AlertDialog(
+          title: Text(dialogL10n.creditRequestCancelConfirmTitle),
+          content: Text(dialogL10n.creditRequestCancelConfirmMessage),
+          actions: [
+            TextButton(
+              onPressed: () => Navigator.pop(dialogContext, false),
+              child: Text(dialogL10n.creditRequestKeepButton),
+            ),
+            TextButton(
+              style: TextButton.styleFrom(
+                foregroundColor: RapidColors.danger,
+              ),
+              onPressed: () => Navigator.pop(dialogContext, true),
+              child: Text(dialogL10n.creditRequestCancelButton),
+            ),
+          ],
+        );
+      },
+    );
+
+    if (confirmed != true || !mounted) return;
+
+    final success = await controller.cancelCreditRequest(
+      requestId: widget.requestId,
+    );
+
+    if (!mounted) return;
+
+    ScaffoldMessenger.of(context).showSnackBar(
+      SnackBar(
+        content: Text(
+          success
+              ? l10n.creditRequestCancelSuccess
+              : controller.creditRequestCancelError.value ??
+                  l10n.creditRequestCancelFailed,
+        ),
+      ),
+    );
+  }
+
+  Widget _buildCancelRequestButton() {
+    return Obx(() {
+      final request = controller.creditRequestDetail.value;
+      final status = (request?['status'] ?? '').toString().toLowerCase();
+
+      // Only pending requests can be cancelled from this screen.
+      if (status != 'pending') {
+        return const SizedBox.shrink();
+      }
+
+      final isCancelling = controller.creditRequestCancelLoading.value;
+
+      return SizedBox(
+        width: double.infinity,
+        child: OutlinedButton.icon(
+          onPressed: isCancelling ? null : _confirmCancelRequest,
+          icon: isCancelling
+              ? const SizedBox(
+                  height: 18,
+                  width: 18,
+                  child: CircularProgressIndicator(strokeWidth: 2),
+                )
+              : const Icon(Icons.cancel_outlined),
+          label: Text(
+            isCancelling
+                ? context.l10n.creditRequestCancelling
+                : context.l10n.creditRequestCancelButton,
+          ),
+          style: OutlinedButton.styleFrom(
+            foregroundColor: RapidColors.danger,
+            side: BorderSide(color: RapidColors.danger),
+            padding: const EdgeInsets.symmetric(vertical: 14),
+          ),
+        ),
+      );
+    });
+  }
+
   @override
   Widget build(BuildContext context) {
     final l10n = context.l10n;
@@ -339,6 +425,8 @@ class _CreditRequestDetailScreenState extends State<CreditRequestDetailScreen> {
             ),
           ),
         ],
+        const SizedBox(height: 24),
+        _buildCancelRequestButton(),
       ],
     );
   }
