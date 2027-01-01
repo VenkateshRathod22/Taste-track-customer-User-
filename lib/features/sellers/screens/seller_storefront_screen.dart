@@ -672,17 +672,6 @@ categories: ${seller.categories.map((c) => '${c.slug} (${c.name})').toList()}
 
             _logSellerData(seller);
 
-            if (seller.id == null) {
-              ScaffoldMessenger.of(context).showSnackBar(
-                SnackBar(
-                  content: Text(
-                    context.l10n.creditVendorIdMissing,
-                  ),
-                ),
-              );
-              return;
-            }
-
             Get.to(
               () => SellerCreditApplicationScreen(
                 profileHeader: _buildProfileHeader(context, seller),

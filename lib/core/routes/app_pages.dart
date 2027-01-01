@@ -798,7 +798,7 @@ abstract final class AppPages {
       page: () {
         final args = Get.arguments;
 
-        final int vendorId = args is num
+        args is num
             ? args.toInt()
             : args is Map && args['vendorId'] is num
                 ? (args['vendorId'] as num).toInt()

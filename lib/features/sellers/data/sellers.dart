@@ -184,12 +184,6 @@ class Seller {
 
     return seller;
   }
-  static int? _parseId(Object? value) {
-    if (value is int) return value;
-    if (value is num) return value.toInt();
-    if (value is String) return int.tryParse(value);
-    return null;
-  }
 
   static DateTime? _parseDate(Object? raw) =>
       raw is String && raw.isNotEmpty ? DateTime.tryParse(raw) : null;
